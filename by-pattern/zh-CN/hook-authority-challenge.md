@@ -1,4 +1,4 @@
-# Hook Pattern: Authority Challenge
+# Hook Pattern: Authority challenge
 
 > 2 viral TikTok videos that use this hook pattern.
 
