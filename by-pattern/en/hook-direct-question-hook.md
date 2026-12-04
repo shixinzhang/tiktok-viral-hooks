@@ -1,4 +1,4 @@
-# Hook Pattern: Direct question hook
+# Hook Pattern: Direct Question Hook
 
 > 4 viral TikTok videos that use this hook pattern.
 
