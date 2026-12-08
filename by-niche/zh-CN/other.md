@@ -1,6 +1,6 @@
 # other Breakdowns
 
-> 319 viral TikTok videos in this niche, with hook analysis and mind maps.
+> 320 viral TikTok videos in this niche, with hook analysis and mind maps.
 
 [← Back to README](../../README.md).zh-CN.md
 
@@ -494,6 +494,8 @@
 - [True Love Stays When Everything Else Leaves](../../breakdowns/zh-CN/2026-08/tiktok-transcript-1-6m-views-26k-reactions-dormire-insieme-non-amore-parlare-t-d733.md) — 713.6K views · `Repetition with negation` · 2026-08-27
 
 - [Forgetting Happens When You Wake Up One Day](../../breakdowns/zh-CN/2026-06/tiktok-transcript-dimenticare-perte-fyp-foryoupage-andiamoneiperte-3c46.md) — 711.7K views · `Relatable mundane setup with twist` · 2026-06-04
+
+- [Fruit Story Drama: Baby Reveal With a Mustache Twist](../../breakdowns/zh-CN/2026-12/tiktok-transcript-fruitstory-fruitdrama-fran-ais-brainrot-onregardequoi-7670.md) — 707.6K views · `unknown` · 2026-12-07
 
 - [How To Message Me Directly On Messenger](../../breakdowns/zh-CN/2026-09/tiktok-transcript-1-9m-views-67k-reactions-wafa-world-facebookreels-reels-tren-98f2.md) — 686.6K views · `Direct Benefit Hook` · 2026-09-26
 
