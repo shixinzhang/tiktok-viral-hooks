@@ -18,6 +18,8 @@
 <br clear="left" />
 <!-- AUTO_GENERATED_FEATURED_END -->
 
+[Check your own opening captions](./tools/README.md) · Find lines that cross the three-second mark with a local SRT script and a worked example.
+
 ## What you actually get
 
 Most "TikTok tips" lists show you *what* worked. Each breakdown here shows you *why* and *how to copy it*:
