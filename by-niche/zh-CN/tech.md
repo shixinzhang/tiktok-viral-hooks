@@ -17,9 +17,9 @@
 
 - [Build AI Agent That Handles Emails and Meetings](../../breakdowns/zh-CN/2026-06/tiktok-transcript-most-people-overcomplicate-ai-agents-i-built-one-that-handle-0ccc.md) — 1.3M views · `What if + aspirational promise` · 2026-06-09
 
-- [18-in-1 Snowflake Multi Tool EDC Wrench Review](../../breakdowns/zh-CN/2026-10/tiktok-transcript-be-sure-to-carry-this-snowflake-wrench-with-you-when-you-re-aeab.md) — 1.2M views · `Praise + Problem Agitation` · 2026-10-16
-
 - [How to Use a Multimeter: Check Continuity and Measure DC...](../../breakdowns/zh-CN/2026-08/tiktok-transcript-how-to-use-a-multimeter-tik-knowledge-science-multimeter-aab0.md) — 1.2M views · `Direct question + invitation` · 2026-08-07
+
+- [18-in-1 Snowflake Multi Tool EDC Wrench Review](../../breakdowns/zh-CN/2026-10/tiktok-transcript-be-sure-to-carry-this-snowflake-wrench-with-you-when-you-re-aeab.md) — 1.2M views · `Praise + Problem Agitation` · 2026-10-16
 
 - [Flexible Bike Indicator That Won't Break When Dropped](../../breakdowns/zh-CN/2026-09/tiktok-transcript-viral-bike-indicator-9fa8.md) — 959.9K views · `Problem-Solution with Price Hook` · 2026-09-15
 
