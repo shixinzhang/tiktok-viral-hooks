@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First 3 Seconds • SRT Caption Checker for TikTok Hooks</title>
+<meta name="description" content="Check when your opening captions appear and which lines cross the three-second mark. Paste SRT subtitles or choose a file. All timing checks run in your browser.">
+<link rel="canonical" href="https://shixinzhang.github.io/tiktok-viral-hooks/">
+<link rel="stylesheet" href="screen.css">
+<script type="module" src="screen.js"></script>
+</head>
+<body>
+<header><strong><i aria-hidden="true">❚❚</i> TikTok Viral Hooks</strong>
+<a href="https://github.com/shixinzhang/tiktok-viral-hooks/tree/main/tools">Source &amp; Python version ↗</a></header>
+<main>
+<h1>What can viewers read<br>in the first <em id="duration">3 seconds</em>?</h1>
+<p>Check your opening captions against a cut. Drag the marker to see which lines carry over.</p>
+<section class="deck" aria-label="SRT caption checker">
+<div class="input">
+<div class="line"><label for="srt">SRT subtitles</label><button id="load">Use sample</button></div>
+<textarea id="srt" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Paste your SRT here" aria-describedby="note">1
+00:00:00,400 --> 00:00:01,600
+Hear that?
+
+2
+00:00:01,600 --> 00:00:04,200
+I fixed the echo with a towel.
+
+3
+00:00:03,000 --> 00:00:05,000
+Before / after</textarea>
+<div class="line"><button id="choose">Open .srt file</button><button id="clear">Clear</button></div>
+<input type="file" id="file" hidden accept=".srt,application/x-subrip,text/plain">
+<p id="note">UTF-8 · Up to 2 MB. Your subtitles stay on this device.</p>
+</div>
+<div class="monitor">
+<div class="line"><label for="cut">Opening timeline</label><output id="time" for="cut">3.0 s</output></div>
+<div class="scale" aria-hidden="true"><span>0s</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6s</span></div>
+<input id="cut" type="range" min="1" max="6" step=".1" value="3">
+<div id="timeline"></div>
+<div id="summary" role="status"></div>
+<noscript>Enable JavaScript to check captions, or use the Python script linked above.</noscript>
+</div>
+</section>
+<section class="notes">
+<div><h2>Read the cut</h2>
+<p>Solid bars show time inside the opening. Stripes show the part after the cut. A line that starts exactly at the cut belongs to the next scene. Caption timing alone cannot tell you when a word was spoken.</p></div>
+<div><h2>Starting with a TikTok link?</h2>
+<p>For a public video you can use, export SRT subtitles from <a href="https://toktranscript.com/?utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_window_browser">TokTranscript</a> and open the file here. Both projects share a maintainer.</p></div>
+</section>
+</main>
+</body></html>

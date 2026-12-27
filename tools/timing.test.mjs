@@ -1,0 +1,35 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {execFileSync} from 'node:child_process'
+import {parseSrt, opening} from '../docs/timing.mjs'
+
+const sample = readFileSync(new URL('opening.srt', import.meta.url), 'utf8')
+test('browser sample and CLI agree on the exclusive cut and original end', () => {
+  const html = readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8')
+  assert.equal(html.match(/<textarea[^>]*>([\s\S]*?)<\/textarea>/)[1], sample.trim())
+  const expected = execFileSync('python3', ['tools/hook_window.py', 'tools/opening.srt'], {encoding:'utf8'})
+  const cues = parseSrt('\ufeff'+sample.replaceAll('\n','\r\n'))
+  const {hits, gap, crossing} = opening(cues, 3000)
+  assert.equal(gap, 400)
+  assert.equal(crossing, 1)
+  assert.equal(hits.length, 2)
+  for (const {start,end,caption} of hits) {
+    const row = (start/1000).toFixed(3)+'–'+(end/1000).toFixed(3)+(end>3000?' [continues past 3s]':'')+'  '+caption
+    assert.ok(expected.includes(row))
+  }
+  assert.equal(opening(cues,3100).hits.length,3)
+  assert.equal(opening(cues,4200).crossing,1)
+  assert.equal(opening(cues,400).hits.length,0)
+})
+test('sorts cues, permits multiline text, preserves literal markup', () => {
+  const cues = parseSrt('00:00:01.200 --> 00:00:02,000\nhi\n\n1\n00:00:00,000 --> 00:00:01,000\n<b>x</b>\ny')
+  assert.equal(cues[0].caption,'<b>x</b> y')
+  assert.equal(opening(cues,1000).crossing,0)
+})
+test('malformed timing, empty cues and missing separators are rejected', () => {
+  for(const invalid of ['1','00:00:00,999 --> 00:00:00,100\nx', '00:00:00,000 --> 00:00:00,900', sample.trim()+'\n'+sample]) {
+    assert.throws(()=>parseSrt(invalid), /block/)
+  }
+  assert.deepEqual(parseSrt(' '), [])
+})
