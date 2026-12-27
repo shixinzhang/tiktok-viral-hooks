@@ -18,6 +18,8 @@
 <br clear="left" />
 <!-- AUTO_GENERATED_FEATURED_END -->
 
+**[在浏览器里检查开场 3 秒的字幕](https://shixinzhang.github.io/tiktok-viral-hooks/)** · 粘贴 SRT，拖动时间线查看哪些字幕跨过剪切点。文件只在本机处理。[Python 脚本和示例](./tools/README.md)
+
 ## 你能拿到什么
 
 大多数"TikTok 涨粉技巧"只告诉你**什么爆了**。这里每一篇拆解告诉你**为什么爆**和**怎么抄**:

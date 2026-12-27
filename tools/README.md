@@ -4,7 +4,11 @@ Pause at 3 seconds. The caption says “I fixed the echo with a towel,” but th
 
 This small offline tool finds which SRT captions overlap the opening. It flags captions that continue past the cut so you know exactly where to listen again.
 
-## Try it with a sample or your own captions
+## Try it in your browser
+
+[Open the caption checker](https://shixinzhang.github.io/tiktok-viral-hooks/) to run the sample without installing Python. Move the cut from 3.0 to 3.1 seconds. A third cue appears because it starts at exactly 3 seconds. Load your own UTF-8 SRT file to repeat the test locally.
+
+## Run the Python version
 
 Download [hook_window.py](./hook_window.py) and [opening.srt](./opening.srt) into the same folder. On each file page, choose **Download raw file**. The sample has three captions, including one that starts exactly at the three-second mark.
 

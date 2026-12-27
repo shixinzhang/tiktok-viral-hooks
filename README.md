@@ -18,7 +18,7 @@
 <br clear="left" />
 <!-- AUTO_GENERATED_FEATURED_END -->
 
-[Check your own opening captions](./tools/README.md) · Find lines that cross the three-second mark with a local SRT script and a worked example.
+**[Check your first three seconds in the browser](https://shixinzhang.github.io/tiktok-viral-hooks/)** · Paste SRT captions and move the cut to see which lines carry over. Files stay on your device. [Python version and worked example](./tools/README.md)
 
 ## What you actually get
 
