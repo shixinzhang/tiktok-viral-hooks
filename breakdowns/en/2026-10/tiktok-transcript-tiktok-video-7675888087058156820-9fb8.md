@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Rhetorical Question with Emotional Accusation](../../by-pattern/en/hook-rhetorical-question-with-emotional-accusation.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Rhetorical Question with Emotional Accusation](../../../by-pattern/en/hook-rhetorical-question-with-emotional-accusation.md) examples
 
 ## Video Info
 

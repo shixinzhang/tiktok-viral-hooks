@@ -112,8 +112,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct address with immediate action](../../by-pattern/zh-CN/hook-direct-address-with-immediate-action.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct address with immediate action](../../../by-pattern/zh-CN/hook-direct-address-with-immediate-action.md) examples
 
 ## Video Info
 

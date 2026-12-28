@@ -93,8 +93,8 @@ Why are you ignoring me? Who are you texting? You are so insecure and controllin
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Accusatory Question](../../by-pattern/en/hook-accusatory-question.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Accusatory Question](../../../by-pattern/en/hook-accusatory-question.md) examples
 
 ## Video Info
 

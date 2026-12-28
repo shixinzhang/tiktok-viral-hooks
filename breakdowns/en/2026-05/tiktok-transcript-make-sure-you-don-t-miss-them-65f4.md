@@ -96,8 +96,8 @@ We are only a few months into twenty twenty six right now. But the space events 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Time urgency + curiosity gap](../../by-pattern/en/hook-time-urgency-curiosity-gap.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Time urgency + curiosity gap](../../../by-pattern/en/hook-time-urgency-curiosity-gap.md) examples
 
 ## Video Info
 

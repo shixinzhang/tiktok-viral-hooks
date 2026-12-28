@@ -105,8 +105,8 @@ She is Ana de Armas, the Cuban girl who walked out of Havana and became one of H
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Identity Reveal + Underdog Origin](../../by-pattern/zh-CN/hook-identity-reveal-underdog-origin.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Identity Reveal + Underdog Origin](../../../by-pattern/zh-CN/hook-identity-reveal-underdog-origin.md) examples
 
 ## Video Info
 

@@ -78,8 +78,8 @@ The Thank you.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Repetition for emphasis](../../by-pattern/zh-CN/hook-repetition-for-emphasis.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Repetition for emphasis](../../../by-pattern/zh-CN/hook-repetition-for-emphasis.md) examples
 
 ## Video Info
 

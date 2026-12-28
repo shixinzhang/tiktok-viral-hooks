@@ -109,8 +109,8 @@ In a crowded subway, a suspicious hand slowly reaches toward a girl's skirt. He 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Immediate tension](../../by-pattern/en/hook-immediate-tension.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Immediate tension](../../../by-pattern/en/hook-immediate-tension.md) examples
 
 ## Video Info
 

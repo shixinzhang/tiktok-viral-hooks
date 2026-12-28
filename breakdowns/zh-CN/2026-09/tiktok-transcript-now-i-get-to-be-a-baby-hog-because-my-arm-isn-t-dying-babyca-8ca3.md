@@ -74,8 +74,8 @@ No more of the here, it's your turn every three minutes, because this sling carr
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Problem-Agitate-Solution](../../by-pattern/zh-CN/hook-problem-agitate-solution.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Problem-Agitate-Solution](../../../by-pattern/zh-CN/hook-problem-agitate-solution.md) examples
 
 ## Video Info
 

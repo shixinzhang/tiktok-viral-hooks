@@ -83,8 +83,8 @@ Never blame the people who come into your life. The good ones bring you happines
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Command + Reframe](../../by-pattern/en/hook-command-reframe.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Command + Reframe](../../../by-pattern/en/hook-command-reframe.md) examples
 
 ## Video Info
 

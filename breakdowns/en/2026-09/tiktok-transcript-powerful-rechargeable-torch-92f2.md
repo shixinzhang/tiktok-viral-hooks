@@ -86,8 +86,8 @@
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [Price Shock + Product Reveal](../../by-pattern/en/hook-price-shock-product-reveal.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [Price Shock + Product Reveal](../../../by-pattern/en/hook-price-shock-product-reveal.md) examples
 
 ## Video Info
 

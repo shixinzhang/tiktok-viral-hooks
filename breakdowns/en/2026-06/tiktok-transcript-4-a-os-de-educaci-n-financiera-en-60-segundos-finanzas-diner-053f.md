@@ -107,8 +107,8 @@ I leave you 4 years of education financial in less than 60 seconds ready one sav
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Counterintuitive statement](../../by-pattern/en/hook-counterintuitive-statement.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Counterintuitive statement](../../../by-pattern/en/hook-counterintuitive-statement.md) examples
 
 ## Video Info
 

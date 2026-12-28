@@ -88,8 +88,8 @@ Giving the world hundreds of grams What is this world? Father, this is not the w
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical question with absurd premise](../../by-pattern/en/hook-rhetorical-question-with-absurd-premise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical question with absurd premise](../../../by-pattern/en/hook-rhetorical-question-with-absurd-premise.md) examples
 
 ## Video Info
 

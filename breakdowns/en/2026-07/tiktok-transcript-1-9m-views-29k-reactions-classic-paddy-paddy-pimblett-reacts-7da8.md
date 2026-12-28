@@ -88,8 +88,8 @@ I'll exchange with him, I need to shoot in. What's happened? Oh my God, McGregor
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Shock and disbelief](../../by-pattern/en/hook-shock-and-disbelief.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Shock and disbelief](../../../by-pattern/en/hook-shock-and-disbelief.md) examples
 
 ## Video Info
 

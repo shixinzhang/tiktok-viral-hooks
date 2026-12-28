@@ -188,8 +188,8 @@ The boy's father spent 5,000 to buy a prostitute. After bringing her home, he to
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Shocking Reveal](../../by-pattern/zh-CN/hook-shocking-reveal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Shocking Reveal](../../../by-pattern/zh-CN/hook-shocking-reveal.md) examples
 
 ## Video Info
 

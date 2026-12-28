@@ -106,8 +106,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Moral Responsibility](../../by-pattern/zh-CN/hook-moral-responsibility.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Moral Responsibility](../../../by-pattern/zh-CN/hook-moral-responsibility.md) examples
 
 ## Video Info
 

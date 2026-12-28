@@ -98,8 +98,8 @@ Dormire insieme non è amore. Parlare tutto il giorno non è amore. Passare ogni
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Repetition with negation](../../by-pattern/en/hook-repetition-with-negation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Repetition with negation](../../../by-pattern/en/hook-repetition-with-negation.md) examples
 
 ## Video Info
 

@@ -70,8 +70,8 @@ I wanted to stay with him for the rest of my life. We were walking together. The
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Emotional confession](../../by-pattern/zh-CN/hook-emotional-confession.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Emotional confession](../../../by-pattern/zh-CN/hook-emotional-confession.md) examples
 
 ## Video Info
 

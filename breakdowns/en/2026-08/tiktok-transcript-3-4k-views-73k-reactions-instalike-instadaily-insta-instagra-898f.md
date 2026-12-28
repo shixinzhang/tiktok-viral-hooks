@@ -82,8 +82,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Bold Truth Statement](../../by-pattern/en/hook-bold-truth-statement.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Bold Truth Statement](../../../by-pattern/en/hook-bold-truth-statement.md) examples
 
 ## Video Info
 

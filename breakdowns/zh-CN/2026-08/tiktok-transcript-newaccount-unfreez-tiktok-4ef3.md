@@ -78,8 +78,8 @@ I'm going to go to the
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [False expectation](../../by-pattern/zh-CN/hook-false-expectation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [False expectation](../../../by-pattern/zh-CN/hook-false-expectation.md) examples
 
 ## Video Info
 

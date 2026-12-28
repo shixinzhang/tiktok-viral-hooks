@@ -96,8 +96,8 @@ God bless the guy that said to cut it in half, peel it, stretch it and stick. I 
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Curiosity gap with step-by-step instruction](../../by-pattern/zh-CN/hook-curiosity-gap-with-step-by-step-instruction.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Curiosity gap with step-by-step instruction](../../../by-pattern/zh-CN/hook-curiosity-gap-with-step-by-step-instruction.md) examples
 
 ## Video Info
 

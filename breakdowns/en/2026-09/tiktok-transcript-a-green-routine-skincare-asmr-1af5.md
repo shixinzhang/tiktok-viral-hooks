@@ -73,8 +73,8 @@ y
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct address](../../by-pattern/en/hook-direct-address.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct address](../../../by-pattern/en/hook-direct-address.md) examples
 
 ## Video Info
 

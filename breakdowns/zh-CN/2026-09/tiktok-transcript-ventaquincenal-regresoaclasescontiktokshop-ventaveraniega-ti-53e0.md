@@ -89,8 +89,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical Question + Praise](../../by-pattern/zh-CN/hook-rhetorical-question-praise.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical Question + Praise](../../../by-pattern/zh-CN/hook-rhetorical-question-praise.md) examples
 
 ## Video Info
 

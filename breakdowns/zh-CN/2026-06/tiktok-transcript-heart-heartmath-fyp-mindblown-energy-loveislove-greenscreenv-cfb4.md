@@ -100,8 +100,8 @@ I literally do not understand how this is not mainstream household information. 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity gap + personal astonishment](../../by-pattern/zh-CN/hook-curiosity-gap-personal-astonishment.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity gap + personal astonishment](../../../by-pattern/zh-CN/hook-curiosity-gap-personal-astonishment.md) examples
 
 ## Video Info
 

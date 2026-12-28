@@ -69,8 +69,8 @@ Outro
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Minimalist Hook](../../by-pattern/zh-CN/hook-minimalist-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Minimalist Hook](../../../by-pattern/zh-CN/hook-minimalist-hook.md) examples
 
 ## Video Info
 

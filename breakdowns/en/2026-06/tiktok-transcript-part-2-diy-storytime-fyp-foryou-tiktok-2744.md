@@ -115,8 +115,8 @@ When I asked what was going on, my parents replied, Steven's birthday is just ne
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Betrayal Reveal](../../by-pattern/en/hook-betrayal-reveal.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Betrayal Reveal](../../../by-pattern/en/hook-betrayal-reveal.md) examples
 
 ## Video Info
 

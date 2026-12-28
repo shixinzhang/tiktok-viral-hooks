@@ -80,8 +80,8 @@ Nhỏ nào đó hội mới lớn Mục tiêu sau này của ta sẽ trở thàn
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Expectation vs Reality](../../by-pattern/en/hook-expectation-vs-reality.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Expectation vs Reality](../../../by-pattern/en/hook-expectation-vs-reality.md) examples
 
 ## Video Info
 

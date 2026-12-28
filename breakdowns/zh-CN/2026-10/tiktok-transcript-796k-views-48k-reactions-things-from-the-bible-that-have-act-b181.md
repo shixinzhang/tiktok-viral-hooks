@@ -115,8 +115,8 @@ Things from the Bible that have actually been found. The last discovery gives us
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity Gap + Record-Breaking Tease](../../by-pattern/zh-CN/hook-curiosity-gap-record-breaking-tease.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity Gap + Record-Breaking Tease](../../../by-pattern/zh-CN/hook-curiosity-gap-record-breaking-tease.md) examples
 
 ## Video Info
 

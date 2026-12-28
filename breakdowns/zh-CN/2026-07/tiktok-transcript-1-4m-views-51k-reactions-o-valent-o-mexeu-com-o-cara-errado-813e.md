@@ -157,8 +157,8 @@ Logo no primeiro dia, ele se sentou no lugar do valentão da escola. Os estudant
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Immediate Conflict](../../by-pattern/zh-CN/hook-immediate-conflict.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Immediate Conflict](../../../by-pattern/zh-CN/hook-immediate-conflict.md) examples
 
 ## Video Info
 

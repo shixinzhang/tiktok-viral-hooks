@@ -96,8 +96,8 @@ Did you know cloves can be used for more than cooking? Most people have no idea.
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity gap + common misconception](../../by-pattern/zh-CN/hook-curiosity-gap-common-misconception.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity gap + common misconception](../../../by-pattern/zh-CN/hook-curiosity-gap-common-misconception.md) examples
 
 ## Video Info
 

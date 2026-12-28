@@ -96,8 +96,8 @@ Have you ever heard of the Moroccan killer nicknamed zarzour? In the early two t
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Rhetorical question with exotic hook](../../by-pattern/en/hook-rhetorical-question-with-exotic-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Rhetorical question with exotic hook](../../../by-pattern/en/hook-rhetorical-question-with-exotic-hook.md) examples
 
 ## Video Info
 

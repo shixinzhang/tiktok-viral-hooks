@@ -77,8 +77,8 @@ Tre saker du inte visste om flygplatskontrollantyrket. 1. Många tror kanske att
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Lista med hemligheter](../../by-pattern/en/hook-lista-med-hemligheter.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Lista med hemligheter](../../../by-pattern/en/hook-lista-med-hemligheter.md) examples
 
 ## Video Info
 

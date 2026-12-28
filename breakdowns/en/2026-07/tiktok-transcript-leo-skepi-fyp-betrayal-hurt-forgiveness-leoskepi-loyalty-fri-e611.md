@@ -91,8 +91,8 @@ You did to me what I never would have done to you. I don't want any type of frie
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Moral Contrast](../../by-pattern/en/hook-moral-contrast.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Moral Contrast](../../../by-pattern/en/hook-moral-contrast.md) examples
 
 ## Video Info
 

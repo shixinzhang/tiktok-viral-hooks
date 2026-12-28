@@ -2,7 +2,7 @@
 
 > 6 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Is Alina Ross Actually Candy Love](../../breakdowns/zh-CN/2026-05/tiktok-transcript-is-alina-ross-actually-candy-love-influencer-celebrity-candy-2a7b.md) — 10.1M views · `entertainment` · 2026-05-24

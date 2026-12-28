@@ -111,8 +111,8 @@ Do you think Jesus was resurrected? It is not possible for 1 human being. I cann
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Provocative Question](../../by-pattern/zh-CN/hook-provocative-question.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Provocative Question](../../../by-pattern/zh-CN/hook-provocative-question.md) examples
 
 ## Video Info
 

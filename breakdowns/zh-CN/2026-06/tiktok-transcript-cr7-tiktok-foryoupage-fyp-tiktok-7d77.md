@@ -96,8 +96,8 @@ We haven't even made a movie yet. Just a name reveal! Cause it made the whole wo
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity Gap + Bold Claim](../../by-pattern/zh-CN/hook-curiosity-gap-bold-claim.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity Gap + Bold Claim](../../../by-pattern/zh-CN/hook-curiosity-gap-bold-claim.md) examples
 
 ## Video Info
 

@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Authority + Consequence](../../by-pattern/zh-CN/hook-authority-consequence.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Authority + Consequence](../../../by-pattern/zh-CN/hook-authority-consequence.md) examples
 
 ## Video Info
 

@@ -99,8 +99,8 @@
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Curiosity Gap](../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Curiosity Gap](../../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
 
 ## Video Info
 

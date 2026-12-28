@@ -63,8 +63,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Mystery Statement](../../by-pattern/zh-CN/hook-mystery-statement.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Mystery Statement](../../../by-pattern/zh-CN/hook-mystery-statement.md) examples
 
 ## Video Info
 

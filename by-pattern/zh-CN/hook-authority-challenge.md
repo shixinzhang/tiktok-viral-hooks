@@ -1,8 +1,8 @@
-# Hook Pattern: Authority Challenge
+# Hook Pattern: Authority challenge
 
 > 2 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Dave Ramsey Refuses Billion Dollar Zero-Interest Loan](../../breakdowns/zh-CN/2026-07/tiktok-transcript-dave-ramsey-is-crazy-for-this-businesscoach-daveramsey-finan-ce5d.md) — 3.3M views · `finance` · 2026-07-01

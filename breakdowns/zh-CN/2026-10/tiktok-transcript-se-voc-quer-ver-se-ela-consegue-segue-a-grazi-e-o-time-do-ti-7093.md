@@ -141,8 +141,8 @@ essa é a Graziele mais conhecida como Grazi ela decidiu junto com o noivo que o
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Character Introduction with Bold Claim](../../by-pattern/zh-CN/hook-character-introduction-with-bold-claim.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Character Introduction with Bold Claim](../../../by-pattern/zh-CN/hook-character-introduction-with-bold-claim.md) examples
 
 ## Video Info
 

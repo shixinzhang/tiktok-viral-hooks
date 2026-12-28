@@ -96,8 +96,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity gap + surprising fact](../../by-pattern/en/hook-curiosity-gap-surprising-fact.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity gap + surprising fact](../../../by-pattern/en/hook-curiosity-gap-surprising-fact.md) examples
 
 ## Video Info
 

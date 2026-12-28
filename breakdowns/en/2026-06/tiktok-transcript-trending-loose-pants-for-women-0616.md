@@ -94,8 +94,8 @@ Is it really cuter? Trending Trousers to strength The class he used to be There 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical Question](../../by-pattern/en/hook-rhetorical-question.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical Question](../../../by-pattern/en/hook-rhetorical-question.md) examples
 
 ## Video Info
 

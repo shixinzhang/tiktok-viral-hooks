@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Authority Challenge](../../by-pattern/en/hook-authority-challenge.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Authority Challenge](../../../by-pattern/en/hook-authority-challenge.md) examples
 
 ## Video Info
 

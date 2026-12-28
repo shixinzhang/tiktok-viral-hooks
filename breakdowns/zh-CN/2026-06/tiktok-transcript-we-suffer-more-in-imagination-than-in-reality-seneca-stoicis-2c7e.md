@@ -102,8 +102,8 @@ But what if I fail? What if it doesn't work? What if people laugh at me? We suff
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Rhetorical questions + contrast](../../by-pattern/zh-CN/hook-rhetorical-questions-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Rhetorical questions + contrast](../../../by-pattern/zh-CN/hook-rhetorical-questions-contrast.md) examples
 
 ## Video Info
 

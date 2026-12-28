@@ -82,8 +82,8 @@ Algorithmic reach: **آمنوا, كل نفس, الموت** (broad, searchable fa
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Divine Address](../../by-pattern/en/hook-divine-address.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Divine Address](../../../by-pattern/en/hook-divine-address.md) examples
 
 ## Video Info
 

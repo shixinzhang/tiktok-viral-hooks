@@ -85,8 +85,8 @@ Babe! Oh, my god. Oh, my god. What? What are you eating now? What? What could yo
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Surprise and escalating curiosity](../../by-pattern/zh-CN/hook-surprise-and-escalating-curiosity.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Surprise and escalating curiosity](../../../by-pattern/zh-CN/hook-surprise-and-escalating-curiosity.md) examples
 
 ## Video Info
 

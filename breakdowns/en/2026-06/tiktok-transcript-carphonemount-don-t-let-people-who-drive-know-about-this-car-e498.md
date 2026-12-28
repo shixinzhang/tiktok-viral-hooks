@@ -65,8 +65,8 @@ Outro
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Musical Hook](../../by-pattern/en/hook-musical-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Musical Hook](../../../by-pattern/en/hook-musical-hook.md) examples
 
 ## Video Info
 

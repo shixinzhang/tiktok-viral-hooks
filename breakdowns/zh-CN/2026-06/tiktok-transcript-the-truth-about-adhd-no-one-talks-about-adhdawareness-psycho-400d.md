@@ -93,8 +93,8 @@ according to psychology one of the hardest parts of having a d H d is this when 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Relatable Revelation](../../by-pattern/zh-CN/hook-relatable-revelation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Relatable Revelation](../../../by-pattern/zh-CN/hook-relatable-revelation.md) examples
 
 ## Video Info
 

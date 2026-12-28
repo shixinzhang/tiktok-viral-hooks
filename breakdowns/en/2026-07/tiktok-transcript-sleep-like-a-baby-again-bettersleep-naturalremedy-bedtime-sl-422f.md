@@ -98,8 +98,8 @@ Can't sleep at night. Tired of endless tossing and turning. Brain won't shut off
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Pain point empathy](../../by-pattern/en/hook-pain-point-empathy.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Pain point empathy](../../../by-pattern/en/hook-pain-point-empathy.md) examples
 
 ## Video Info
 

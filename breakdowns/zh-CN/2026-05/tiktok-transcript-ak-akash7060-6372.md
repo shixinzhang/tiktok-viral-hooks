@@ -71,8 +71,8 @@ I couldn’t love anyone anymore after you left This love was not born of me. To
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Emotional confession](../../by-pattern/zh-CN/hook-emotional-confession.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Emotional confession](../../../by-pattern/zh-CN/hook-emotional-confession.md) examples
 
 ## Video Info
 

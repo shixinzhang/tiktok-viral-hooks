@@ -84,8 +84,8 @@ Dude, why are you so pale? Aren't you getting enough nutrients? Man, you're clue
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Personification & Challenge](../../by-pattern/en/hook-personification-challenge.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Personification & Challenge](../../../by-pattern/en/hook-personification-challenge.md) examples
 
 ## Video Info
 

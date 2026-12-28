@@ -99,8 +99,8 @@ Why are you going to spend a lot on courses very expensive soap operas? If I am 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical Question + Metaphor](../../by-pattern/zh-CN/hook-rhetorical-question-metaphor.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical Question + Metaphor](../../../by-pattern/zh-CN/hook-rhetorical-question-metaphor.md) examples
 
 ## Video Info
 

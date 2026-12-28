@@ -90,8 +90,8 @@ Everyone saying to stretch it and stick it. I'm only doing the top to see if the
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Contrast/Comparison Challenge](../../by-pattern/zh-CN/hook-contrast-comparison-challenge.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Contrast/Comparison Challenge](../../../by-pattern/zh-CN/hook-contrast-comparison-challenge.md) examples
 
 ## Video Info
 

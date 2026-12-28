@@ -75,8 +75,8 @@ If you have the sign, your biggest opportunity may come far from home. If you ha
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Mysterious conditional promise](../../by-pattern/en/hook-mysterious-conditional-promise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Mysterious conditional promise](../../../by-pattern/en/hook-mysterious-conditional-promise.md) examples
 
 ## Video Info
 

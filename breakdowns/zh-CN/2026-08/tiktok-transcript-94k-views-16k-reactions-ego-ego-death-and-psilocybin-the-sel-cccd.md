@@ -173,8 +173,8 @@ Most people spend their entire life defending a version of themselves they never
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Provocative statement + immediate challenge](../../by-pattern/zh-CN/hook-provocative-statement-immediate-challenge.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Provocative statement + immediate challenge](../../../by-pattern/zh-CN/hook-provocative-statement-immediate-challenge.md) examples
 
 ## Video Info
 

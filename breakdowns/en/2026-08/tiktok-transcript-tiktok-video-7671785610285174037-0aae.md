@@ -100,8 +100,8 @@ what i don't understand is that you didn't give me respect during my relationshi
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct accusation](../../by-pattern/en/hook-direct-accusation.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct accusation](../../../by-pattern/en/hook-direct-accusation.md) examples
 
 ## Video Info
 

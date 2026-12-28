@@ -97,8 +97,8 @@ Like, me and my girl just broke up, and I can't stop thinking about her. What do
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct question hook](../../by-pattern/zh-CN/hook-direct-question-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct question hook](../../../by-pattern/zh-CN/hook-direct-question-hook.md) examples
 
 ## Video Info
 

@@ -91,8 +91,8 @@ Tes clients négocient ton tarif parce que tu leur donnes la permission. Trois r
 
 ## Browse More
 
-- All [marketing](../../by-niche/en/marketing.md) breakdowns
-- All [Blame-Shift Pattern](../../by-pattern/en/hook-blame-shift-pattern.md) examples
+- All [marketing](../../../by-niche/en/marketing.md) breakdowns
+- All [Blame-Shift Pattern](../../../by-pattern/en/hook-blame-shift-pattern.md) examples
 
 ## Video Info
 

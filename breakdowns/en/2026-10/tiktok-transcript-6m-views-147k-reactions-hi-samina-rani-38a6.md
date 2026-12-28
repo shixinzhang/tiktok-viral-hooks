@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Call to Action with Curiosity](../../by-pattern/en/hook-direct-call-to-action-with-curiosity.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Call to Action with Curiosity](../../../by-pattern/en/hook-direct-call-to-action-with-curiosity.md) examples
 
 ## Video Info
 

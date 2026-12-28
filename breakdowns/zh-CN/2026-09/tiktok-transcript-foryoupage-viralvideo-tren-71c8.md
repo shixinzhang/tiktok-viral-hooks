@@ -89,8 +89,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Mutual Action Contrast](../../by-pattern/zh-CN/hook-mutual-action-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Mutual Action Contrast](../../../by-pattern/zh-CN/hook-mutual-action-contrast.md) examples
 
 ## Video Info
 

@@ -81,8 +81,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Irony of Life](../../by-pattern/zh-CN/hook-irony-of-life.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Irony of Life](../../../by-pattern/zh-CN/hook-irony-of-life.md) examples
 
 ## Video Info
 

@@ -88,8 +88,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [brutal truth reveal](../../by-pattern/zh-CN/hook-brutal-truth-reveal.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [brutal truth reveal](../../../by-pattern/zh-CN/hook-brutal-truth-reveal.md) examples
 
 ## Video Info
 

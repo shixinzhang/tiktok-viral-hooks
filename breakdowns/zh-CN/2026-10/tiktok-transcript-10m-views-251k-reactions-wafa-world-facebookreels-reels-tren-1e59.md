@@ -81,8 +81,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Problem-Solution with Vulnerability](../../by-pattern/zh-CN/hook-problem-solution-with-vulnerability.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Problem-Solution with Vulnerability](../../../by-pattern/zh-CN/hook-problem-solution-with-vulnerability.md) examples
 
 ## Video Info
 

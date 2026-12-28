@@ -114,8 +114,8 @@ merhabalar merhabalar sen cevaplancan daha geçen gün konuştuk orda hakkını 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Emotional Quote Recall](../../by-pattern/zh-CN/hook-emotional-quote-recall.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Emotional Quote Recall](../../../by-pattern/zh-CN/hook-emotional-quote-recall.md) examples
 
 ## Video Info
 

@@ -75,8 +75,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Controversial Statement](../../by-pattern/en/hook-controversial-statement.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Controversial Statement](../../../by-pattern/en/hook-controversial-statement.md) examples
 
 ## Video Info
 

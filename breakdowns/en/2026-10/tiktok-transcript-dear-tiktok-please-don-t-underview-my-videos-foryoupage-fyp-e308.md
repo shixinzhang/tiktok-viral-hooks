@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [shocking fact](../../by-pattern/en/hook-shocking-fact.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [shocking fact](../../../by-pattern/en/hook-shocking-fact.md) examples
 
 ## Video Info
 

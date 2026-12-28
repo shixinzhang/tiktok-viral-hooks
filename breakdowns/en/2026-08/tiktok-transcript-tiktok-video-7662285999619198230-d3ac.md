@@ -110,8 +110,8 @@ you have 15/2 for God you have them please send this verse to the Bible to 1 fri
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct call-to-action with urgency](../../by-pattern/en/hook-direct-call-to-action-with-urgency.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct call-to-action with urgency](../../../by-pattern/en/hook-direct-call-to-action-with-urgency.md) examples
 
 ## Video Info
 

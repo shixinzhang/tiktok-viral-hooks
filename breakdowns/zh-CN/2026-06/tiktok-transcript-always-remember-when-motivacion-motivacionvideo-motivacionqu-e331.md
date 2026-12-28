@@ -78,8 +78,8 @@ Always remember, when you have a beautiful heart, pure intentions
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Reversal of expectation](../../by-pattern/zh-CN/hook-reversal-of-expectation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Reversal of expectation](../../../by-pattern/zh-CN/hook-reversal-of-expectation.md) examples
 
 ## Video Info
 

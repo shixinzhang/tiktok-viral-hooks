@@ -92,8 +92,8 @@ Is Alina Ross actually candy love? If you don't know who Candy Love is, she is c
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Rhetorical Question](../../by-pattern/en/hook-rhetorical-question.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Rhetorical Question](../../../by-pattern/en/hook-rhetorical-question.md) examples
 
 ## Video Info
 

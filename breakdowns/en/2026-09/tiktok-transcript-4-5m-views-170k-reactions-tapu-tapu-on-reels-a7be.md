@@ -63,8 +63,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Benefit Promise](../../by-pattern/en/hook-direct-benefit-promise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Benefit Promise](../../../by-pattern/en/hook-direct-benefit-promise.md) examples
 
 ## Video Info
 

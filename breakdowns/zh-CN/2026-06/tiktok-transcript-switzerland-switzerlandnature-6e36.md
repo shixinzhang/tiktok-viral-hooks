@@ -132,8 +132,8 @@ A country where there has been no war for five hundred years. Where money is saf
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity gap with contrast](../../by-pattern/zh-CN/hook-curiosity-gap-with-contrast.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity gap with contrast](../../../by-pattern/zh-CN/hook-curiosity-gap-with-contrast.md) examples
 
 ## Video Info
 

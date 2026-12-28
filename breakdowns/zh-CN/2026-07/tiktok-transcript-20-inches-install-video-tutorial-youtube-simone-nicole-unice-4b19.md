@@ -95,8 +95,8 @@ Every time I'm out and people ask me how I get my hair like this, look how good 
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Curiosity gap + social proof](../../by-pattern/zh-CN/hook-curiosity-gap-social-proof.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Curiosity gap + social proof](../../../by-pattern/zh-CN/hook-curiosity-gap-social-proof.md) examples
 
 ## Video Info
 

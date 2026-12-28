@@ -74,8 +74,8 @@ I'm in love with this sentence. Just because you could be doing more doesn't
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Reframe](../../by-pattern/zh-CN/hook-reframe.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Reframe](../../../by-pattern/zh-CN/hook-reframe.md) examples
 
 ## Video Info
 

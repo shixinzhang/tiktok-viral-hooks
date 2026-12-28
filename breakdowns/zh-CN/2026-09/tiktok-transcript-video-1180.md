@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Nonsense Rhyme](../../by-pattern/zh-CN/hook-nonsense-rhyme.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Nonsense Rhyme](../../../by-pattern/zh-CN/hook-nonsense-rhyme.md) examples
 
 ## Video Info
 

@@ -77,8 +77,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Reverse Psychology List](../../by-pattern/zh-CN/hook-reverse-psychology-list.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Reverse Psychology List](../../../by-pattern/zh-CN/hook-reverse-psychology-list.md) examples
 
 ## Video Info
 

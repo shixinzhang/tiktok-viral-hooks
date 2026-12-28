@@ -73,8 +73,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Shock Promise + Dare-to-Watch Challenge](../../by-pattern/en/hook-shock-promise-dare-to-watch-challenge.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Shock Promise + Dare-to-Watch Challenge](../../../by-pattern/en/hook-shock-promise-dare-to-watch-challenge.md) examples
 
 ## Video Info
 

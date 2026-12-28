@@ -94,8 +94,8 @@ If only a man had a body. Why does he crave the same love every day? But if he w
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Provocative Question](../../by-pattern/zh-CN/hook-provocative-question.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Provocative Question](../../../by-pattern/zh-CN/hook-provocative-question.md) examples
 
 ## Video Info
 

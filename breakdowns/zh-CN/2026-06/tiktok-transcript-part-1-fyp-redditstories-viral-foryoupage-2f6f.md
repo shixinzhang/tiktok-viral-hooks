@@ -131,8 +131,8 @@ Former gang leaders. What made you realize it wasn't the life for you? I was 18 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Personal anecdote with a name](../../by-pattern/zh-CN/hook-personal-anecdote-with-a-name.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Personal anecdote with a name](../../../by-pattern/zh-CN/hook-personal-anecdote-with-a-name.md) examples
 
 ## Video Info
 

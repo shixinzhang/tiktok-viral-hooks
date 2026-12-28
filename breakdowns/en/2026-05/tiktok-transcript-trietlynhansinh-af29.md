@@ -95,8 +95,8 @@ A woman is married and another man is flirting. Don't be proud. Don't think that
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Contrasting scenario + direct command](../../by-pattern/en/hook-contrasting-scenario-direct-command.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Contrasting scenario + direct command](../../../by-pattern/en/hook-contrasting-scenario-direct-command.md) examples
 
 ## Video Info
 

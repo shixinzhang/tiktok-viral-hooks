@@ -87,8 +87,8 @@ oi people so neither nor say what's going on and unfortunately i have to speak h
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct address + reluctant confession](../../by-pattern/en/hook-direct-address-reluctant-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct address + reluctant confession](../../../by-pattern/en/hook-direct-address-reluctant-confession.md) examples
 
 ## Video Info
 

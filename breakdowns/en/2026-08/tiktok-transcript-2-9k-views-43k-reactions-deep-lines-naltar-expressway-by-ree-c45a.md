@@ -104,8 +104,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct advice with negative consequence](../../by-pattern/en/hook-direct-advice-with-negative-consequence.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct advice with negative consequence](../../../by-pattern/en/hook-direct-advice-with-negative-consequence.md) examples
 
 ## Video Info
 

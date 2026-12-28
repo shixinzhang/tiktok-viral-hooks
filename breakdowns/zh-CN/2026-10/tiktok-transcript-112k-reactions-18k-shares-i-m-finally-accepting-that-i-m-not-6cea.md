@@ -78,8 +78,8 @@ I finally accept that I'm not anyone's first choice. But I've learned not to cha
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Vulnerable Admission + Empowering Turn](../../by-pattern/zh-CN/hook-vulnerable-admission-empowering-turn.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Vulnerable Admission + Empowering Turn](../../../by-pattern/zh-CN/hook-vulnerable-admission-empowering-turn.md) examples
 
 ## Video Info
 

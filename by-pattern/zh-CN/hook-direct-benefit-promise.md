@@ -2,7 +2,7 @@
 
 > 2 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [10 Ways to Increase Your Value in Life](../../breakdowns/zh-CN/2026-09/tiktok-transcript-4-5m-views-170k-reactions-tapu-tapu-on-reels-a7be.md) — 1.6M views · `other` · 2026-09-14

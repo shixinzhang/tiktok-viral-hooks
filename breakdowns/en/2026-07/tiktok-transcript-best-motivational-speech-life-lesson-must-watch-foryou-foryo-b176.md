@@ -80,8 +80,8 @@ Your mom is the only person in your life who loves you more than she loves herse
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contrast/Comparison](../../by-pattern/en/hook-contrast-comparison.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contrast/Comparison](../../../by-pattern/en/hook-contrast-comparison.md) examples
 
 ## Video Info
 

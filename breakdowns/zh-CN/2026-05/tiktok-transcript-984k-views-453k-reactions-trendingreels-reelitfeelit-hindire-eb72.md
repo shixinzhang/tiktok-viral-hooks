@@ -85,8 +85,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrasting Assumption](../../by-pattern/zh-CN/hook-contrasting-assumption.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrasting Assumption](../../../by-pattern/zh-CN/hook-contrasting-assumption.md) examples
 
 ## Video Info
 

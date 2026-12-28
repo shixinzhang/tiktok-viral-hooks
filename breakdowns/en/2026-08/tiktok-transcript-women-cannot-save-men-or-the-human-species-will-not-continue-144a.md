@@ -129,8 +129,8 @@ There is a biological reason that women cannot awaken men, that we cannot save y
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Provocative claim](../../by-pattern/en/hook-provocative-claim.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Provocative claim](../../../by-pattern/en/hook-provocative-claim.md) examples
 
 ## Video Info
 

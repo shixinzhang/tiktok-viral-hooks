@@ -72,8 +72,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Numbered list with urgent warning](../../by-pattern/zh-CN/hook-numbered-list-with-urgent-warning.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Numbered list with urgent warning](../../../by-pattern/zh-CN/hook-numbered-list-with-urgent-warning.md) examples
 
 ## Video Info
 

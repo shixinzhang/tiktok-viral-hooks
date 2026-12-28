@@ -73,8 +73,8 @@ one day you will wake up as usual, you'll be eating breakfast, you will brush yo
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Relatable mundane setup with twist](../../by-pattern/en/hook-relatable-mundane-setup-with-twist.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Relatable mundane setup with twist](../../../by-pattern/en/hook-relatable-mundane-setup-with-twist.md) examples
 
 ## Video Info
 

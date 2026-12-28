@@ -74,8 +74,8 @@ I'm gonna say this and I'm gonna get the fuck out of here, nigga. That song is s
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Urgent declaration + immediate exit](../../by-pattern/en/hook-urgent-declaration-immediate-exit.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Urgent declaration + immediate exit](../../../by-pattern/en/hook-urgent-declaration-immediate-exit.md) examples
 
 ## Video Info
 

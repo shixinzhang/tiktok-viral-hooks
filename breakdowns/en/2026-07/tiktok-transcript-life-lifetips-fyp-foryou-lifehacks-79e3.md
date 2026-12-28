@@ -123,8 +123,8 @@ life hacks that 99% of people don't know 1 don't panic if your key falls into di
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Exclusivity + numbered list](../../by-pattern/en/hook-exclusivity-numbered-list.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Exclusivity + numbered list](../../../by-pattern/en/hook-exclusivity-numbered-list.md) examples
 
 ## Video Info
 

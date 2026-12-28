@@ -93,8 +93,8 @@ Chinerre, look at me now, Williams, please just stay on your side. Don't come ne
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Conflict Hook](../../by-pattern/en/hook-conflict-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Conflict Hook](../../../by-pattern/en/hook-conflict-hook.md) examples
 
 ## Video Info
 

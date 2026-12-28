@@ -86,8 +86,8 @@ Hey, hurry up and take the fresh bananas. Nice! That should sell for a fortune i
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Urgent command with reward](../../by-pattern/en/hook-urgent-command-with-reward.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Urgent command with reward](../../../by-pattern/en/hook-urgent-command-with-reward.md) examples
 
 ## Video Info
 

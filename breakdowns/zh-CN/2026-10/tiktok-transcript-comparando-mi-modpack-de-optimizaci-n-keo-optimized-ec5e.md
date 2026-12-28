@@ -138,8 +138,8 @@ esta persona está comparando mi mod pack de optimización con el suyo que se ll
 
 ## Browse More
 
-- All [tech](../../by-niche/zh-CN/tech.md) breakdowns
-- All [Comparison Challenge](../../by-pattern/zh-CN/hook-comparison-challenge.md) examples
+- All [tech](../../../by-niche/zh-CN/tech.md) breakdowns
+- All [Comparison Challenge](../../../by-pattern/zh-CN/hook-comparison-challenge.md) examples
 
 ## Video Info
 

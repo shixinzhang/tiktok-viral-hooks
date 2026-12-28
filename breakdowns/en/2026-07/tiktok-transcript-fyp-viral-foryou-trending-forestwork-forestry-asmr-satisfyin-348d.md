@@ -64,8 +64,8 @@ ye
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Single-word agreement](../../by-pattern/en/hook-single-word-agreement.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Single-word agreement](../../../by-pattern/en/hook-single-word-agreement.md) examples
 
 ## Video Info
 

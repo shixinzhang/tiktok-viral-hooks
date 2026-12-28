@@ -2,7 +2,7 @@
 
 > 2 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Sweet Potatoes Argue Over Sunlight Exposure](../../breakdowns/zh-CN/2026-07/tiktok-transcript-2-9m-views-24k-reactions-never-let-sweet-potatoes-stick-out-260c.md) — 1.5M views · `other` · 2026-07-16

@@ -134,8 +134,8 @@ Bili na po kayo! Mura na lang po! One hundred na lang po! Isang kilo! Fresh na f
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct address with urgency and sensory appeal](../../by-pattern/zh-CN/hook-direct-address-with-urgency-and-sensory-appeal.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct address with urgency and sensory appeal](../../../by-pattern/zh-CN/hook-direct-address-with-urgency-and-sensory-appeal.md) examples
 
 ## Video Info
 

@@ -104,8 +104,8 @@ Incredible! These tricks were shared with me by a phone store owner. 1. Dropped 
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [Authority/Insider Knowledge](../../by-pattern/en/hook-authority-insider-knowledge.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [Authority/Insider Knowledge](../../../by-pattern/en/hook-authority-insider-knowledge.md) examples
 
 ## Video Info
 

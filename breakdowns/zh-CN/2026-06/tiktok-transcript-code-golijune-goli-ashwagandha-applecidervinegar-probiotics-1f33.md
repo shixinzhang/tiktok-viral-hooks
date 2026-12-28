@@ -93,8 +93,8 @@ You wake up and realize it's finally July. You look outside and see everyone's e
 
 ## Browse More
 
-- All [fitness](../../by-niche/zh-CN/fitness.md) breakdowns
-- All [Regret & Urgency](../../by-pattern/zh-CN/hook-regret-urgency.md) examples
+- All [fitness](../../../by-niche/zh-CN/fitness.md) breakdowns
+- All [Regret & Urgency](../../../by-pattern/zh-CN/hook-regret-urgency.md) examples
 
 ## Video Info
 

@@ -86,8 +86,8 @@ I was hired to sing and give a virtual serenade to his girlfriend and that's wha
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mystery Setup](../../by-pattern/en/hook-mystery-setup.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mystery Setup](../../../by-pattern/en/hook-mystery-setup.md) examples
 
 ## Video Info
 

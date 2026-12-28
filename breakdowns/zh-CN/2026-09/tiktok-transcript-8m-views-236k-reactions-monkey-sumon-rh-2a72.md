@@ -80,8 +80,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Cultural Name-Drop](../../by-pattern/zh-CN/hook-cultural-name-drop.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Cultural Name-Drop](../../../by-pattern/zh-CN/hook-cultural-name-drop.md) examples
 
 ## Video Info
 

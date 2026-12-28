@@ -114,8 +114,8 @@ Camera ready? Bus is moving! Actio
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Immediate action call](../../by-pattern/zh-CN/hook-immediate-action-call.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Immediate action call](../../../by-pattern/zh-CN/hook-immediate-action-call.md) examples
 
 ## Video Info
 

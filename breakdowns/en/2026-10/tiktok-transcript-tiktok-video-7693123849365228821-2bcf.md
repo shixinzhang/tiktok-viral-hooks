@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [shock confession](../../by-pattern/en/hook-shock-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [shock confession](../../../by-pattern/en/hook-shock-confession.md) examples
 
 ## Video Info
 

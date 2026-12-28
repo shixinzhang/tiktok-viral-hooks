@@ -100,8 +100,8 @@ Soy consciente del error que cometí y del daño que te causé. No lo digo por d
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct accountability](../../by-pattern/en/hook-direct-accountability.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct accountability](../../../by-pattern/en/hook-direct-accountability.md) examples
 
 ## Video Info
 

@@ -74,8 +74,8 @@ _(transcript not available)_
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Incomplete / Unverifiable](../../by-pattern/zh-CN/hook-incomplete-unverifiable.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Incomplete / Unverifiable](../../../by-pattern/zh-CN/hook-incomplete-unverifiable.md) examples
 
 ## Video Info
 

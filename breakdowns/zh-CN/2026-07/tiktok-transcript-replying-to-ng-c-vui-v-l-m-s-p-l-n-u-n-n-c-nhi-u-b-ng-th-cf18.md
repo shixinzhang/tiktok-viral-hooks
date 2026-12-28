@@ -92,8 +92,8 @@ So, on your first day as a boss, what did you report? If you come today, you cle
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical question with unexpected twist](../../by-pattern/zh-CN/hook-rhetorical-question-with-unexpected-twist.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical question with unexpected twist](../../../by-pattern/zh-CN/hook-rhetorical-question-with-unexpected-twist.md) examples
 
 ## Video Info
 

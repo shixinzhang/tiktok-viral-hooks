@@ -92,8 +92,8 @@ papá esta carta es para ti porque aunque siempre serás el primer hombre que m�
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contrasting Emotion](../../by-pattern/en/hook-contrasting-emotion.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contrasting Emotion](../../../by-pattern/en/hook-contrasting-emotion.md) examples
 
 ## Video Info
 

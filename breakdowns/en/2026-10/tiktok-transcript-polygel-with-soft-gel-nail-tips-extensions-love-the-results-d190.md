@@ -95,8 +95,8 @@ And you got me like, girl, what you want from me? What you want from me? And tri
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Question Hook](../../by-pattern/en/hook-direct-question-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Question Hook](../../../by-pattern/en/hook-direct-question-hook.md) examples
 
 ## Video Info
 

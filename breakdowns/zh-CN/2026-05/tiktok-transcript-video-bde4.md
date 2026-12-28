@@ -119,8 +119,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Mystery Hook](../../by-pattern/zh-CN/hook-mystery-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Mystery Hook](../../../by-pattern/zh-CN/hook-mystery-hook.md) examples
 
 ## Video Info
 

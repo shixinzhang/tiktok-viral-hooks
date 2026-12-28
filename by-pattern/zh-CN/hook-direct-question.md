@@ -2,7 +2,7 @@
 
 > 4 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Why Don't You Come on Messenger](../../breakdowns/zh-CN/2026-09/tiktok-transcript-14m-views-339k-reactions-03045658506-31e0.md) — 4.2M views · `other` · 2026-09-25

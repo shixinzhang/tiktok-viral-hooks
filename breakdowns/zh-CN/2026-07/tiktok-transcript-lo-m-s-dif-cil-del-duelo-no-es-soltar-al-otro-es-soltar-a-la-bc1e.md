@@ -82,8 +82,8 @@ the hardest part of the mourning it's not just letting go of the other but to le
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Unexpected twist on a common idea](../../by-pattern/zh-CN/hook-unexpected-twist-on-a-common-idea.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Unexpected twist on a common idea](../../../by-pattern/zh-CN/hook-unexpected-twist-on-a-common-idea.md) examples
 
 ## Video Info
 

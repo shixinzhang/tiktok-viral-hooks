@@ -76,8 +76,8 @@ Gonna do with your life Oh daddy do you know you're still number one But girls t
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Question + Compliment Hook](../../by-pattern/zh-CN/hook-question-compliment-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Question + Compliment Hook](../../../by-pattern/zh-CN/hook-question-compliment-hook.md) examples
 
 ## Video Info
 

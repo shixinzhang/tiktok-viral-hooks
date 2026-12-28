@@ -93,8 +93,8 @@ Kacang lupakan kulit berlaku sebab makan kacang saja. Cuba makan sekali dengan k
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Reframe the familiar proverb](../../by-pattern/zh-CN/hook-reframe-the-familiar-proverb.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Reframe the familiar proverb](../../../by-pattern/zh-CN/hook-reframe-the-familiar-proverb.md) examples
 
 ## Video Info
 

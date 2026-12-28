@@ -95,8 +95,8 @@ Sinong nanakit sa anak ko? Anak, hindi ka ba magpapahatid? Mag-jeep na lang ako,
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Protective Parent Confrontation](../../by-pattern/zh-CN/hook-protective-parent-confrontation.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Protective Parent Confrontation](../../../by-pattern/zh-CN/hook-protective-parent-confrontation.md) examples
 
 ## Video Info
 

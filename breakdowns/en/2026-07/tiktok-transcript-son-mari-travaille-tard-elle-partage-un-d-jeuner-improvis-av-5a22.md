@@ -145,8 +145,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Setup with a phone call](../../by-pattern/en/hook-setup-with-a-phone-call.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Setup with a phone call](../../../by-pattern/en/hook-setup-with-a-phone-call.md) examples
 
 ## Video Info
 

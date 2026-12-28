@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Shock Reveal](../../by-pattern/en/hook-shock-reveal.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Shock Reveal](../../../by-pattern/en/hook-shock-reveal.md) examples
 
 ## Video Info
 

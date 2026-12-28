@@ -98,8 +98,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contrast & Warning](../../by-pattern/en/hook-contrast-warning.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contrast & Warning](../../../by-pattern/en/hook-contrast-warning.md) examples
 
 ## Video Info
 

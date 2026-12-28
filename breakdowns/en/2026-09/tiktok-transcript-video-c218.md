@@ -114,8 +114,8 @@ What do you mean you're pregnant? It was just the tip and I didn't even come. So
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Shocking denial](../../by-pattern/en/hook-shocking-denial.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Shocking denial](../../../by-pattern/en/hook-shocking-denial.md) examples
 
 ## Video Info
 

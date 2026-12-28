@@ -79,8 +79,8 @@ In your 40s, there's going to come a time in your life where you are going to ha
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Anticipatory dilemma](../../by-pattern/en/hook-anticipatory-dilemma.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Anticipatory dilemma](../../../by-pattern/en/hook-anticipatory-dilemma.md) examples
 
 ## Video Info
 

@@ -63,8 +63,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Benefit Promise](../../by-pattern/zh-CN/hook-direct-benefit-promise.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Benefit Promise](../../../by-pattern/zh-CN/hook-direct-benefit-promise.md) examples
 
 ## Video Info
 

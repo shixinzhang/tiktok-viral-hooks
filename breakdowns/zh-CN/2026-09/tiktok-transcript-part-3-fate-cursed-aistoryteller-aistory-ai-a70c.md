@@ -155,8 +155,8 @@ Williams, the deliverance you are looking for cannot be found by crying at this 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct Address & Spiritual Challenge](../../by-pattern/zh-CN/hook-direct-address-spiritual-challenge.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct Address & Spiritual Challenge](../../../by-pattern/zh-CN/hook-direct-address-spiritual-challenge.md) examples
 
 ## Video Info
 

@@ -70,8 +70,8 @@ Whoever manages to stop at the number 3.3.3 will wi
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Challenge with Prize](../../by-pattern/zh-CN/hook-challenge-with-prize.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Challenge with Prize](../../../by-pattern/zh-CN/hook-challenge-with-prize.md) examples
 
 ## Video Info
 

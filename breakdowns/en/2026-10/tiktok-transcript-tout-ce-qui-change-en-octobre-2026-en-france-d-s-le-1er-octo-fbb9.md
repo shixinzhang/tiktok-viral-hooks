@@ -102,8 +102,8 @@ Dès le 1ère octobre, les appels augmentent de 1,15 pour 101, revalorisation qu
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Date-triggered benefit increase announcement](../../by-pattern/en/hook-date-triggered-benefit-increase-announcement.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Date-triggered benefit increase announcement](../../../by-pattern/en/hook-date-triggered-benefit-increase-announcement.md) examples
 
 ## Video Info
 

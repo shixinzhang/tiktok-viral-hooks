@@ -101,8 +101,8 @@ I gotta make another video of this because. So I posted my Ramadan study today, 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Urgent Continuation](../../by-pattern/en/hook-urgent-continuation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Urgent Continuation](../../../by-pattern/en/hook-urgent-continuation.md) examples
 
 ## Video Info
 

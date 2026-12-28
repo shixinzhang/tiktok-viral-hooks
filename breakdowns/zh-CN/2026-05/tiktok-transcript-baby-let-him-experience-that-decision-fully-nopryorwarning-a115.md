@@ -90,8 +90,8 @@ If he looked at everything you brought to the table and still chose different, l
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Conditional Challenge](../../by-pattern/zh-CN/hook-conditional-challenge.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Conditional Challenge](../../../by-pattern/zh-CN/hook-conditional-challenge.md) examples
 
 ## Video Info
 

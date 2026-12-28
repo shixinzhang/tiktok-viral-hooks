@@ -96,8 +96,8 @@ in 16 years your daughter will not be able to buy a house it will not be afforda
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Future Shock + Emotional Stake](../../by-pattern/en/hook-future-shock-emotional-stake.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Future Shock + Emotional Stake](../../../by-pattern/en/hook-future-shock-emotional-stake.md) examples
 
 ## Video Info
 

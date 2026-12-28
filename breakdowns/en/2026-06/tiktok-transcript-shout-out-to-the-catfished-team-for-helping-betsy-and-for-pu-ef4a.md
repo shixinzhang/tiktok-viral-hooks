@@ -143,8 +143,8 @@ so Elon Musk is apparently having an affair with this 63 year old woman this sto
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Shocking Claim](../../by-pattern/en/hook-shocking-claim.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Shocking Claim](../../../by-pattern/en/hook-shocking-claim.md) examples
 
 ## Video Info
 

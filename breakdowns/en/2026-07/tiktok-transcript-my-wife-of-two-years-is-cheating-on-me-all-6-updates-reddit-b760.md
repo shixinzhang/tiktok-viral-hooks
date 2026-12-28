@@ -119,8 +119,8 @@ My wife of 2 years is cheating on me. All 6 updates today. I, male, 27, found ou
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Bombshell Opening](../../by-pattern/en/hook-bombshell-opening.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Bombshell Opening](../../../by-pattern/en/hook-bombshell-opening.md) examples
 
 ## Video Info
 

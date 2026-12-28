@@ -106,8 +106,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Repetitive command with escalating absurdity](../../by-pattern/zh-CN/hook-repetitive-command-with-escalating-absurdity.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Repetitive command with escalating absurdity](../../../by-pattern/zh-CN/hook-repetitive-command-with-escalating-absurdity.md) examples
 
 ## Video Info
 

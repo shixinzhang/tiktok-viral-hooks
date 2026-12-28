@@ -89,8 +89,8 @@ Be careful when you see somebody dressed from head to toe in designer clothes fl
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Cautionary reversal](../../by-pattern/zh-CN/hook-cautionary-reversal.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Cautionary reversal](../../../by-pattern/zh-CN/hook-cautionary-reversal.md) examples
 
 ## Video Info
 

@@ -95,8 +95,8 @@ Do you remember Dominic Mysterio? Dominic Mysterio tonight did what he had to do
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Rhetorical Question + Surprising Action](../../by-pattern/zh-CN/hook-rhetorical-question-surprising-action.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Rhetorical Question + Surprising Action](../../../by-pattern/zh-CN/hook-rhetorical-question-surprising-action.md) examples
 
 ## Video Info
 

@@ -108,8 +108,8 @@ You're the one he was meant to be. He's thinking about you right now. He's givin
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct address + certainty](../../by-pattern/zh-CN/hook-direct-address-certainty.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct address + certainty](../../../by-pattern/zh-CN/hook-direct-address-certainty.md) examples
 
 ## Video Info
 

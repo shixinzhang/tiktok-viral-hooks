@@ -74,8 +74,8 @@ Do you know the meaning of sunflowers? It means we'll always be stable with her.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Symbolism Reveal Question](../../by-pattern/zh-CN/hook-symbolism-reveal-question.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Symbolism Reveal Question](../../../by-pattern/zh-CN/hook-symbolism-reveal-question.md) examples
 
 ## Video Info
 

@@ -114,8 +114,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Hypothetical 'What If'](../../by-pattern/zh-CN/hook-hypothetical-what-if.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Hypothetical 'What If'](../../../by-pattern/zh-CN/hook-hypothetical-what-if.md) examples
 
 ## Video Info
 

@@ -67,8 +67,8 @@ No te preocupes, no
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Reassurance Repetition](../../by-pattern/zh-CN/hook-reassurance-repetition.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Reassurance Repetition](../../../by-pattern/zh-CN/hook-reassurance-repetition.md) examples
 
 ## Video Info
 

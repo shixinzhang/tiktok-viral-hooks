@@ -68,8 +68,8 @@ How the Paper Happened What is the happiest time in a good paper?
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical question with unexpected answer](../../by-pattern/en/hook-rhetorical-question-with-unexpected-answer.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical question with unexpected answer](../../../by-pattern/en/hook-rhetorical-question-with-unexpected-answer.md) examples
 
 ## Video Info
 

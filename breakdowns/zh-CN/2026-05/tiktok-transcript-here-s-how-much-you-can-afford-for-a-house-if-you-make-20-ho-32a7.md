@@ -86,8 +86,8 @@ Here's how much you can afford for a house if you make $20 an hour. First you ha
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Curiosity Gap + Specificity](../../by-pattern/zh-CN/hook-curiosity-gap-specificity.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Curiosity Gap + Specificity](../../../by-pattern/zh-CN/hook-curiosity-gap-specificity.md) examples
 
 ## Video Info
 

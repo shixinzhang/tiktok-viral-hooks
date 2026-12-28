@@ -106,8 +106,8 @@ as you mean like this I can't show you guys everything but I can tell you that t
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Curiosity Gap + Fear Reversal](../../by-pattern/en/hook-curiosity-gap-fear-reversal.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Curiosity Gap + Fear Reversal](../../../by-pattern/en/hook-curiosity-gap-fear-reversal.md) examples
 
 ## Video Info
 

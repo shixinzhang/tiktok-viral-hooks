@@ -138,8 +138,8 @@ làm thế nào để học nhanh hơn người khác và học được gần n
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity Gap + Problem-Solution](../../by-pattern/zh-CN/hook-curiosity-gap-problem-solution.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity Gap + Problem-Solution](../../../by-pattern/zh-CN/hook-curiosity-gap-problem-solution.md) examples
 
 ## Video Info
 

@@ -88,8 +88,8 @@ NB1. अगर आप आलू रात भपर भीगोकर सुब
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Numbered list of benefits](../../by-pattern/en/hook-numbered-list-of-benefits.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Numbered list of benefits](../../../by-pattern/en/hook-numbered-list-of-benefits.md) examples
 
 ## Video Info
 

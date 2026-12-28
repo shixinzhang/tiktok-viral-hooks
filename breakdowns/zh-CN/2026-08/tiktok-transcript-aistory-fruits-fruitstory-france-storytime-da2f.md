@@ -140,8 +140,8 @@ listen carefully I have enough strength to say it only once Johns the house of t
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [The Inheritance Twist](../../by-pattern/zh-CN/hook-the-inheritance-twist.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [The Inheritance Twist](../../../by-pattern/zh-CN/hook-the-inheritance-twist.md) examples
 
 ## Video Info
 

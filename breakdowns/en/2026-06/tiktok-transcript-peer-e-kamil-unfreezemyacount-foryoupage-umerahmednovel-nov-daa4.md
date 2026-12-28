@@ -81,8 +81,8 @@ We never get to that point in our lives. Where all relationships end. We are the
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Provocative Statement](../../by-pattern/en/hook-provocative-statement.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Provocative Statement](../../../by-pattern/en/hook-provocative-statement.md) examples
 
 ## Video Info
 

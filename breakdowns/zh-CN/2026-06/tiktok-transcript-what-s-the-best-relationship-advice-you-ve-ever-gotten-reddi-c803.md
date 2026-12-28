@@ -92,8 +92,8 @@ What's the best relationship advice you've ever gotten? My father gave me this a
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Question Hook](../../by-pattern/zh-CN/hook-question-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Question Hook](../../../by-pattern/zh-CN/hook-question-hook.md) examples
 
 ## Video Info
 

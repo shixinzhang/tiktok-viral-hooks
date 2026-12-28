@@ -106,8 +106,8 @@ Rare historical photos. Shoes from the 1800s made for crushing chestnuts. An 18t
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity gap with specific oddity](../../by-pattern/zh-CN/hook-curiosity-gap-with-specific-oddity.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity gap with specific oddity](../../../by-pattern/zh-CN/hook-curiosity-gap-with-specific-oddity.md) examples
 
 ## Video Info
 

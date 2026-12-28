@@ -115,8 +115,8 @@ Busy, I have something to tell you. I know we have two beautiful girl children a
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Confession](../../by-pattern/en/hook-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Confession](../../../by-pattern/en/hook-confession.md) examples
 
 ## Video Info
 

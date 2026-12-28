@@ -65,8 +65,8 @@ The Than
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Incomplete phrase](../../by-pattern/en/hook-incomplete-phrase.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Incomplete phrase](../../../by-pattern/en/hook-incomplete-phrase.md) examples
 
 ## Video Info
 

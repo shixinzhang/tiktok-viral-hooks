@@ -86,8 +86,8 @@ Dark psychology number one, if someone looks at you and constantly smiles, it me
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Listicle with curiosity gap](../../by-pattern/en/hook-listicle-with-curiosity-gap.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Listicle with curiosity gap](../../../by-pattern/en/hook-listicle-with-curiosity-gap.md) examples
 
 ## Video Info
 

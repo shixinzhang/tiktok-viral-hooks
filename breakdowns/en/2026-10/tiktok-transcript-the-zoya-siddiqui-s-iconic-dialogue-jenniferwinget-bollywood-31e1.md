@@ -76,8 +76,8 @@ God is the Most Merciful, the Most Merciful. We are taught from childhood. The l
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Divine Attribute Repetition](../../by-pattern/en/hook-divine-attribute-repetition.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Divine Attribute Repetition](../../../by-pattern/en/hook-divine-attribute-repetition.md) examples
 
 ## Video Info
 

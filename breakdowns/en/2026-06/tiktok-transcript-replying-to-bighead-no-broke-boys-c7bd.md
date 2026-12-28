@@ -81,8 +81,8 @@ Big homie, it sounds like you just don't have $10 to spend because this gives yo
 
 ## Browse More
 
-- All [fitness](../../by-niche/en/fitness.md) breakdowns
-- All [Challenge/Insult Hook](../../by-pattern/en/hook-challenge-insult-hook.md) examples
+- All [fitness](../../../by-niche/en/fitness.md) breakdowns
+- All [Challenge/Insult Hook](../../../by-pattern/en/hook-challenge-insult-hook.md) examples
 
 ## Video Info
 

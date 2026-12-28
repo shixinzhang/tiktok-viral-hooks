@@ -90,8 +90,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Value affirmation](../../by-pattern/zh-CN/hook-value-affirmation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Value affirmation](../../../by-pattern/zh-CN/hook-value-affirmation.md) examples
 
 ## Video Info
 

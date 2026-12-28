@@ -81,8 +81,8 @@ Hey, this is not my real hair. It's very easy to install. It's breathable.
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Surprise Reveal](../../by-pattern/zh-CN/hook-surprise-reveal.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Surprise Reveal](../../../by-pattern/zh-CN/hook-surprise-reveal.md) examples
 
 ## Video Info
 

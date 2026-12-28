@@ -72,8 +72,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Numbered list with urgent warning](../../by-pattern/en/hook-numbered-list-with-urgent-warning.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Numbered list with urgent warning](../../../by-pattern/en/hook-numbered-list-with-urgent-warning.md) examples
 
 ## Video Info
 

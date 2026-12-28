@@ -86,8 +86,8 @@ Words that pull **algorithmic reach**: *mindset, work hard, life, conquer* — t
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Repetition + Urgency](../../by-pattern/en/hook-repetition-urgency.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Repetition + Urgency](../../../by-pattern/en/hook-repetition-urgency.md) examples
 
 ## Video Info
 

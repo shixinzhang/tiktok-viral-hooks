@@ -78,8 +78,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Controversial Confession](../../by-pattern/en/hook-controversial-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Controversial Confession](../../../by-pattern/en/hook-controversial-confession.md) examples
 
 ## Video Info
 

@@ -2,7 +2,7 @@
 
 > 7 viral TikTok videos in this niche, with hook analysis and mind maps.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Join the Insiders Community Link in Bio](../../breakdowns/zh-CN/2026-07/tiktok-transcript-join-the-insiders-community-link-in-bio-financialliteracy-sa-fc9b.md) — 3.3M views · `Negative consequence + story setup` · 2026-07-16

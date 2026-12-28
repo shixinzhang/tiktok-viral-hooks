@@ -89,8 +89,8 @@ Have your bracelets ever been twisted? between each other Especially when packin
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Problem-Agitation](../../by-pattern/en/hook-problem-agitation.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Problem-Agitation](../../../by-pattern/en/hook-problem-agitation.md) examples
 
 ## Video Info
 

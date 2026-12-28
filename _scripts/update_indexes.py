@@ -57,7 +57,7 @@ def _collect() -> list[dict]:
         print(f"failed to read {ALL_VIDEOS}: {e}", file=sys.stderr)
         return items
 
-    for md_path in BREAKDOWNS_DIR.rglob("*.md"):
+    for md_path in sorted(BREAKDOWNS_DIR.rglob("*.md")):
         slug = md_path.stem
         meta = catalog.get(slug) or {}
         if not meta:
@@ -96,6 +96,21 @@ def _collect() -> list[dict]:
     return items
 
 
+def _refresh_navigation(env: Environment, items: list[dict]) -> None:
+    """Regenerate just the final navigation block, leaving the analysis untouched."""
+    template = env.get_template("browse.md.j2")
+    for item in items:
+        path = item["path"]
+        text = path.read_text(encoding="utf-8")
+        head, marker, tail = text.rpartition("\n## Browse More\n")
+        links, end, info = tail.partition("\n## Video Info\n")
+        if not marker or not end or not links.strip().startswith("- All ["):
+            raise ValueError(f"Missing navigation block in {path.name}")
+        new = head + "\n" + template.render(**item).rstrip() + "\n" + end + info
+        if new != text:
+            path.write_text(new, encoding="utf-8")
+
+
 def _relpath_from_index(item: dict, index_dir: Path) -> str:
     """Build a markdown link from an aggregation page (e.g. by-niche/en/foo.md)
     to a breakdown file. Both are absolute; use os.path.relpath so we get
@@ -113,12 +128,13 @@ def _write_aggregations(env: Environment, items: list[dict], group_key: str,
     for it in items:
         key = it.get(slug_key)
         if not key:
-            # Items without a normalized key (e.g. hook_pattern unknown) don't
-            # generate an aggregation page — they only show in Latest / niche.
-            continue
+            # Keep the legacy hook-unknown URL useful without promoting it on the homepage.
+            if group_key != "hook_pattern":
+                continue
+            key = "unknown"
         gk = (it["lang"], key)
         grouped.setdefault(gk, []).append(it)
-        titles.setdefault(gk, it.get(group_key) or key)
+        titles.setdefault(gk, it.get(group_key) or "Unclassified")
 
     for (lang, key), entries in grouped.items():
         if not key:
@@ -210,7 +226,7 @@ def _build_pattern_block(lang_items: list[dict], lang: str) -> str:
 
 
 def _build_latest_block(lang_items: list[dict], lang: str = "en") -> str:
-    lang_items = sorted(lang_items, key=lambda x: -int(x["views"] or 0))
+    lang_items = sorted(lang_items, key=lambda x: x["posted_date"], reverse=True)
     top = lang_items[:10]
     if not top:
         return "\n_No breakdowns published yet._\n"
@@ -255,6 +271,7 @@ def main() -> int:
                         "pattern_index.md.j2", "pattern_title",
                         path_prefix="hook-")
 
+    _refresh_navigation(env, items)
     _rewrite_readme(items, ROOT / "README.md", "en")
     _rewrite_readme(items, ROOT / "README.zh-CN.md", "zh-CN")
     return 0

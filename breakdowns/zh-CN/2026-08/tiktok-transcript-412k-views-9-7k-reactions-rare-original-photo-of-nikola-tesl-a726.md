@@ -102,8 +102,8 @@ And right here is the original photo of Nikola Tesla. Now, if you look at Nikola
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity Gap + Visual Contrast](../../by-pattern/zh-CN/hook-curiosity-gap-visual-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity Gap + Visual Contrast](../../../by-pattern/zh-CN/hook-curiosity-gap-visual-contrast.md) examples
 
 ## Video Info
 

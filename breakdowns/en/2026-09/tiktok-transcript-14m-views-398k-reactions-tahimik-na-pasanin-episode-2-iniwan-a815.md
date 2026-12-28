@@ -102,8 +102,8 @@ Nakakain na ba mga bata? Ewan ko. Alas sa is na. Ano ba Ramon? Pagod ako. Hindi 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Relatable Question](../../by-pattern/en/hook-relatable-question.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Relatable Question](../../../by-pattern/en/hook-relatable-question.md) examples
 
 ## Video Info
 

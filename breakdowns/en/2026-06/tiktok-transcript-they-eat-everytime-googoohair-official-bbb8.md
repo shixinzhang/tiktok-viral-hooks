@@ -110,8 +110,8 @@ They're not gonna look the best straighten. You look better when they're curled.
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Contrasting advice](../../by-pattern/en/hook-contrasting-advice.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Contrasting advice](../../../by-pattern/en/hook-contrasting-advice.md) examples
 
 ## Video Info
 

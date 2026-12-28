@@ -66,8 +66,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct Emotional Request](../../by-pattern/zh-CN/hook-direct-emotional-request.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct Emotional Request](../../../by-pattern/zh-CN/hook-direct-emotional-request.md) examples
 
 ## Video Info
 

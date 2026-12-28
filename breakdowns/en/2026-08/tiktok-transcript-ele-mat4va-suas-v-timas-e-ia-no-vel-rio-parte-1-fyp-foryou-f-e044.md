@@ -108,8 +108,8 @@ when children began to disappear in a major investigation has opened what was di
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mystery + Authority Twist](../../by-pattern/en/hook-mystery-authority-twist.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mystery + Authority Twist](../../../by-pattern/en/hook-mystery-authority-twist.md) examples
 
 ## Video Info
 

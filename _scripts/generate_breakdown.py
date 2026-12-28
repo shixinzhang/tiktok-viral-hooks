@@ -540,6 +540,14 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         _save_json(DATA_DIR / "all-videos.json", all_videos)
     print(f"processed {processed} item(s)", file=sys.stderr)
+    if not args.dry_run and not args.rerender_existing:
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with Path(summary).open("a", encoding="utf-8") as report:
+                report.write(f"### Breakdown generation\n\n{len(items)} candidates in the last "
+                             f"{args.since_hours} hours. {processed} new breakdowns generated.\n")
+        if not items:
+            print("::notice::No eligible breakdowns. Check recent public videos for completed analysis.")
     return 0
 
 

@@ -2,7 +2,7 @@
 
 > 8 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Reposted My Video Friends Views Problem](../../breakdowns/zh-CN/2026-08/tiktok-transcript-newaccount-unfreez-tiktok-6c9f.md) — 14.0M views · `other` · 2026-08-04

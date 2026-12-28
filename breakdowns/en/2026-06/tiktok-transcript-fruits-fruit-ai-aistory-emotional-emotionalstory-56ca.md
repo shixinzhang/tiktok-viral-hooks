@@ -91,8 +91,8 @@ Wow, that gorgeous girl drives me crazy. For every $100 in donations, I'll show 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Curiosity gap + Incentive](../../by-pattern/en/hook-curiosity-gap-incentive.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Curiosity gap + Incentive](../../../by-pattern/en/hook-curiosity-gap-incentive.md) examples
 
 ## Video Info
 

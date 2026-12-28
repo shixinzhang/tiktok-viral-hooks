@@ -111,8 +111,8 @@ this man was terribly embarrassed the companions of the others looked like princ
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrast & Embarrassment](../../by-pattern/zh-CN/hook-contrast-embarrassment.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrast & Embarrassment](../../../by-pattern/zh-CN/hook-contrast-embarrassment.md) examples
 
 ## Video Info
 

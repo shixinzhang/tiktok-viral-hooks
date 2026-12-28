@@ -126,8 +126,8 @@ Em trai không bóp Anh xin lỗi em nha Dạ rồi, anh muốn sao anh? Anh mu�
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Apology tease](../../by-pattern/zh-CN/hook-apology-tease.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Apology tease](../../../by-pattern/zh-CN/hook-apology-tease.md) examples
 
 ## Video Info
 

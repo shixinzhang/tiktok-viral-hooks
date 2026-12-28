@@ -92,8 +92,8 @@ Regardez ceci, lorsque cet homme pulvérise de la mousse sur le sol, elle se dil
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Visual Curiosity Gap](../../by-pattern/zh-CN/hook-visual-curiosity-gap.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Visual Curiosity Gap](../../../by-pattern/zh-CN/hook-visual-curiosity-gap.md) examples
 
 ## Video Info
 

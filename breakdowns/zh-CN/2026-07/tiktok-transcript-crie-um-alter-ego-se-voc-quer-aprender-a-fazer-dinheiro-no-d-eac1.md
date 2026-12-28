@@ -115,8 +115,8 @@ create an alter ego this will be the fastest way for you to reach your craziest 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct Promise](../../by-pattern/zh-CN/hook-direct-promise.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct Promise](../../../by-pattern/zh-CN/hook-direct-promise.md) examples
 
 ## Video Info
 

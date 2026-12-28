@@ -104,8 +104,8 @@ Stop rushing to buy a house just to say you own something. Guys, there's nothing
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Contrarian command](../../by-pattern/en/hook-contrarian-command.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Contrarian command](../../../by-pattern/en/hook-contrarian-command.md) examples
 
 ## Video Info
 

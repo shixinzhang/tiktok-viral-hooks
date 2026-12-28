@@ -131,8 +131,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Warning + Timeframe](../../by-pattern/zh-CN/hook-warning-timeframe.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Warning + Timeframe](../../../by-pattern/zh-CN/hook-warning-timeframe.md) examples
 
 ## Video Info
 

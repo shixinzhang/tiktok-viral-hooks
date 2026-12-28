@@ -113,8 +113,8 @@ mindmap
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Listicle Hook](../../by-pattern/zh-CN/hook-listicle-hook.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Listicle Hook](../../../by-pattern/zh-CN/hook-listicle-hook.md) examples
 
 ## Video Info
 

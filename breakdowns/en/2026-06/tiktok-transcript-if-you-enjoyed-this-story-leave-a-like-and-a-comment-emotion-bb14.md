@@ -115,8 +115,8 @@ Mr. Manuel, I've bought a new machine for the bakery. From now on, I won't need 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Unexpected dismissal](../../by-pattern/en/hook-unexpected-dismissal.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Unexpected dismissal](../../../by-pattern/en/hook-unexpected-dismissal.md) examples
 
 ## Video Info
 

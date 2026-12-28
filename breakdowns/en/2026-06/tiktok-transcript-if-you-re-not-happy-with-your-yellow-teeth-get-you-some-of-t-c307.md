@@ -71,8 +71,8 @@ Forget those other white strips. These ones are the ones you need if you want wh
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Contrast Hook](../../by-pattern/en/hook-contrast-hook.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Contrast Hook](../../../by-pattern/en/hook-contrast-hook.md) examples
 
 ## Video Info
 

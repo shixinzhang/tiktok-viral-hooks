@@ -76,8 +76,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Provocative Paradox](../../by-pattern/en/hook-provocative-paradox.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Provocative Paradox](../../../by-pattern/en/hook-provocative-paradox.md) examples
 
 ## Video Info
 

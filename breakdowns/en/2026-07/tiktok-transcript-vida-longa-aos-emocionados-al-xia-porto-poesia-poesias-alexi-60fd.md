@@ -84,8 +84,8 @@ Long live the emotional ones People confuse a lot of vulnerability with emotion 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Bold declaration](../../by-pattern/en/hook-bold-declaration.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Bold declaration](../../../by-pattern/en/hook-bold-declaration.md) examples
 
 ## Video Info
 

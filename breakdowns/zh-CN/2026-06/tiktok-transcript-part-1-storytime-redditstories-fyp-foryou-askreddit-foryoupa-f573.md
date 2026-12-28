@@ -124,8 +124,8 @@ My dad told me to just walk home, so I did. It was the worst mistake of his life
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Twist/Reversal](../../by-pattern/zh-CN/hook-twist-reversal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Twist/Reversal](../../../by-pattern/zh-CN/hook-twist-reversal.md) examples
 
 ## Video Info
 

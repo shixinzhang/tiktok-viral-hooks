@@ -96,8 +96,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Breaking News Alert](../../by-pattern/zh-CN/hook-breaking-news-alert.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Breaking News Alert](../../../by-pattern/zh-CN/hook-breaking-news-alert.md) examples
 
 ## Video Info
 

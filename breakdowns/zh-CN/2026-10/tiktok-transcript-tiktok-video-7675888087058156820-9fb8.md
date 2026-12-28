@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Rhetorical Question with Emotional Accusation](../../by-pattern/zh-CN/hook-rhetorical-question-with-emotional-accusation.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Rhetorical Question with Emotional Accusation](../../../by-pattern/zh-CN/hook-rhetorical-question-with-emotional-accusation.md) examples
 
 ## Video Info
 

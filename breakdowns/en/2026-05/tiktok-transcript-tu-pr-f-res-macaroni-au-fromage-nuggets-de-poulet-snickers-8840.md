@@ -96,8 +96,8 @@ Let's see if you have good taste, do you prefer good macaroni and cheese or nugg
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Challenge/Test](../../by-pattern/en/hook-challenge-test.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Challenge/Test](../../../by-pattern/en/hook-challenge-test.md) examples
 
 ## Video Info
 

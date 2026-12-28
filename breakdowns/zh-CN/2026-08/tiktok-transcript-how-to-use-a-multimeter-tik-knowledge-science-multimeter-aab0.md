@@ -102,8 +102,8 @@ Do you know how to use a multimeter? Let's learn. First, check if your multimete
 
 ## Browse More
 
-- All [tech](../../by-niche/zh-CN/tech.md) breakdowns
-- All [Direct question + invitation](../../by-pattern/zh-CN/hook-direct-question-invitation.md) examples
+- All [tech](../../../by-niche/zh-CN/tech.md) breakdowns
+- All [Direct question + invitation](../../../by-pattern/zh-CN/hook-direct-question-invitation.md) examples
 
 ## Video Info
 

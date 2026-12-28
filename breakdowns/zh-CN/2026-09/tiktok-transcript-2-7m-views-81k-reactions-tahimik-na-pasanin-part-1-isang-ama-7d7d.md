@@ -116,8 +116,8 @@ Nakakain na ba mga bata? Ewan ko. Hindi pa po pa. Gutom na ako. Liza, alas seis 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Relatable Question Hook](../../by-pattern/zh-CN/hook-relatable-question-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Relatable Question Hook](../../../by-pattern/zh-CN/hook-relatable-question-hook.md) examples
 
 ## Video Info
 

@@ -82,8 +82,8 @@ Understand people in one minute. Number one, the person who is always joking is 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Listicle with shocking claim](../../by-pattern/en/hook-listicle-with-shocking-claim.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Listicle with shocking claim](../../../by-pattern/en/hook-listicle-with-shocking-claim.md) examples
 
 ## Video Info
 

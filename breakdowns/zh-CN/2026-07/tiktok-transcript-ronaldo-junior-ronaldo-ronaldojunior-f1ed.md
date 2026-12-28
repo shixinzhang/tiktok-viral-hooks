@@ -80,8 +80,8 @@ Ronaldo fangs There's nothing to call idor that's lost in common I'll tell you o
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrast & Claim](../../by-pattern/zh-CN/hook-contrast-claim.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrast & Claim](../../../by-pattern/zh-CN/hook-contrast-claim.md) examples
 
 ## Video Info
 

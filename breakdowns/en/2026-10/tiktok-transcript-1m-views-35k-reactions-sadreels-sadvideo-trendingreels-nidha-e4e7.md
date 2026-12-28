@@ -75,8 +75,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Pain-then-Love Paradox Statement](../../by-pattern/en/hook-pain-then-love-paradox-statement.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Pain-then-Love Paradox Statement](../../../by-pattern/en/hook-pain-then-love-paradox-statement.md) examples
 
 ## Video Info
 

@@ -94,8 +94,8 @@ Today we will travel to the sixth largest country in the world. One such land. W
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity Gap](../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity Gap](../../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
 
 ## Video Info
 

@@ -132,8 +132,8 @@ Listen, you can lie to yourself all you want to and have at it, but a person is 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct confrontation with a universal truth](../../by-pattern/en/hook-direct-confrontation-with-a-universal-truth.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct confrontation with a universal truth](../../../by-pattern/en/hook-direct-confrontation-with-a-universal-truth.md) examples
 
 ## Video Info
 

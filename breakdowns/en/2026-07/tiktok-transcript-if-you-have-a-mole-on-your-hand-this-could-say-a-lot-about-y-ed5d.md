@@ -122,8 +122,8 @@ Your hands can reveal a lot about your destiny, and if you have moles on your ha
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Mystery & Curiosity](../../by-pattern/en/hook-mystery-curiosity.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Mystery & Curiosity](../../../by-pattern/en/hook-mystery-curiosity.md) examples
 
 ## Video Info
 

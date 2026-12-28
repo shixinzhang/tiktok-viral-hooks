@@ -85,8 +85,8 @@ Do you throw this away or you can recharge this? Yes, ma'am. That's rechargeable
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [Question-Answer Surprise](../../by-pattern/en/hook-question-answer-surprise.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [Question-Answer Surprise](../../../by-pattern/en/hook-question-answer-surprise.md) examples
 
 ## Video Info
 

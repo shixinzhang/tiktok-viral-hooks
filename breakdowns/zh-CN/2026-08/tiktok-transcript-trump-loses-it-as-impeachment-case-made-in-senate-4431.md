@@ -161,8 +161,8 @@ Donald Trump is panicking as the case for impeachment has been made on the floor
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Urgent escalation](../../by-pattern/zh-CN/hook-urgent-escalation.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Urgent escalation](../../../by-pattern/zh-CN/hook-urgent-escalation.md) examples
 
 ## Video Info
 

@@ -82,8 +82,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Universal Truth Callout](../../by-pattern/en/hook-universal-truth-callout.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Universal Truth Callout](../../../by-pattern/en/hook-universal-truth-callout.md) examples
 
 ## Video Info
 

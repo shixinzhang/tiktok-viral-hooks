@@ -90,8 +90,8 @@ Keep in mind that the main characters for 2023 are Aries and Taurus There is by 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Astrological Authority + Bold Claim](../../by-pattern/zh-CN/hook-astrological-authority-bold-claim.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Astrological Authority + Bold Claim](../../../by-pattern/zh-CN/hook-astrological-authority-bold-claim.md) examples
 
 ## Video Info
 

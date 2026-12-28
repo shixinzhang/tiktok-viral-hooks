@@ -87,8 +87,8 @@ I have an apron belly. You do not see it in this dress, you guys. Plus, it has s
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Vulnerability + Transformation](../../by-pattern/zh-CN/hook-vulnerability-transformation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Vulnerability + Transformation](../../../by-pattern/zh-CN/hook-vulnerability-transformation.md) examples
 
 ## Video Info
 

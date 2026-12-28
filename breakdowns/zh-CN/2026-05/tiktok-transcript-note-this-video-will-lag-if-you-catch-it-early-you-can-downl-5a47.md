@@ -169,8 +169,8 @@ This is a deeper take, so I'm gonna need you to lock in for a second. But one of
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Urgent philosophical revelation](../../by-pattern/zh-CN/hook-urgent-philosophical-revelation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Urgent philosophical revelation](../../../by-pattern/zh-CN/hook-urgent-philosophical-revelation.md) examples
 
 ## Video Info
 

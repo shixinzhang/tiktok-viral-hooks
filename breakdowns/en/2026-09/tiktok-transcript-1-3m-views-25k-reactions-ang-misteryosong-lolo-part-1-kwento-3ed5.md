@@ -109,8 +109,8 @@ Tay! Sandali! Saan ka pupunta? Pasakay sana, Iho. Wala nang puwang sa loob. May 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Interruption + Request](../../by-pattern/en/hook-interruption-request.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Interruption + Request](../../../by-pattern/en/hook-interruption-request.md) examples
 
 ## Video Info
 

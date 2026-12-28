@@ -74,8 +74,8 @@ Oh, my god, look at this young man here.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Exclamatory Surprise](../../by-pattern/en/hook-exclamatory-surprise.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Exclamatory Surprise](../../../by-pattern/en/hook-exclamatory-surprise.md) examples
 
 ## Video Info
 

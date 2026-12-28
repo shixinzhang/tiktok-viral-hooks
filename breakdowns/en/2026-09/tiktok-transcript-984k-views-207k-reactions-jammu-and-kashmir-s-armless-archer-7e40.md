@@ -90,8 +90,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Promise of transformation](../../by-pattern/en/hook-promise-of-transformation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Promise of transformation](../../../by-pattern/en/hook-promise-of-transformation.md) examples
 
 ## Video Info
 

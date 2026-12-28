@@ -127,8 +127,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Conditional challenge + direct engagement](../../by-pattern/zh-CN/hook-conditional-challenge-direct-engagement.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Conditional challenge + direct engagement](../../../by-pattern/zh-CN/hook-conditional-challenge-direct-engagement.md) examples
 
 ## Video Info
 

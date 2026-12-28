@@ -100,8 +100,8 @@ Here are the top three a I stocks to buy for the next decade according to Famous
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [List-based promise with authority](../../by-pattern/zh-CN/hook-list-based-promise-with-authority.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [List-based promise with authority](../../../by-pattern/zh-CN/hook-list-based-promise-with-authority.md) examples
 
 ## Video Info
 

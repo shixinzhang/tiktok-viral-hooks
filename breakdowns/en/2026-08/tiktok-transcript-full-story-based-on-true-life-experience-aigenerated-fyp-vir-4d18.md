@@ -120,8 +120,8 @@ Mama! Mama, I have good news. Shh! Lower your voice. Let's go inside. Mama, what
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mystery/Secret Hook](../../by-pattern/en/hook-mystery-secret-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mystery/Secret Hook](../../../by-pattern/en/hook-mystery-secret-hook.md) examples
 
 ## Video Info
 

@@ -111,8 +111,8 @@ We ain't raising that weak-ass PS5, cuh. Yeah, get that shit out my face, cuh. M
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Contrasting absurdity](../../by-pattern/en/hook-contrasting-absurdity.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Contrasting absurdity](../../../by-pattern/en/hook-contrasting-absurdity.md) examples
 
 ## Video Info
 

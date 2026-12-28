@@ -114,8 +114,8 @@ Starting today, I order you to make a career on Fortnite. You. I bought you the 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Command + Absurd Premise](../../by-pattern/en/hook-direct-command-absurd-premise.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Command + Absurd Premise](../../../by-pattern/en/hook-direct-command-absurd-premise.md) examples
 
 ## Video Info
 

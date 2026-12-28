@@ -116,8 +116,8 @@ You better pick yourself up. Do you hear me? You better pick yourself up because
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct challenge with repetition](../../by-pattern/zh-CN/hook-direct-challenge-with-repetition.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct challenge with repetition](../../../by-pattern/zh-CN/hook-direct-challenge-with-repetition.md) examples
 
 ## Video Info
 

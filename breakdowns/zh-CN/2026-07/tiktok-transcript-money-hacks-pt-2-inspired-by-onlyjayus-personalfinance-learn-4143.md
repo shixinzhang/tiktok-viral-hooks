@@ -76,8 +76,8 @@ Dude, I want to buy cheap alcohol in bulk. Just go to Costco. You know I don't h
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Problem-Solution](../../by-pattern/zh-CN/hook-problem-solution.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Problem-Solution](../../../by-pattern/zh-CN/hook-problem-solution.md) examples
 
 ## Video Info
 

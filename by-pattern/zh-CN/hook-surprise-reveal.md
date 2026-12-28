@@ -2,7 +2,7 @@
 
 > 2 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Loc Wig Install Is Easy and Breathable](../../breakdowns/zh-CN/2026-07/tiktok-transcript-locs-are-sooo-beautiful-free-shipping-locwig-lochairstyles-g-b9b8.md) — 6.2M views · `beauty` · 2026-07-02

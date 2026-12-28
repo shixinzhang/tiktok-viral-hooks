@@ -117,8 +117,8 @@ While I was late for school, I realized I forgot to take my epilepsy medication.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Urgent confession](../../by-pattern/en/hook-urgent-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Urgent confession](../../../by-pattern/en/hook-urgent-confession.md) examples
 
 ## Video Info
 

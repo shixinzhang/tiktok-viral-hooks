@@ -76,8 +76,8 @@ Mus
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Audio-only hook](../../by-pattern/zh-CN/hook-audio-only-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Audio-only hook](../../../by-pattern/zh-CN/hook-audio-only-hook.md) examples
 
 ## Video Info
 

@@ -78,8 +78,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Numbered list + supernatural claim](../../by-pattern/zh-CN/hook-numbered-list-supernatural-claim.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Numbered list + supernatural claim](../../../by-pattern/zh-CN/hook-numbered-list-supernatural-claim.md) examples
 
 ## Video Info
 

@@ -109,8 +109,8 @@ the marriage was about to begin but the future wife had already decided to flee 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Immediate Tension](../../by-pattern/en/hook-immediate-tension.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Immediate Tension](../../../by-pattern/en/hook-immediate-tension.md) examples
 
 ## Video Info
 

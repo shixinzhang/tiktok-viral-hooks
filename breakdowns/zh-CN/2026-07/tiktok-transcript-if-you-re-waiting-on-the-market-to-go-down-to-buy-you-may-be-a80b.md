@@ -88,8 +88,8 @@ for those of you who said i'm gonna wait till the market comes down oh glenda th
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Direct Address + Contrarian Question](../../by-pattern/zh-CN/hook-direct-address-contrarian-question.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Direct Address + Contrarian Question](../../../by-pattern/zh-CN/hook-direct-address-contrarian-question.md) examples
 
 ## Video Info
 

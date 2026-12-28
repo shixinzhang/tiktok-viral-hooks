@@ -161,8 +161,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mystery/Forbidden Romance Setup](../../by-pattern/en/hook-mystery-forbidden-romance-setup.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mystery/Forbidden Romance Setup](../../../by-pattern/en/hook-mystery-forbidden-romance-setup.md) examples
 
 ## Video Info
 

@@ -188,8 +188,8 @@ In this video, I'm going to show you the system that I've used to learn five lan
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Promise of a proven system](../../by-pattern/zh-CN/hook-promise-of-a-proven-system.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Promise of a proven system](../../../by-pattern/zh-CN/hook-promise-of-a-proven-system.md) examples
 
 ## Video Info
 

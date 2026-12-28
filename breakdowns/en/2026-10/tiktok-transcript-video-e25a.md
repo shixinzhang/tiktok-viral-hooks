@@ -101,8 +101,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Address & Rhythmic Repetition](../../by-pattern/en/hook-direct-address-rhythmic-repetition.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Address & Rhythmic Repetition](../../../by-pattern/en/hook-direct-address-rhythmic-repetition.md) examples
 
 ## Video Info
 

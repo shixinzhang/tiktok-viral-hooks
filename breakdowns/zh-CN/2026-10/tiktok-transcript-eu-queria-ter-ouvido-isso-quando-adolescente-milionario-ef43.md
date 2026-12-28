@@ -86,8 +86,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Repetition + Urgency](../../by-pattern/zh-CN/hook-repetition-urgency.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Repetition + Urgency](../../../by-pattern/zh-CN/hook-repetition-urgency.md) examples
 
 ## Video Info
 

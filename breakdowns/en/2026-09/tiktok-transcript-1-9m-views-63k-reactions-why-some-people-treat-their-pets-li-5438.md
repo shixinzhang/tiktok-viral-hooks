@@ -81,8 +81,8 @@ Have you noticed how some people treat their pets like humans? It's more than ju
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical question + curiosity gap](../../by-pattern/en/hook-rhetorical-question-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical question + curiosity gap](../../../by-pattern/en/hook-rhetorical-question-curiosity-gap.md) examples
 
 ## Video Info
 

@@ -89,8 +89,8 @@ mindmap
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Listicle with contrarian premise](../../by-pattern/en/hook-listicle-with-contrarian-premise.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Listicle with contrarian premise](../../../by-pattern/en/hook-listicle-with-contrarian-premise.md) examples
 
 ## Video Info
 

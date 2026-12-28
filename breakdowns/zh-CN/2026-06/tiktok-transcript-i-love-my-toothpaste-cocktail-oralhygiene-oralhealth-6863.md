@@ -102,8 +102,8 @@ If you don't have good oral hygiene and it's making your mouth sticky and stinky
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Problem-Solution Promise](../../by-pattern/zh-CN/hook-problem-solution-promise.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Problem-Solution Promise](../../../by-pattern/zh-CN/hook-problem-solution-promise.md) examples
 
 ## Video Info
 

@@ -120,8 +120,8 @@ my son you need a new wife this one has played away her womb she has used her yo
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Conflict Hook](../../by-pattern/en/hook-conflict-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Conflict Hook](../../../by-pattern/en/hook-conflict-hook.md) examples
 
 ## Video Info
 

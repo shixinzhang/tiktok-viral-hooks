@@ -93,8 +93,8 @@ Only spiritually gifted people have this hidden cross in their hands. It's right
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Exclusive revelation](../../by-pattern/en/hook-exclusive-revelation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Exclusive revelation](../../../by-pattern/en/hook-exclusive-revelation.md) examples
 
 ## Video Info
 

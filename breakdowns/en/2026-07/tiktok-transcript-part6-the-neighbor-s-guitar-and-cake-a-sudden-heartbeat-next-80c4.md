@@ -113,8 +113,8 @@ the woman was busy with work she heard a knock on the door she opened it and fou
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mysterious arrival](../../by-pattern/en/hook-mysterious-arrival.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mysterious arrival](../../../by-pattern/en/hook-mysterious-arrival.md) examples
 
 ## Video Info
 

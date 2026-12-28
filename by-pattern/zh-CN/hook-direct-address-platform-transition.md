@@ -2,7 +2,7 @@
 
 > 2 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Samina Rani Invites Followers to WhatsApp](../../breakdowns/zh-CN/2026-10/tiktok-transcript-5-7m-views-143k-reactions-hi-samina-rani-9c9e.md) — 2.3M views · `marketing` · 2026-10-04

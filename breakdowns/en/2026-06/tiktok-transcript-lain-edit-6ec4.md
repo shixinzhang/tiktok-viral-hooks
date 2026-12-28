@@ -88,8 +88,8 @@ Here is the analysis of why this short video went viral, in the requested format
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [brutal truth reveal](../../by-pattern/en/hook-brutal-truth-reveal.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [brutal truth reveal](../../../by-pattern/en/hook-brutal-truth-reveal.md) examples
 
 ## Video Info
 

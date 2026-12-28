@@ -81,8 +81,8 @@ Hey, this is not my real hair. It's very easy to install. It's breathable. Cap, 
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Surprise Reveal](../../by-pattern/en/hook-surprise-reveal.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Surprise Reveal](../../../by-pattern/en/hook-surprise-reveal.md) examples
 
 ## Video Info
 

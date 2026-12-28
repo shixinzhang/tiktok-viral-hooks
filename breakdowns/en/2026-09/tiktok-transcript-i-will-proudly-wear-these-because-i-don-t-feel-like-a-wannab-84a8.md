@@ -87,8 +87,8 @@ these ones are SO MUCH CUTER than the ones I had last winter the ones that I had
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Comparison Hook](../../by-pattern/en/hook-comparison-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Comparison Hook](../../../by-pattern/en/hook-comparison-hook.md) examples
 
 ## Video Info
 

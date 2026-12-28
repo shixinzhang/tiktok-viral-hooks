@@ -91,8 +91,8 @@ Dude, this happens every day! How are we supposed to grow like this? Why are you
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Relatable Frustration](../../by-pattern/en/hook-relatable-frustration.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Relatable Frustration](../../../by-pattern/en/hook-relatable-frustration.md) examples
 
 ## Video Info
 

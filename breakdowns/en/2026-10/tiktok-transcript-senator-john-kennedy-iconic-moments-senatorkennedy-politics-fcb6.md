@@ -109,8 +109,8 @@ Doing nothing is hard because you never know when you're finished. How do you sl
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Paradoxical Statement](../../by-pattern/en/hook-paradoxical-statement.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Paradoxical Statement](../../../by-pattern/en/hook-paradoxical-statement.md) examples
 
 ## Video Info
 

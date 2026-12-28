@@ -71,8 +71,8 @@ no ha ha ha ha ha I have no doubt that is staying with Michelle. who marry who h
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Laughter + Denial Hook](../../by-pattern/en/hook-laughter-denial-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Laughter + Denial Hook](../../../by-pattern/en/hook-laughter-denial-hook.md) examples
 
 ## Video Info
 

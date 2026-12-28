@@ -84,8 +84,8 @@ Hey, are you here to harvest my pineapple? Whoa, what are you doing? Why'd you c
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Unexpected personification](../../by-pattern/zh-CN/hook-unexpected-personification.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Unexpected personification](../../../by-pattern/zh-CN/hook-unexpected-personification.md) examples
 
 ## Video Info
 

@@ -82,8 +82,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Question + Offer](../../by-pattern/zh-CN/hook-question-offer.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Question + Offer](../../../by-pattern/zh-CN/hook-question-offer.md) examples
 
 ## Video Info
 

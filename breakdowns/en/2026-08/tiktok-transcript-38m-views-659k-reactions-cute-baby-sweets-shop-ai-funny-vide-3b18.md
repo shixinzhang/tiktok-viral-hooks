@@ -76,8 +76,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct request + playful refusal](../../by-pattern/en/hook-direct-request-playful-refusal.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct request + playful refusal](../../../by-pattern/en/hook-direct-request-playful-refusal.md) examples
 
 ## Video Info
 

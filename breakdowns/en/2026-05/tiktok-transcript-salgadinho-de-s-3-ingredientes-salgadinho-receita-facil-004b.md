@@ -106,8 +106,8 @@ Come with me and today I'm going to teach you how to make a snack with only thre
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Curiosity gap + promise](../../by-pattern/en/hook-curiosity-gap-promise.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Curiosity gap + promise](../../../by-pattern/en/hook-curiosity-gap-promise.md) examples
 
 ## Video Info
 

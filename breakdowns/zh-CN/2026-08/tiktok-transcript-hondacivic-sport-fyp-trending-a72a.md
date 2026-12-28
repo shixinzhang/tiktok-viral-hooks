@@ -82,8 +82,8 @@ I don't wanna let you down, I don't wanna let
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Repetition with emotional tension](../../by-pattern/zh-CN/hook-repetition-with-emotional-tension.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Repetition with emotional tension](../../../by-pattern/zh-CN/hook-repetition-with-emotional-tension.md) examples
 
 ## Video Info
 

@@ -91,8 +91,8 @@ These ladies, so nice. Hi. What's your name? Hyphen. Hyphen, pleasure. How old a
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Exaggerated compliment](../../by-pattern/en/hook-exaggerated-compliment.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Exaggerated compliment](../../../by-pattern/en/hook-exaggerated-compliment.md) examples
 
 ## Video Info
 

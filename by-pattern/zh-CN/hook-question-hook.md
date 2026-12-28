@@ -2,7 +2,7 @@
 
 > 6 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Party Supplies for Every Style from Penin Iutenson](../../breakdowns/zh-CN/2026-08/tiktok-transcript-productos-para-fiestas-que-te-encantar-n-muchos-estilos-list-c95a.md) — 6.4M views · `other` · 2026-08-09

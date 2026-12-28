@@ -71,8 +71,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [numbered list with surprising remedy](../../by-pattern/en/hook-numbered-list-with-surprising-remedy.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [numbered list with surprising remedy](../../../by-pattern/en/hook-numbered-list-with-surprising-remedy.md) examples
 
 ## Video Info
 

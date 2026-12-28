@@ -151,8 +151,8 @@ my son and his friend are a couple how do I let them know it's okay I've been a 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity Gap + Emotional Stakes](../../by-pattern/en/hook-curiosity-gap-emotional-stakes.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity Gap + Emotional Stakes](../../../by-pattern/en/hook-curiosity-gap-emotional-stakes.md) examples
 
 ## Video Info
 

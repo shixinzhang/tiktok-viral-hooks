@@ -109,8 +109,8 @@ It's time for a smash course on female ejaculation, which is a different thing t
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Myth-Busting Distinction](../../by-pattern/zh-CN/hook-myth-busting-distinction.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Myth-Busting Distinction](../../../by-pattern/zh-CN/hook-myth-busting-distinction.md) examples
 
 ## Video Info
 

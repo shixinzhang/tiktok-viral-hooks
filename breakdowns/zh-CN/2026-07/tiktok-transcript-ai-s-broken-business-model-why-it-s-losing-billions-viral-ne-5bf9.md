@@ -114,8 +114,8 @@ Now, the second problem with AI is that even if every company in America trusted
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Problem-Statement Hook](../../by-pattern/zh-CN/hook-problem-statement-hook.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Problem-Statement Hook](../../../by-pattern/zh-CN/hook-problem-statement-hook.md) examples
 
 ## Video Info
 

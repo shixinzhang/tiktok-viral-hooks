@@ -90,8 +90,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Question + Bonus Offer](../../by-pattern/en/hook-question-bonus-offer.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Question + Bonus Offer](../../../by-pattern/en/hook-question-bonus-offer.md) examples
 
 ## Video Info
 

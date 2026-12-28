@@ -93,8 +93,8 @@ wanted to keep posting but in the following stories I'll leave it at that little
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Open loop / mystery](../../by-pattern/zh-CN/hook-open-loop-mystery.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Open loop / mystery](../../../by-pattern/zh-CN/hook-open-loop-mystery.md) examples
 
 ## Video Info
 

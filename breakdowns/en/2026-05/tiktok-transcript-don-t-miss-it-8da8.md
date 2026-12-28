@@ -89,8 +89,8 @@ Make sure that you do not miss this, because this is about to be the biggest par
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Urgency + Promise of Significance](../../by-pattern/en/hook-urgency-promise-of-significance.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Urgency + Promise of Significance](../../../by-pattern/en/hook-urgency-promise-of-significance.md) examples
 
 ## Video Info
 

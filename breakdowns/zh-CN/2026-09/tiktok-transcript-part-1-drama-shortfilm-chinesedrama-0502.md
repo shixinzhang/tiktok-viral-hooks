@@ -82,8 +82,8 @@ Here it is. It turned out that my father left it to me before he passed away. It
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Mysterious Inheritance](../../by-pattern/zh-CN/hook-mysterious-inheritance.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Mysterious Inheritance](../../../by-pattern/zh-CN/hook-mysterious-inheritance.md) examples
 
 ## Video Info
 

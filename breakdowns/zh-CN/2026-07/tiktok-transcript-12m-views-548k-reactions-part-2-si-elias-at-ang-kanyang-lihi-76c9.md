@@ -112,8 +112,8 @@ Ay, naubos po agad yung isdana nila kuko at eto po, namili ako ng mga prutas at 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Immediate problem + solution](../../by-pattern/zh-CN/hook-immediate-problem-solution.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Immediate problem + solution](../../../by-pattern/zh-CN/hook-immediate-problem-solution.md) examples
 
 ## Video Info
 

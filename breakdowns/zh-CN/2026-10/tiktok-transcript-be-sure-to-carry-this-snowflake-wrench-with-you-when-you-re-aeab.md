@@ -83,8 +83,8 @@ Whoever invented this thing deserves a raise. Are you still twisting away with t
 
 ## Browse More
 
-- All [tech](../../by-niche/zh-CN/tech.md) breakdowns
-- All [Praise + Problem Agitation](../../by-pattern/zh-CN/hook-praise-problem-agitation.md) examples
+- All [tech](../../../by-niche/zh-CN/tech.md) breakdowns
+- All [Praise + Problem Agitation](../../../by-pattern/zh-CN/hook-praise-problem-agitation.md) examples
 
 ## Video Info
 

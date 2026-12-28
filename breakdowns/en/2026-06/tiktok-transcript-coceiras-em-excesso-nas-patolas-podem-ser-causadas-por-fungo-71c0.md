@@ -99,8 +99,8 @@ I had an itch on my boots that I was consuming my judgment. and itches in the pa
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity gap with absurd analogy](../../by-pattern/en/hook-curiosity-gap-with-absurd-analogy.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity gap with absurd analogy](../../../by-pattern/en/hook-curiosity-gap-with-absurd-analogy.md) examples
 
 ## Video Info
 

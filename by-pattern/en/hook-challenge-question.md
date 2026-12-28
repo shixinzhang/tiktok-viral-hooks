@@ -1,4 +1,4 @@
-# Hook Pattern: Challenge Question
+# Hook Pattern: Challenge question
 
 > 3 viral TikTok videos that use this hook pattern.
 

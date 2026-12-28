@@ -109,8 +109,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [When [someone] decided to be smart and [action]](../../by-pattern/en/hook-when-someone-decided-to-be-smart-and-action.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [When [someone] decided to be smart and [action]](../../../by-pattern/en/hook-when-someone-decided-to-be-smart-and-action.md) examples
 
 ## Video Info
 

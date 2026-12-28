@@ -2,7 +2,7 @@
 
 > 3 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Father Fed Only Rice Until Daughter Arrives](../../breakdowns/zh-CN/2026-09/tiktok-transcript-3-6m-views-134k-reactions-short-story-kanin-lang-ang-pinakai-a431.md) — 2.3M views · `entertainment` · 2026-09-18

@@ -112,8 +112,8 @@ So if we take a look at the fuckdometer here, you see that on the scale from Vir
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [absurd scale](../../by-pattern/zh-CN/hook-absurd-scale.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [absurd scale](../../../by-pattern/zh-CN/hook-absurd-scale.md) examples
 
 ## Video Info
 

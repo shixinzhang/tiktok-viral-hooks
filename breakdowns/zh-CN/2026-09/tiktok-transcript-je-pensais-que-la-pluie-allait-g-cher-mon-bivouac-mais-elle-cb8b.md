@@ -105,8 +105,8 @@ Je pensais que cette pluie battante allait complètement gâcher mon bivouac, ma
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Expectation vs. Reality Twist](../../by-pattern/zh-CN/hook-expectation-vs-reality-twist.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Expectation vs. Reality Twist](../../../by-pattern/zh-CN/hook-expectation-vs-reality-twist.md) examples
 
 ## Video Info
 

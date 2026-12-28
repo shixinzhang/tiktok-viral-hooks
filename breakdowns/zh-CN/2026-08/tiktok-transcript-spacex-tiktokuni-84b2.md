@@ -118,8 +118,8 @@ Phase X went from almost bankruptcy to being the most valuable space company in 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Rags-to-Riches Tease](../../by-pattern/zh-CN/hook-rags-to-riches-tease.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Rags-to-Riches Tease](../../../by-pattern/zh-CN/hook-rags-to-riches-tease.md) examples
 
 ## Video Info
 

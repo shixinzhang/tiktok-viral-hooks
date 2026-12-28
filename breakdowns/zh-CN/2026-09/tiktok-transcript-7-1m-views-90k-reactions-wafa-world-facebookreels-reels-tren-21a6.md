@@ -68,8 +68,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity Gap + Direct Command](../../by-pattern/zh-CN/hook-curiosity-gap-direct-command.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity Gap + Direct Command](../../../by-pattern/zh-CN/hook-curiosity-gap-direct-command.md) examples
 
 ## Video Info
 

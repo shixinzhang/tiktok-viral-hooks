@@ -84,8 +84,8 @@ This girl turned an ordinary banana into a business, and now she earns steadily.
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Transformation/Before-After](../../by-pattern/zh-CN/hook-transformation-before-after.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Transformation/Before-After](../../../by-pattern/zh-CN/hook-transformation-before-after.md) examples
 
 ## Video Info
 

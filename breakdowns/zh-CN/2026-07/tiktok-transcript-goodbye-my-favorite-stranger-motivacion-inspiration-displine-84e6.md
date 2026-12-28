@@ -112,8 +112,8 @@ Goodbye, my favorite stranger. I guess we're strangers again. But this time with
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Contradictory juxtaposition](../../by-pattern/zh-CN/hook-contradictory-juxtaposition.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Contradictory juxtaposition](../../../by-pattern/zh-CN/hook-contradictory-juxtaposition.md) examples
 
 ## Video Info
 

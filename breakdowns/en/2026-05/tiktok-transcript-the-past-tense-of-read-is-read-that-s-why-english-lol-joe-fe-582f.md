@@ -91,8 +91,8 @@ So the past tense of sneeze would be sneezed, which means the past tense of free
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [False expectation setup](../../by-pattern/en/hook-false-expectation-setup.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [False expectation setup](../../../by-pattern/en/hook-false-expectation-setup.md) examples
 
 ## Video Info
 

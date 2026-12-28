@@ -82,8 +82,8 @@ These keywords signal to the algorithm that the video is about food, bargains, a
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Question + Offer](../../by-pattern/en/hook-question-offer.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Question + Offer](../../../by-pattern/en/hook-question-offer.md) examples
 
 ## Video Info
 

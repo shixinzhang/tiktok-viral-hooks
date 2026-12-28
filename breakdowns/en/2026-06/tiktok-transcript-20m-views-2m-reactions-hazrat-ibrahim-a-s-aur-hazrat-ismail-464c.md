@@ -108,8 +108,8 @@ Here is the breakdown of why this short-form video went viral, based on the tran
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Narrative hook with immediate conflict](../../by-pattern/en/hook-narrative-hook-with-immediate-conflict.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Narrative hook with immediate conflict](../../../by-pattern/en/hook-narrative-hook-with-immediate-conflict.md) examples
 
 ## Video Info
 

@@ -99,8 +99,8 @@ I will show you another one. Put perfume in the night before you sleep in your e
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct Promise of Demonstration](../../by-pattern/zh-CN/hook-direct-promise-of-demonstration.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct Promise of Demonstration](../../../by-pattern/zh-CN/hook-direct-promise-of-demonstration.md) examples
 
 ## Video Info
 

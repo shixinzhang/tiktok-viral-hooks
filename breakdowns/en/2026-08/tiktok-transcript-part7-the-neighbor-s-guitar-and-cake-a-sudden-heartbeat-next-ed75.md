@@ -117,8 +117,8 @@ The boy walked in. It made the woman even more shy. The boy said he ordered too 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mysterious Intrusion](../../by-pattern/en/hook-mysterious-intrusion.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mysterious Intrusion](../../../by-pattern/en/hook-mysterious-intrusion.md) examples
 
 ## Video Info
 

@@ -104,8 +104,8 @@ You're about to make a mistake. You're going to ignore this video and continue l
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Urgent Warning](../../by-pattern/en/hook-urgent-warning.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Urgent Warning](../../../by-pattern/en/hook-urgent-warning.md) examples
 
 ## Video Info
 

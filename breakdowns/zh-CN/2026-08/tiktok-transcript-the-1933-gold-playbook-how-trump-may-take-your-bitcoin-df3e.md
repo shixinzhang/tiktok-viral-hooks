@@ -142,8 +142,8 @@ They are going to confiscate your Bitcoin. It is the silent clause in the Freedo
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Fear-based prediction](../../by-pattern/zh-CN/hook-fear-based-prediction.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Fear-based prediction](../../../by-pattern/zh-CN/hook-fear-based-prediction.md) examples
 
 ## Video Info
 

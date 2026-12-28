@@ -78,7 +78,7 @@ Welcome to wh
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
+- All [other](../../../by-niche/en/other.md) breakdowns
 
 ## Video Info
 

@@ -97,8 +97,8 @@ No one told me this when I started and ended up wasting money, time and lots of 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Regret Aversion](../../by-pattern/en/hook-regret-aversion.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Regret Aversion](../../../by-pattern/en/hook-regret-aversion.md) examples
 
 ## Video Info
 

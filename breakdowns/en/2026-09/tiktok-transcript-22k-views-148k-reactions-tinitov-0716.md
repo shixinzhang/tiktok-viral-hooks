@@ -78,8 +78,8 @@ Solo quería recordarte lo increíble que eres y lo mucho que vales.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct compliment](../../by-pattern/en/hook-direct-compliment.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct compliment](../../../by-pattern/en/hook-direct-compliment.md) examples
 
 ## Video Info
 

@@ -84,8 +84,8 @@ Pada dasarnya, semua lelaki ingin membahagiakan wanita yang dicintainya. Tapi ti
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Universal Truth + Contrast](../../by-pattern/zh-CN/hook-universal-truth-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Universal Truth + Contrast](../../../by-pattern/zh-CN/hook-universal-truth-contrast.md) examples
 
 ## Video Info
 

@@ -81,8 +81,8 @@ Financing a 40,000 dollar car when you make 50,000 or even 60,000 dollars a year
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Contrarian statement](../../by-pattern/zh-CN/hook-contrarian-statement.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Contrarian statement](../../../by-pattern/zh-CN/hook-contrarian-statement.md) examples
 
 ## Video Info
 

@@ -88,8 +88,8 @@ My daughters, there are $67 million in each suitcase. $67 million? Give it to me
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Shock and Awe](../../by-pattern/zh-CN/hook-shock-and-awe.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Shock and Awe](../../../by-pattern/zh-CN/hook-shock-and-awe.md) examples
 
 ## Video Info
 

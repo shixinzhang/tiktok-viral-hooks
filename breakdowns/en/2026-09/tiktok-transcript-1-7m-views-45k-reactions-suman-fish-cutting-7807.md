@@ -105,8 +105,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical question + challenge](../../by-pattern/en/hook-rhetorical-question-challenge.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical question + challenge](../../../by-pattern/en/hook-rhetorical-question-challenge.md) examples
 
 ## Video Info
 

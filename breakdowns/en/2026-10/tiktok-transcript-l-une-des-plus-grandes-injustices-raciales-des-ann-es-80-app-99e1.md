@@ -144,8 +144,8 @@ They were between 14 and 16 years old, they were wrongly sentenced. Ladies and g
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Shock + Direct Address](../../by-pattern/en/hook-shock-direct-address.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Shock + Direct Address](../../../by-pattern/en/hook-shock-direct-address.md) examples
 
 ## Video Info
 

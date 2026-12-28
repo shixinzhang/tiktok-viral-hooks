@@ -99,8 +99,8 @@ I don't know about y'all, but I just love a good glueless install. This is a 3 6
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Relatable confession](../../by-pattern/en/hook-relatable-confession.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Relatable confession](../../../by-pattern/en/hook-relatable-confession.md) examples
 
 ## Video Info
 

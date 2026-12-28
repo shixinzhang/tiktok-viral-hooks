@@ -90,8 +90,8 @@ your love forever your love forever I wrote it in an hour ha ha ha ha I was so i
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Surprising reveal + emotional confession](../../by-pattern/en/hook-surprising-reveal-emotional-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Surprising reveal + emotional confession](../../../by-pattern/en/hook-surprising-reveal-emotional-confession.md) examples
 
 ## Video Info
 

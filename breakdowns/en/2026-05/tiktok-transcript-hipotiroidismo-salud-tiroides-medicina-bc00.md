@@ -101,8 +101,8 @@ If you have hypothyroidism before consuming a pill check this out. Hypothyroidis
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Challenge/Reversal](../../by-pattern/en/hook-challenge-reversal.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Challenge/Reversal](../../../by-pattern/en/hook-challenge-reversal.md) examples
 
 ## Video Info
 

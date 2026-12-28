@@ -87,8 +87,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical question + universal observation](../../by-pattern/en/hook-rhetorical-question-universal-observation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical question + universal observation](../../../by-pattern/en/hook-rhetorical-question-universal-observation.md) examples
 
 ## Video Info
 

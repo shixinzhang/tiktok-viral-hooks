@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Challenge/Question Hook](../../by-pattern/zh-CN/hook-challenge-question-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Challenge/Question Hook](../../../by-pattern/zh-CN/hook-challenge-question-hook.md) examples
 
 ## Video Info
 

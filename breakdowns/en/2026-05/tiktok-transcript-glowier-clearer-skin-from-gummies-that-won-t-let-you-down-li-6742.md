@@ -90,8 +90,8 @@ I may regret some of my exes but I will never regret all the jars of sea Moss gu
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Contrast & Relatable Regret](../../by-pattern/en/hook-contrast-relatable-regret.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Contrast & Relatable Regret](../../../by-pattern/en/hook-contrast-relatable-regret.md) examples
 
 ## Video Info
 

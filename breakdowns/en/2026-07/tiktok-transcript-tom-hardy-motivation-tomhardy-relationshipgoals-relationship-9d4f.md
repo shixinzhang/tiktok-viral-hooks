@@ -77,8 +77,8 @@ I'm. I'm not single because I can't get anyone.
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contradiction/Reframe](../../by-pattern/en/hook-contradiction-reframe.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contradiction/Reframe](../../../by-pattern/en/hook-contradiction-reframe.md) examples
 
 ## Video Info
 

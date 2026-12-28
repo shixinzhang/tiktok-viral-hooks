@@ -89,8 +89,8 @@ if loving me was hard or draining I wanna say I'm sorry for all the wait I added
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Apology Hook](../../by-pattern/zh-CN/hook-apology-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Apology Hook](../../../by-pattern/zh-CN/hook-apology-hook.md) examples
 
 ## Video Info
 

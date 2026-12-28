@@ -101,8 +101,8 @@ people who can't stop thinking about their ex-partner are experiencing something
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Analogy Hook](../../by-pattern/zh-CN/hook-analogy-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Analogy Hook](../../../by-pattern/zh-CN/hook-analogy-hook.md) examples
 
 ## Video Info
 

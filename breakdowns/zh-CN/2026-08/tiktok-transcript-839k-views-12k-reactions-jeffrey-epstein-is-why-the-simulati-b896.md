@@ -121,8 +121,8 @@ Philosophers can't do math, and some of them mathematicians. And again, mathemat
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Provocative generalization](../../by-pattern/zh-CN/hook-provocative-generalization.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Provocative generalization](../../../by-pattern/zh-CN/hook-provocative-generalization.md) examples
 
 ## Video Info
 

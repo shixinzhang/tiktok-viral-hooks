@@ -96,8 +96,8 @@ I wanted to hurt them. I felt a mixture of anger, sorrow, and grief. I went to a
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Emotional confession](../../by-pattern/en/hook-emotional-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Emotional confession](../../../by-pattern/en/hook-emotional-confession.md) examples
 
 ## Video Info
 

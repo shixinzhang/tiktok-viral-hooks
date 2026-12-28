@@ -90,8 +90,8 @@ Our Father, who art in heaven, sanctified be thy name, come your kingdom, Thy wi
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Familiar Opening](../../by-pattern/zh-CN/hook-familiar-opening.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Familiar Opening](../../../by-pattern/zh-CN/hook-familiar-opening.md) examples
 
 ## Video Info
 

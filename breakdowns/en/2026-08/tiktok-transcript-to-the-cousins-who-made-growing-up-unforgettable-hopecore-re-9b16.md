@@ -93,8 +93,8 @@ To my cousins, you were one of my first friends. Growing up with you felt like h
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct address + nostalgic memory](../../by-pattern/en/hook-direct-address-nostalgic-memory.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct address + nostalgic memory](../../../by-pattern/en/hook-direct-address-nostalgic-memory.md) examples
 
 ## Video Info
 

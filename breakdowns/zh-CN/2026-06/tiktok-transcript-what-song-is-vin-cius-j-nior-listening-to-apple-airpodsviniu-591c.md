@@ -77,8 +77,8 @@ I wanna talk about this brand new advert that I've seen recently from Apple with
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity Gap + Celebrity Tease](../../by-pattern/zh-CN/hook-curiosity-gap-celebrity-tease.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity Gap + Celebrity Tease](../../../by-pattern/zh-CN/hook-curiosity-gap-celebrity-tease.md) examples
 
 ## Video Info
 

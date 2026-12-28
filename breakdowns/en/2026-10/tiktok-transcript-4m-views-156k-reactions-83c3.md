@@ -69,8 +69,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Request with Alternative](../../by-pattern/en/hook-direct-request-with-alternative.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Request with Alternative](../../../by-pattern/en/hook-direct-request-with-alternative.md) examples
 
 ## Video Info
 

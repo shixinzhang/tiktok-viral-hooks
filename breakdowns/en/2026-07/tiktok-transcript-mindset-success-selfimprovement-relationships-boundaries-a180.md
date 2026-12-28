@@ -97,8 +97,8 @@ Learn how not to be mad at people for not being who you need them to be. One of 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-solution promise](../../by-pattern/en/hook-problem-solution-promise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-solution promise](../../../by-pattern/en/hook-problem-solution-promise.md) examples
 
 ## Video Info
 

@@ -97,8 +97,8 @@ This is 1 true story. In the eighties in Miami, there was 1 ice cream shop so ad
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Forbidden Mystery](../../by-pattern/en/hook-forbidden-mystery.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Forbidden Mystery](../../../by-pattern/en/hook-forbidden-mystery.md) examples
 
 ## Video Info
 

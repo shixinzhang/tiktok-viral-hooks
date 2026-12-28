@@ -142,8 +142,8 @@ She is gone. She did pass away and it is under investigation. Who took her to th
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Shocking Revelation](../../by-pattern/en/hook-shocking-revelation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Shocking Revelation](../../../by-pattern/en/hook-shocking-revelation.md) examples
 
 ## Video Info
 

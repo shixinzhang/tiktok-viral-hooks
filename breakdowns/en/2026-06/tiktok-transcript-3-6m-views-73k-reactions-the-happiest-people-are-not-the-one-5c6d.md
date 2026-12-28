@@ -80,8 +80,8 @@ Remember, being happy doesn't mean you have it all. It simply means you're thank
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Reframing](../../by-pattern/en/hook-reframing.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Reframing](../../../by-pattern/en/hook-reframing.md) examples
 
 ## Video Info
 

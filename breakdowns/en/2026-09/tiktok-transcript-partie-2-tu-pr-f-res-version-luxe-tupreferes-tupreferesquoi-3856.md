@@ -85,8 +85,8 @@ Tu préfères, version luxe, yaourt ou jet privé, villa ou Penthouse, Aston Mar
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Would You Rather](../../by-pattern/en/hook-would-you-rather.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Would You Rather](../../../by-pattern/en/hook-would-you-rather.md) examples
 
 ## Video Info
 

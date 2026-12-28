@@ -75,8 +75,8 @@ This generation will be the first to die with more memories of other people's li
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Provocative Prediction](../../by-pattern/en/hook-provocative-prediction.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Provocative Prediction](../../../by-pattern/en/hook-provocative-prediction.md) examples
 
 ## Video Info
 

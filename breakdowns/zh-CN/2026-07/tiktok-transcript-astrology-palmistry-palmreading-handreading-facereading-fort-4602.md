@@ -74,8 +74,8 @@ You would marry a billionaire if you had this line. This is your line of fate. G
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct promise of a desirable outcome](../../by-pattern/zh-CN/hook-direct-promise-of-a-desirable-outcome.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct promise of a desirable outcome](../../../by-pattern/zh-CN/hook-direct-promise-of-a-desirable-outcome.md) examples
 
 ## Video Info
 

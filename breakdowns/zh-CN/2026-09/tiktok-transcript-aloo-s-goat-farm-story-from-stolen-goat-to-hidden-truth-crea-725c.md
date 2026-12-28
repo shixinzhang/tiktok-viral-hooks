@@ -103,8 +103,8 @@ Take me a step closer to the goat. How are you, brother? I came from a nearby ar
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Address](../../by-pattern/zh-CN/hook-direct-address.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Address](../../../by-pattern/zh-CN/hook-direct-address.md) examples
 
 ## Video Info
 

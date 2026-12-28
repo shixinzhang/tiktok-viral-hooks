@@ -74,8 +74,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Question Hook](../../by-pattern/zh-CN/hook-question-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Question Hook](../../../by-pattern/zh-CN/hook-question-hook.md) examples
 
 ## Video Info
 

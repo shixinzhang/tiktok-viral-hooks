@@ -67,8 +67,8 @@ Fernán a jugar de nueve porque así es el destino, po
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Destiny-driven confrontation](../../by-pattern/zh-CN/hook-destiny-driven-confrontation.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Destiny-driven confrontation](../../../by-pattern/zh-CN/hook-destiny-driven-confrontation.md) examples
 
 ## Video Info
 

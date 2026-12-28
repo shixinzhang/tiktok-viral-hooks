@@ -92,8 +92,8 @@ Let's see if you have good taste. Do you prefer 1 M 8 competitions, or rather 1 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Challenge/Test](../../by-pattern/zh-CN/hook-challenge-test.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Challenge/Test](../../../by-pattern/zh-CN/hook-challenge-test.md) examples
 
 ## Video Info
 

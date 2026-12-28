@@ -94,8 +94,8 @@ well what who 1st walks come on I go lady king of bat no not bat 2 kings bitch w
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [confusing escalation](../../by-pattern/zh-CN/hook-confusing-escalation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [confusing escalation](../../../by-pattern/zh-CN/hook-confusing-escalation.md) examples
 
 ## Video Info
 

@@ -83,8 +83,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Defiant Defense of Loved One](../../by-pattern/en/hook-defiant-defense-of-loved-one.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Defiant Defense of Loved One](../../../by-pattern/en/hook-defiant-defense-of-loved-one.md) examples
 
 ## Video Info
 

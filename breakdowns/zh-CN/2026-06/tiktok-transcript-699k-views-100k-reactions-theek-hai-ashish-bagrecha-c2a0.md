@@ -81,8 +81,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Hypothetical Question + Emotional Contrast](../../by-pattern/zh-CN/hook-hypothetical-question-emotional-contrast.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Hypothetical Question + Emotional Contrast](../../../by-pattern/zh-CN/hook-hypothetical-question-emotional-contrast.md) examples
 
 ## Video Info
 

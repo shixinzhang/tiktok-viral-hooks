@@ -95,8 +95,8 @@ Don't do it. Mommy, I'm home. Where have you been? You was not a Bible study. Wh
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Immediate tension + unexpected role reversal](../../by-pattern/zh-CN/hook-immediate-tension-unexpected-role-reversal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Immediate tension + unexpected role reversal](../../../by-pattern/zh-CN/hook-immediate-tension-unexpected-role-reversal.md) examples
 
 ## Video Info
 

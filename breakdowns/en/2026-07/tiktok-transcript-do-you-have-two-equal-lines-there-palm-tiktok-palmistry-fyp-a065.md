@@ -83,8 +83,8 @@ If you have two equal horizontal lines on your mount of mercury, this palm sign 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity gap with personal prediction](../../by-pattern/en/hook-curiosity-gap-with-personal-prediction.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity gap with personal prediction](../../../by-pattern/en/hook-curiosity-gap-with-personal-prediction.md) examples
 
 ## Video Info
 

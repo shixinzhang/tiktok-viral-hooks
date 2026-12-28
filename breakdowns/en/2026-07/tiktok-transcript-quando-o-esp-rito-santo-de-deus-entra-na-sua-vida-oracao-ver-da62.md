@@ -91,8 +91,8 @@ When the Holy Spirit actually enters your life something starts to change. Gradu
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity gap](../../by-pattern/en/hook-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity gap](../../../by-pattern/en/hook-curiosity-gap.md) examples
 
 ## Video Info
 

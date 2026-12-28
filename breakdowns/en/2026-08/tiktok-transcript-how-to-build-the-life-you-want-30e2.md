@@ -130,8 +130,8 @@ I'm going to be honest, I have a really good life. I have friends, money, fame, 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Contrast / Before-After](../../by-pattern/en/hook-contrast-before-after.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Contrast / Before-After](../../../by-pattern/en/hook-contrast-before-after.md) examples
 
 ## Video Info
 

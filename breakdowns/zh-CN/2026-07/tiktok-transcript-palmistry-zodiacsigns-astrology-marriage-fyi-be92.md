@@ -94,8 +94,8 @@ Only spiritually gifted people have this hidden cross in their hands. It's right
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Exclusive Revelation](../../by-pattern/zh-CN/hook-exclusive-revelation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Exclusive Revelation](../../../by-pattern/zh-CN/hook-exclusive-revelation.md) examples
 
 ## Video Info
 

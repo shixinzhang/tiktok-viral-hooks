@@ -99,8 +99,8 @@ From Paul ah the very good pass and Messi the recovery he can hit he can try Mes
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Action-packed play-by-play](../../by-pattern/en/hook-action-packed-play-by-play.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Action-packed play-by-play](../../../by-pattern/en/hook-action-packed-play-by-play.md) examples
 
 ## Video Info
 

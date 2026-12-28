@@ -106,8 +106,8 @@ when John Cena becomes a referee in WWE nobody around is safe at first he actual
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Unexpected Twist](../../by-pattern/en/hook-unexpected-twist.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Unexpected Twist](../../../by-pattern/en/hook-unexpected-twist.md) examples
 
 ## Video Info
 

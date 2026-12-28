@@ -102,8 +102,8 @@ Liars, what Allah took from a boy And what was with him from God So go all what 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Address with Controversy](../../by-pattern/zh-CN/hook-direct-address-with-controversy.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Address with Controversy](../../../by-pattern/zh-CN/hook-direct-address-with-controversy.md) examples
 
 ## Video Info
 

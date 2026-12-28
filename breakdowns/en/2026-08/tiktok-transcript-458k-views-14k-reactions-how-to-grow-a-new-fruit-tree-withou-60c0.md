@@ -94,8 +94,8 @@ Mmm, this pomegranate looks so fresh and juicy, but one tree won't be enough to 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-Solution Tease](../../by-pattern/en/hook-problem-solution-tease.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-Solution Tease](../../../by-pattern/en/hook-problem-solution-tease.md) examples
 
 ## Video Info
 

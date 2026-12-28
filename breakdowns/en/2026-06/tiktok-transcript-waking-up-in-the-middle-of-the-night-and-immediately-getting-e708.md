@@ -78,8 +78,8 @@ Now let's talk about the middle of the night. So number one, don't go pee. Peopl
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contrarian advice](../../by-pattern/en/hook-contrarian-advice.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contrarian advice](../../../by-pattern/en/hook-contrarian-advice.md) examples
 
 ## Video Info
 

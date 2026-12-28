@@ -95,8 +95,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Superlative + Specific](../../by-pattern/zh-CN/hook-superlative-specific.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Superlative + Specific](../../../by-pattern/zh-CN/hook-superlative-specific.md) examples
 
 ## Video Info
 

@@ -95,8 +95,8 @@
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [Problem-Solution with Price Hook](../../by-pattern/en/hook-problem-solution-with-price-hook.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [Problem-Solution with Price Hook](../../../by-pattern/en/hook-problem-solution-with-price-hook.md) examples
 
 ## Video Info
 

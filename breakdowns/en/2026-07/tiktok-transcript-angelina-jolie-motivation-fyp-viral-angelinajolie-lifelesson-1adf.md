@@ -81,8 +81,8 @@ Stay single and invest in yourself. God will bring someone into your life who tr
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Empowerment with divine promise](../../by-pattern/en/hook-empowerment-with-divine-promise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Empowerment with divine promise](../../../by-pattern/en/hook-empowerment-with-divine-promise.md) examples
 
 ## Video Info
 

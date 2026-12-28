@@ -107,8 +107,8 @@ Not bad, kid. Here. Thank you. Sir. My mom needs medicine. Don't waste it. Poor 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Emotional urgency](../../by-pattern/en/hook-emotional-urgency.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Emotional urgency](../../../by-pattern/en/hook-emotional-urgency.md) examples
 
 ## Video Info
 

@@ -88,8 +88,8 @@ In the Quran, there are words about seeking sustenance. God hinted with the word
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Mystery Reveal](../../by-pattern/zh-CN/hook-mystery-reveal.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Mystery Reveal](../../../by-pattern/zh-CN/hook-mystery-reveal.md) examples
 
 ## Video Info
 

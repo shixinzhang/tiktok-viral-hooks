@@ -90,8 +90,8 @@ that we are already now I am a millionaire she says in school I have done nothin
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Identity Shift / Status Claim](../../by-pattern/zh-CN/hook-identity-shift-status-claim.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Identity Shift / Status Claim](../../../by-pattern/zh-CN/hook-identity-shift-status-claim.md) examples
 
 ## Video Info
 

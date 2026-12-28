@@ -136,8 +136,8 @@ Type one is the classic. It's what most people think of ADHD. Short attention sp
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Categorization Hook](../../by-pattern/en/hook-categorization-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Categorization Hook](../../../by-pattern/en/hook-categorization-hook.md) examples
 
 ## Video Info
 

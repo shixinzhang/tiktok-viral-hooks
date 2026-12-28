@@ -119,8 +119,8 @@ Tinatanggap ko ang resulta. Sige na. Victoria, lahat ng yan dapat lang na mangya
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Resigned Acceptance](../../by-pattern/en/hook-resigned-acceptance.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Resigned Acceptance](../../../by-pattern/en/hook-resigned-acceptance.md) examples
 
 ## Video Info
 

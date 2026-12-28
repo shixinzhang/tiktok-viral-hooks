@@ -86,8 +86,8 @@ Who said that this passport is a blessing He takes a prize What is a blessing th
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical question + absurd premise](../../by-pattern/zh-CN/hook-rhetorical-question-absurd-premise.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical question + absurd premise](../../../by-pattern/zh-CN/hook-rhetorical-question-absurd-premise.md) examples
 
 ## Video Info
 

@@ -74,8 +74,8 @@ Padadalhan kita ng regalo sa pamamagitan ng tawag. Sabihin mo lang ang hello ha,
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Promise](../../by-pattern/en/hook-direct-promise.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Promise](../../../by-pattern/en/hook-direct-promise.md) examples
 
 ## Video Info
 

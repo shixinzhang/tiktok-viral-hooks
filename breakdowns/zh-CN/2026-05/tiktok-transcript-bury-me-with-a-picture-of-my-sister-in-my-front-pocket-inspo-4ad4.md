@@ -101,8 +101,8 @@ When I die, do not bury me with my jewelry or my journal or my favourite pair of
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Unexpected Reversal](../../by-pattern/zh-CN/hook-unexpected-reversal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Unexpected Reversal](../../../by-pattern/zh-CN/hook-unexpected-reversal.md) examples
 
 ## Video Info
 

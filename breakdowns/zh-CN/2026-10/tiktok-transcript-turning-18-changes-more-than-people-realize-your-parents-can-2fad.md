@@ -97,8 +97,8 @@ Three things your parents legally can't control once you're 18. One, they can't 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [List of things parents can't control](../../by-pattern/zh-CN/hook-list-of-things-parents-can-t-control.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [List of things parents can't control](../../../by-pattern/zh-CN/hook-list-of-things-parents-can-t-control.md) examples
 
 ## Video Info
 

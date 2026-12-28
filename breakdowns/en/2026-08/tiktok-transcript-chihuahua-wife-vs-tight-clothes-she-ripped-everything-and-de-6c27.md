@@ -72,8 +72,8 @@ Oh I'm sorry.
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Emotional exclamation](../../by-pattern/en/hook-emotional-exclamation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Emotional exclamation](../../../by-pattern/en/hook-emotional-exclamation.md) examples
 
 ## Video Info
 

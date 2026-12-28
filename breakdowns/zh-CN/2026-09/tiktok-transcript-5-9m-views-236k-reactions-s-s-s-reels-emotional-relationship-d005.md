@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Shock Reveal](../../by-pattern/zh-CN/hook-shock-reveal.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Shock Reveal](../../../by-pattern/zh-CN/hook-shock-reveal.md) examples
 
 ## Video Info
 

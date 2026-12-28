@@ -86,8 +86,8 @@ Tu préfères salé contre sucré ? Le comté ou le Nutella ? Le Big Mac ou le M
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Rapid-fire dilemma](../../by-pattern/en/hook-rapid-fire-dilemma.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Rapid-fire dilemma](../../../by-pattern/en/hook-rapid-fire-dilemma.md) examples
 
 ## Video Info
 

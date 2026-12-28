@@ -112,8 +112,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Rhetorical question with emotional framing](../../by-pattern/zh-CN/hook-rhetorical-question-with-emotional-framing.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Rhetorical question with emotional framing](../../../by-pattern/zh-CN/hook-rhetorical-question-with-emotional-framing.md) examples
 
 ## Video Info
 

@@ -81,8 +81,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Provocative Gender Contrast](../../by-pattern/zh-CN/hook-provocative-gender-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Provocative Gender Contrast](../../../by-pattern/zh-CN/hook-provocative-gender-contrast.md) examples
 
 ## Video Info
 

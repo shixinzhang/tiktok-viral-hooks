@@ -84,8 +84,8 @@
 
 ## Browse More
 
-- All [marketing](../../by-niche/en/marketing.md) breakdowns
-- All [Price Shock](../../by-pattern/en/hook-price-shock.md) examples
+- All [marketing](../../../by-niche/en/marketing.md) breakdowns
+- All [Price Shock](../../../by-pattern/en/hook-price-shock.md) examples
 
 ## Video Info
 

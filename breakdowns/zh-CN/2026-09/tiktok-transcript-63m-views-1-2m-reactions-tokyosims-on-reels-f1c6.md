@@ -97,8 +97,8 @@ That's my mom. That's your mom? Yeah, no. Thank you. Hi. She always tell me that
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Unexpected Twist / Reveal](../../by-pattern/zh-CN/hook-unexpected-twist-reveal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Unexpected Twist / Reveal](../../../by-pattern/zh-CN/hook-unexpected-twist-reveal.md) examples
 
 ## Video Info
 

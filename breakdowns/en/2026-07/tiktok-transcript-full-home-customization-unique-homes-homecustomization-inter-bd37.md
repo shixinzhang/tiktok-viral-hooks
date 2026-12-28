@@ -99,8 +99,8 @@ Stop purchasing from Alibaba. Purchase an all need customized cabinet chain for 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contrasting command](../../by-pattern/en/hook-contrasting-command.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contrasting command](../../../by-pattern/en/hook-contrasting-command.md) examples
 
 ## Video Info
 

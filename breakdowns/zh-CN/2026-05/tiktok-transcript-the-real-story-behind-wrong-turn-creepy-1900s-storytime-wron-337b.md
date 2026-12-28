@@ -98,8 +98,8 @@ this is the terrifying story behind Wrong Turn in the 1950s near the quiet town 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Mystery/Curiosity Gap](../../by-pattern/zh-CN/hook-mystery-curiosity-gap.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Mystery/Curiosity Gap](../../../by-pattern/zh-CN/hook-mystery-curiosity-gap.md) examples
 
 ## Video Info
 

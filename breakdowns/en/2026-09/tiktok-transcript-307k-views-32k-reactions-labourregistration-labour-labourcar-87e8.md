@@ -100,8 +100,8 @@
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Direct Benefit Announcement](../../by-pattern/en/hook-direct-benefit-announcement.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Direct Benefit Announcement](../../../by-pattern/en/hook-direct-benefit-announcement.md) examples
 
 ## Video Info
 

@@ -87,8 +87,8 @@ The weight I can't Gas again. I'm bloated. Who can help me The digestion boss co
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem Agitation](../../by-pattern/en/hook-problem-agitation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem Agitation](../../../by-pattern/en/hook-problem-agitation.md) examples
 
 ## Video Info
 

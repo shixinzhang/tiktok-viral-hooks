@@ -91,8 +91,8 @@ Don't you have illusions anymore. This 1,000,000 selling force Ra is a good thin
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Social proof + curiosity gap](../../by-pattern/en/hook-social-proof-curiosity-gap.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Social proof + curiosity gap](../../../by-pattern/en/hook-social-proof-curiosity-gap.md) examples
 
 ## Video Info
 

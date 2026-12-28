@@ -106,8 +106,8 @@ The fastest way to lose a buyer is to give them one more option A man walks into
 
 ## Browse More
 
-- All [marketing](../../by-niche/en/marketing.md) breakdowns
-- All [Negative consequence + story setup](../../by-pattern/en/hook-negative-consequence-story-setup.md) examples
+- All [marketing](../../../by-niche/en/marketing.md) breakdowns
+- All [Negative consequence + story setup](../../../by-pattern/en/hook-negative-consequence-story-setup.md) examples
 
 ## Video Info
 

@@ -140,8 +140,8 @@ Okay, thank you guys for liking my last two videos. So now I'm gonna get into th
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Continuation Hook](../../by-pattern/zh-CN/hook-continuation-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Continuation Hook](../../../by-pattern/zh-CN/hook-continuation-hook.md) examples
 
 ## Video Info
 

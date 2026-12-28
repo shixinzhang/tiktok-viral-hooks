@@ -125,8 +125,8 @@ I spent 10 years of my married life to 1 man who never took care of me and even 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Personal Transformation Hook](../../by-pattern/zh-CN/hook-personal-transformation-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Personal Transformation Hook](../../../by-pattern/zh-CN/hook-personal-transformation-hook.md) examples
 
 ## Video Info
 

@@ -92,8 +92,8 @@ Don't ask me any questions, just write me your first name in comments. No specif
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Command with Mystery](../../by-pattern/en/hook-direct-command-with-mystery.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Command with Mystery](../../../by-pattern/en/hook-direct-command-with-mystery.md) examples
 
 ## Video Info
 

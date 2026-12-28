@@ -101,8 +101,8 @@ excuse me sir my name is Chris I think you look very stylish very very stylish o
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Compliment Hook](../../by-pattern/zh-CN/hook-compliment-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Compliment Hook](../../../by-pattern/zh-CN/hook-compliment-hook.md) examples
 
 ## Video Info
 

@@ -69,8 +69,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-Solution with Consequence](../../by-pattern/en/hook-problem-solution-with-consequence.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-Solution with Consequence](../../../by-pattern/en/hook-problem-solution-with-consequence.md) examples
 
 ## Video Info
 

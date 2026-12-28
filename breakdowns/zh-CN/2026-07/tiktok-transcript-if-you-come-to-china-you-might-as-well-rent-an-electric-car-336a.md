@@ -98,8 +98,8 @@ What's the experience of driving in China? I'm now driving on a Chinese highway 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Question-Answer](../../by-pattern/zh-CN/hook-question-answer.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Question-Answer](../../../by-pattern/zh-CN/hook-question-answer.md) examples
 
 ## Video Info
 

@@ -123,8 +123,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Question-Answer Interview](../../by-pattern/en/hook-question-answer-interview.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Question-Answer Interview](../../../by-pattern/en/hook-question-answer-interview.md) examples
 
 ## Video Info
 

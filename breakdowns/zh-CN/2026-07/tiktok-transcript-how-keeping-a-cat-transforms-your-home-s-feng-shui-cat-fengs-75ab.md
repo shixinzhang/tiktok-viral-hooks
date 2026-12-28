@@ -106,8 +106,8 @@ Did you know keeping a cat can change your home's feng Shui? In feng Shui princi
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity Gap](../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity Gap](../../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
 
 ## Video Info
 

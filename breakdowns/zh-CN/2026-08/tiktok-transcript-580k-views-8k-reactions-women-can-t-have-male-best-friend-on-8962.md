@@ -83,8 +83,8 @@ Why do men get uneasy when their woman has a male best friend? Is it jealousy or
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical question + curiosity gap](../../by-pattern/zh-CN/hook-rhetorical-question-curiosity-gap.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical question + curiosity gap](../../../by-pattern/zh-CN/hook-rhetorical-question-curiosity-gap.md) examples
 
 ## Video Info
 

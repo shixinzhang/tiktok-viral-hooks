@@ -88,8 +88,8 @@ You will not believe. This look here in the millions just went on awind offer. I
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity Gap](../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity Gap](../../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
 
 ## Video Info
 

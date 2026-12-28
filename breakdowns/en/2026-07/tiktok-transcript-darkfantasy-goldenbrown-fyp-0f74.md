@@ -118,8 +118,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Audio Branding](../../by-pattern/en/hook-audio-branding.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Audio Branding](../../../by-pattern/en/hook-audio-branding.md) examples
 
 ## Video Info
 

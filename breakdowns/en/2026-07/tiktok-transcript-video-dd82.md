@@ -100,8 +100,8 @@ Elder, I was born all my life. I have never seen any light that is so bright. El
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Hyperbolic Claim](../../by-pattern/en/hook-hyperbolic-claim.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Hyperbolic Claim](../../../by-pattern/en/hook-hyperbolic-claim.md) examples
 
 ## Video Info
 

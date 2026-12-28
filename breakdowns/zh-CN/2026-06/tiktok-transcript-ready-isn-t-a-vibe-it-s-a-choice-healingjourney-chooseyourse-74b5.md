@@ -101,8 +101,8 @@ I heard someone say, “You never feel ready because ready isn't a feeling, it's
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Counterintuitive reframe](../../by-pattern/zh-CN/hook-counterintuitive-reframe.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Counterintuitive reframe](../../../by-pattern/zh-CN/hook-counterintuitive-reframe.md) examples
 
 ## Video Info
 

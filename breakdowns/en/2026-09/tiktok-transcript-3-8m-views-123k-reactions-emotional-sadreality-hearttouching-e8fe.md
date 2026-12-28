@@ -78,8 +78,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Metaphor Hook](../../by-pattern/en/hook-metaphor-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Metaphor Hook](../../../by-pattern/en/hook-metaphor-hook.md) examples
 
 ## Video Info
 

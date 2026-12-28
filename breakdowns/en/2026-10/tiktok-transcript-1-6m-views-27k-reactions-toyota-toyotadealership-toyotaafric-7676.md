@@ -70,8 +70,8 @@ Whoever manages to stop at the number 3.3.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Challenge with Prize](../../by-pattern/en/hook-challenge-with-prize.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Challenge with Prize](../../../by-pattern/en/hook-challenge-with-prize.md) examples
 
 ## Video Info
 

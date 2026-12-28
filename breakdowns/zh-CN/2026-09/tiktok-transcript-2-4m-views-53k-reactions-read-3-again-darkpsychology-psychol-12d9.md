@@ -87,8 +87,8 @@ Dark psychology. Number one, the person who compliments you the most is often je
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Contrarian listicle](../../by-pattern/zh-CN/hook-contrarian-listicle.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Contrarian listicle](../../../by-pattern/zh-CN/hook-contrarian-listicle.md) examples
 
 ## Video Info
 

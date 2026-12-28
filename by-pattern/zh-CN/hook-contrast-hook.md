@@ -2,7 +2,7 @@
 
 > 7 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Didier Drogba's Speech That Stopped a War](../../breakdowns/zh-CN/2026-10/tiktok-transcript-le-jour-o-didier-drogba-a-particip-la-fin-d-une-guerre-ec20.md) — 4.3M views · `entertainment` · 2026-10-13

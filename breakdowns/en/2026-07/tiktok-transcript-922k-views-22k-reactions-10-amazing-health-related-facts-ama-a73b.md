@@ -83,8 +83,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Numbered list teaser](../../by-pattern/en/hook-numbered-list-teaser.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Numbered list teaser](../../../by-pattern/en/hook-numbered-list-teaser.md) examples
 
 ## Video Info
 

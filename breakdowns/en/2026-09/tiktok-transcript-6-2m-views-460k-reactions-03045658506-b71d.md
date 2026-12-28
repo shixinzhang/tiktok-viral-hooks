@@ -75,8 +75,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Emotional Appeal + Direct Address](../../by-pattern/en/hook-emotional-appeal-direct-address.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Emotional Appeal + Direct Address](../../../by-pattern/en/hook-emotional-appeal-direct-address.md) examples
 
 ## Video Info
 

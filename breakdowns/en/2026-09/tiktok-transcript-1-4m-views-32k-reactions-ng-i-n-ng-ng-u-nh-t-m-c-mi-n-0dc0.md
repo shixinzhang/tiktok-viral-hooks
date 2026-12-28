@@ -86,8 +86,8 @@ Kiểu đàn ông ngu nhất. Cái kiểu đàn ông bỏ vợ bỏ con của m�
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Insult Hook](../../by-pattern/en/hook-insult-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Insult Hook](../../../by-pattern/en/hook-insult-hook.md) examples
 
 ## Video Info
 

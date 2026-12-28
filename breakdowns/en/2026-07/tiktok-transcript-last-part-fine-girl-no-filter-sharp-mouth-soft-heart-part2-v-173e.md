@@ -115,8 +115,8 @@ Reception area is bigger than my entire compound. Savannah, the plants alone hav
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Exaggerated Comparison](../../by-pattern/en/hook-exaggerated-comparison.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Exaggerated Comparison](../../../by-pattern/en/hook-exaggerated-comparison.md) examples
 
 ## Video Info
 

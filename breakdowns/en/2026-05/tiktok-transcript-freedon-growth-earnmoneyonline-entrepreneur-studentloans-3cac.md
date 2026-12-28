@@ -66,8 +66,8 @@ Always remember happy people encourage. Successful people support. Attractive pe
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [contrast list](../../by-pattern/en/hook-contrast-list.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [contrast list](../../../by-pattern/en/hook-contrast-list.md) examples
 
 ## Video Info
 

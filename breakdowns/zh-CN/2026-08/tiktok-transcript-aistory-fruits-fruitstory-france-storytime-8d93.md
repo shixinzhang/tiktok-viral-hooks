@@ -124,8 +124,8 @@ listen carefully I have enough strength to say it only once Johns the house of t
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Mysterious Inheritance](../../by-pattern/zh-CN/hook-mysterious-inheritance.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Mysterious Inheritance](../../../by-pattern/zh-CN/hook-mysterious-inheritance.md) examples
 
 ## Video Info
 

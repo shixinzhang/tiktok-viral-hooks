@@ -86,8 +86,8 @@ When the food is finished, they call it a dirty plate. That's life. People celeb
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Metaphorical hook](../../by-pattern/zh-CN/hook-metaphorical-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Metaphorical hook](../../../by-pattern/zh-CN/hook-metaphorical-hook.md) examples
 
 ## Video Info
 

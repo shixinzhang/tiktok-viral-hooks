@@ -91,8 +91,8 @@
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Surprising reveal](../../by-pattern/en/hook-surprising-reveal.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Surprising reveal](../../../by-pattern/en/hook-surprising-reveal.md) examples
 
 ## Video Info
 

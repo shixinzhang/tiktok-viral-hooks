@@ -74,8 +74,8 @@ If I could give you one thing in life, I would give you the ability to see yours
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Empathetic wish](../../by-pattern/zh-CN/hook-empathetic-wish.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Empathetic wish](../../../by-pattern/zh-CN/hook-empathetic-wish.md) examples
 
 ## Video Info
 

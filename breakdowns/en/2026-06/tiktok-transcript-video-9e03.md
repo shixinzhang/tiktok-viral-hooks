@@ -96,8 +96,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Repetition with escalation](../../by-pattern/en/hook-repetition-with-escalation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Repetition with escalation](../../../by-pattern/en/hook-repetition-with-escalation.md) examples
 
 ## Video Info
 

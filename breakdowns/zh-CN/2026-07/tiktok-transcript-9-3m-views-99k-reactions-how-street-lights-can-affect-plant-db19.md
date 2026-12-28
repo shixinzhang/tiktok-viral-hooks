@@ -85,8 +85,8 @@ Ah, finally! Bedtime! Seriously? Bedtime? It still looks like daytime to me. Wha
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrasting perspective](../../by-pattern/zh-CN/hook-contrasting-perspective.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrasting perspective](../../../by-pattern/zh-CN/hook-contrasting-perspective.md) examples
 
 ## Video Info
 

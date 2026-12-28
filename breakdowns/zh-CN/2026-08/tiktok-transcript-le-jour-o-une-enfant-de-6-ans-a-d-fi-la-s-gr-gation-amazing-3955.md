@@ -88,8 +88,8 @@ Ruby bridge was only 6 years old when on November 14, it has become the 1st litt
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Historical revelation with emotional contrast](../../by-pattern/zh-CN/hook-historical-revelation-with-emotional-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Historical revelation with emotional contrast](../../../by-pattern/zh-CN/hook-historical-revelation-with-emotional-contrast.md) examples
 
 ## Video Info
 

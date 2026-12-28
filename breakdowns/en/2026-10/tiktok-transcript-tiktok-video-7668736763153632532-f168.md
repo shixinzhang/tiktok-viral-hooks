@@ -102,8 +102,8 @@ What do you have? Tell me quickly what broke it. Allah suffices for you. What is
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Direct Question + Urgency](../../by-pattern/en/hook-direct-question-urgency.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Direct Question + Urgency](../../../by-pattern/en/hook-direct-question-urgency.md) examples
 
 ## Video Info
 

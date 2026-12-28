@@ -91,8 +91,8 @@ MÜZİK Ordundan gə pürüşdü İşongən odamlar konglümünü oğrıttı Lek
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Emotional Confession](../../by-pattern/zh-CN/hook-emotional-confession.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Emotional Confession](../../../by-pattern/zh-CN/hook-emotional-confession.md) examples
 
 ## Video Info
 

@@ -100,8 +100,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct challenge with a specific action](../../by-pattern/en/hook-direct-challenge-with-a-specific-action.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct challenge with a specific action](../../../by-pattern/en/hook-direct-challenge-with-a-specific-action.md) examples
 
 ## Video Info
 

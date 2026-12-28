@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [shocking fact](../../by-pattern/zh-CN/hook-shocking-fact.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [shocking fact](../../../by-pattern/zh-CN/hook-shocking-fact.md) examples
 
 ## Video Info
 

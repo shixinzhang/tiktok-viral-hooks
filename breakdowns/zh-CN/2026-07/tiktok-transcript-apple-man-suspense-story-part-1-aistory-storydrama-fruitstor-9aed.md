@@ -108,8 +108,8 @@ You will be rich, my daughter. You, my son, will grow up in poverty. I give you 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrasting fates](../../by-pattern/zh-CN/hook-contrasting-fates.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrasting fates](../../../by-pattern/zh-CN/hook-contrasting-fates.md) examples
 
 ## Video Info
 

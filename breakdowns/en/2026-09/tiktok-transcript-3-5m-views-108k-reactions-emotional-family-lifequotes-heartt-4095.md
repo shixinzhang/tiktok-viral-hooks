@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Contrast Hook](../../by-pattern/en/hook-contrast-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Contrast Hook](../../../by-pattern/en/hook-contrast-hook.md) examples
 
 ## Video Info
 

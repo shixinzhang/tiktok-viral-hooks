@@ -100,8 +100,8 @@ Mang Berto, sampung taon na ang nakalipas. Kumusta na kaya kayo? Ma'am Jessa, na
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Time-jump nostalgia](../../by-pattern/zh-CN/hook-time-jump-nostalgia.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Time-jump nostalgia](../../../by-pattern/zh-CN/hook-time-jump-nostalgia.md) examples
 
 ## Video Info
 

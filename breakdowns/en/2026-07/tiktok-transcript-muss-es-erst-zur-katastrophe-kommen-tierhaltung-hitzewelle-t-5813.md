@@ -89,8 +89,8 @@ manchmal schäm ich mich wirklich dafür 1 Mensch zu sein und das gilt jetzt bes
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Emotional confession](../../by-pattern/en/hook-emotional-confession.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Emotional confession](../../../by-pattern/en/hook-emotional-confession.md) examples
 
 ## Video Info
 

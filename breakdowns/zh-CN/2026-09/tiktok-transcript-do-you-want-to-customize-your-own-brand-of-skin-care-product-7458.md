@@ -89,8 +89,8 @@ Hello boss, do you want to customize your own brand of skincare products? Repair
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Direct Question Hook](../../by-pattern/zh-CN/hook-direct-question-hook.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Direct Question Hook](../../../by-pattern/zh-CN/hook-direct-question-hook.md) examples
 
 ## Video Info
 

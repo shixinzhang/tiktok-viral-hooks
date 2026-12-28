@@ -73,8 +73,8 @@ y
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct address](../../by-pattern/zh-CN/hook-direct-address.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct address](../../../by-pattern/zh-CN/hook-direct-address.md) examples
 
 ## Video Info
 

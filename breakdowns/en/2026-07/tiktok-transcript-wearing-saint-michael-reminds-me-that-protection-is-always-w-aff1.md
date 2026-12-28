@@ -78,8 +78,8 @@ The Archangel Michael. God's greatest warrior, fighting for you. Did you know th
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Mysterious introduction + personal benefit](../../by-pattern/en/hook-mysterious-introduction-personal-benefit.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Mysterious introduction + personal benefit](../../../by-pattern/en/hook-mysterious-introduction-personal-benefit.md) examples
 
 ## Video Info
 

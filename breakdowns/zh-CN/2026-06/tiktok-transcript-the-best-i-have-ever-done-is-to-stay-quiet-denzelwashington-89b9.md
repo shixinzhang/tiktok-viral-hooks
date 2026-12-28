@@ -88,8 +88,8 @@ The best thing I ever decided to do was just be quiet. I have nothing to say. I'
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrarian declaration](../../by-pattern/zh-CN/hook-contrarian-declaration.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrarian declaration](../../../by-pattern/zh-CN/hook-contrarian-declaration.md) examples
 
 ## Video Info
 

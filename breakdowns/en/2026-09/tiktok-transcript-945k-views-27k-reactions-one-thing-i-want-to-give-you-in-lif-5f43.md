@@ -78,8 +78,8 @@ If I could give you one thing in life, I would give you the ability to see yours
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Hypothetical gift](../../by-pattern/en/hook-hypothetical-gift.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Hypothetical gift](../../../by-pattern/en/hook-hypothetical-gift.md) examples
 
 ## Video Info
 

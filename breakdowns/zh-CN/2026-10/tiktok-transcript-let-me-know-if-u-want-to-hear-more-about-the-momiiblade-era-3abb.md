@@ -139,8 +139,8 @@ Okay, this is part two of how TikTok famous in 2020. In the drama, then see you 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Part Two Tease](../../by-pattern/zh-CN/hook-part-two-tease.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Part Two Tease](../../../by-pattern/zh-CN/hook-part-two-tease.md) examples
 
 ## Video Info
 

@@ -76,8 +76,8 @@ Pai novinha com tudo prazer Hoje você tá tarada Hoje tu fico assanhada Vem mul
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Address + Provocative Statement](../../by-pattern/en/hook-direct-address-provocative-statement.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Address + Provocative Statement](../../../by-pattern/en/hook-direct-address-provocative-statement.md) examples
 
 ## Video Info
 

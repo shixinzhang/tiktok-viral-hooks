@@ -83,8 +83,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Exaggerated complaint](../../by-pattern/en/hook-exaggerated-complaint.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Exaggerated complaint](../../../by-pattern/en/hook-exaggerated-complaint.md) examples
 
 ## Video Info
 

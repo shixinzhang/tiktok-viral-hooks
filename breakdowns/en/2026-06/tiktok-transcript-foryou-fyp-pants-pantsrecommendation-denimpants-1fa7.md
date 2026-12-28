@@ -86,8 +86,8 @@ Yeah, pag hindi to ko sa pera, yung usapang ba'y di ko marinig Kumikita na sa pa
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [conditional attention grabber](../../by-pattern/en/hook-conditional-attention-grabber.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [conditional attention grabber](../../../by-pattern/en/hook-conditional-attention-grabber.md) examples
 
 ## Video Info
 

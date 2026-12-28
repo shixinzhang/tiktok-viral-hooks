@@ -93,8 +93,8 @@ beetroot powder converts into nitric oxide which causes vasodilation the more ox
 
 ## Browse More
 
-- All [fitness](../../by-niche/en/fitness.md) breakdowns
-- All [Science-Backed Benefit Tease](../../by-pattern/en/hook-science-backed-benefit-tease.md) examples
+- All [fitness](../../../by-niche/en/fitness.md) breakdowns
+- All [Science-Backed Benefit Tease](../../../by-pattern/en/hook-science-backed-benefit-tease.md) examples
 
 ## Video Info
 

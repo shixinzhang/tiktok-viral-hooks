@@ -82,8 +82,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Divine Address](../../by-pattern/zh-CN/hook-divine-address.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Divine Address](../../../by-pattern/zh-CN/hook-divine-address.md) examples
 
 ## Video Info
 

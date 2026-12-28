@@ -97,8 +97,8 @@ this story This happens to this girl when she is sixteen years old She says she 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Personal anecdote with eerie setting](../../by-pattern/zh-CN/hook-personal-anecdote-with-eerie-setting.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Personal anecdote with eerie setting](../../../by-pattern/zh-CN/hook-personal-anecdote-with-eerie-setting.md) examples
 
 ## Video Info
 

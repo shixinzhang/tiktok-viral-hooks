@@ -98,8 +98,8 @@ La perforación llevaba tres meses rugiendo día y noche. El pozo ya había alca
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Sensory buildup + sudden reversal](../../by-pattern/en/hook-sensory-buildup-sudden-reversal.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Sensory buildup + sudden reversal](../../../by-pattern/en/hook-sensory-buildup-sudden-reversal.md) examples
 
 ## Video Info
 

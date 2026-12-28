@@ -79,8 +79,8 @@ If this is you while you're out constantly switching sides and readjusting your 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Problem-Agitate-Solution](../../by-pattern/zh-CN/hook-problem-agitate-solution.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Problem-Agitate-Solution](../../../by-pattern/zh-CN/hook-problem-agitate-solution.md) examples
 
 ## Video Info
 

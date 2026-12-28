@@ -102,8 +102,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Conditional Warning + Call to Action](../../by-pattern/zh-CN/hook-conditional-warning-call-to-action.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Conditional Warning + Call to Action](../../../by-pattern/zh-CN/hook-conditional-warning-call-to-action.md) examples
 
 ## Video Info
 

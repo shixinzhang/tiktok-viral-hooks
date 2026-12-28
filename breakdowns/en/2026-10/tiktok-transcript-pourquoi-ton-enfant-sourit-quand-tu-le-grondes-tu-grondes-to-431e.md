@@ -97,8 +97,8 @@ You are scolding your child seriously and suddenly, he starts to smile. Sometime
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Relatable Scenario + Unexpected Twist](../../by-pattern/en/hook-relatable-scenario-unexpected-twist.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Relatable Scenario + Unexpected Twist](../../../by-pattern/en/hook-relatable-scenario-unexpected-twist.md) examples
 
 ## Video Info
 

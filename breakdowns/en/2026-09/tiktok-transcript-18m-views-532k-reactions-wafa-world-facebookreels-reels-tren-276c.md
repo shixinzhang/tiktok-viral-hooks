@@ -84,8 +84,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Controversial Question](../../by-pattern/en/hook-controversial-question.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Controversial Question](../../../by-pattern/en/hook-controversial-question.md) examples
 
 ## Video Info
 

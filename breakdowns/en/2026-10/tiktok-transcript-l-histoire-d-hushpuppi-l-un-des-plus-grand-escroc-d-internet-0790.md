@@ -138,8 +138,8 @@ He wanted us to take him for a millionaire, and that's exactly what the FBI did,
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Irony Reveal](../../by-pattern/en/hook-irony-reveal.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Irony Reveal](../../../by-pattern/en/hook-irony-reveal.md) examples
 
 ## Video Info
 

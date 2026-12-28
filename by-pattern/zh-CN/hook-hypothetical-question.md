@@ -2,7 +2,7 @@
 
 > 3 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Steve Harvey Asks How You'd Feel If You Never Saw Him Again](../../breakdowns/zh-CN/2026-07/tiktok-transcript-if-you-never-saw-me-again-steveharvey-mindset-mentality-succ-5e54.md) — 25.0M views · `other` · 2026-07-02

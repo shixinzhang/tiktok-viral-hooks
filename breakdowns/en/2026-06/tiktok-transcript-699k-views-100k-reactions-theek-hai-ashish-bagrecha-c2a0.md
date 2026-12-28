@@ -81,8 +81,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Hypothetical Question + Emotional Contrast](../../by-pattern/en/hook-hypothetical-question-emotional-contrast.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Hypothetical Question + Emotional Contrast](../../../by-pattern/en/hook-hypothetical-question-emotional-contrast.md) examples
 
 ## Video Info
 

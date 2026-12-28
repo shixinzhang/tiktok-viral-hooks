@@ -109,8 +109,8 @@ go to Dubai or go to New York tomorrow or like this video 1 villa with pool or 1
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Interactive choice ladder](../../by-pattern/zh-CN/hook-interactive-choice-ladder.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Interactive choice ladder](../../../by-pattern/zh-CN/hook-interactive-choice-ladder.md) examples
 
 ## Video Info
 

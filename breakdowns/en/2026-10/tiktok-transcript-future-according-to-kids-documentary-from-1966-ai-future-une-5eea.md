@@ -95,8 +95,8 @@ I don't think there is going to be atomic warfare, but I think there's is going 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Expectation Subversion](../../by-pattern/en/hook-expectation-subversion.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Expectation Subversion](../../../by-pattern/en/hook-expectation-subversion.md) examples
 
 ## Video Info
 

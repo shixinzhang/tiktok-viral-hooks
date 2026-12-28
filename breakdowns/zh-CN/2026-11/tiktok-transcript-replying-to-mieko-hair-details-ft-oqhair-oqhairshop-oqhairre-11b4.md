@@ -77,7 +77,7 @@ but I like five bundles. It depends on ho
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
 
 ## Video Info
 

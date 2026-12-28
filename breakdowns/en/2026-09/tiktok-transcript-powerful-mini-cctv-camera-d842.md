@@ -78,8 +78,8 @@
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [Superlative Product Reveal](../../by-pattern/en/hook-superlative-product-reveal.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [Superlative Product Reveal](../../../by-pattern/en/hook-superlative-product-reveal.md) examples
 
 ## Video Info
 

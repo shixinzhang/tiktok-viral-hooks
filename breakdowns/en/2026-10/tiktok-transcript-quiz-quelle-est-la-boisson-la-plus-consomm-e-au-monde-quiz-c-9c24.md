@@ -82,8 +82,8 @@ What is the most consumed drink in the world? Water. No one can answer the last 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Question-Answer Hook](../../by-pattern/en/hook-question-answer-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Question-Answer Hook](../../../by-pattern/en/hook-question-answer-hook.md) examples
 
 ## Video Info
 

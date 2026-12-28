@@ -82,8 +82,8 @@ Dashcam erklärt in 30 Sekunden, bei Dashcam könnt ihr entweder alleine oder zu
 
 ## Browse More
 
-- All [tech](../../by-niche/zh-CN/tech.md) breakdowns
-- All [Time-bound promise + feature reveal](../../by-pattern/zh-CN/hook-time-bound-promise-feature-reveal.md) examples
+- All [tech](../../../by-niche/zh-CN/tech.md) breakdowns
+- All [Time-bound promise + feature reveal](../../../by-pattern/zh-CN/hook-time-bound-promise-feature-reveal.md) examples
 
 ## Video Info
 

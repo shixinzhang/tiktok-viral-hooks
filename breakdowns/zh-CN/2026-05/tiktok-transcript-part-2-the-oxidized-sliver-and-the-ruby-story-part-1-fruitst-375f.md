@@ -98,8 +98,8 @@ Mom, why don't you have any photos of me on the refrigerator? Because the photos
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Question-Answer Conflict](../../by-pattern/zh-CN/hook-question-answer-conflict.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Question-Answer Conflict](../../../by-pattern/zh-CN/hook-question-answer-conflict.md) examples
 
 ## Video Info
 

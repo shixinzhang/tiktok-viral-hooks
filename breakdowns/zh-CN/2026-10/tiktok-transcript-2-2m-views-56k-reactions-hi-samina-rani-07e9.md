@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Address & Platform Transition](../../by-pattern/zh-CN/hook-direct-address-platform-transition.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Address & Platform Transition](../../../by-pattern/zh-CN/hook-direct-address-platform-transition.md) examples
 
 ## Video Info
 

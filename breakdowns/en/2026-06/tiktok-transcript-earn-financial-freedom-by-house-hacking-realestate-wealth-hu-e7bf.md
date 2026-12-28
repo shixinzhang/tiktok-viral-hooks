@@ -128,8 +128,8 @@ if you ever want to be rich or wealthy someday watch this video so first things 
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Direct Promise](../../by-pattern/en/hook-direct-promise.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Direct Promise](../../../by-pattern/en/hook-direct-promise.md) examples
 
 ## Video Info
 

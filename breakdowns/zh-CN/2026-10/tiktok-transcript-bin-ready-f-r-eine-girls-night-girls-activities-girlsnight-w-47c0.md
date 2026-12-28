@@ -125,8 +125,8 @@ I think all the girls can agree with me when I say, that it is the worst feeling
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Relatable Problem Acknowledgment](../../by-pattern/zh-CN/hook-relatable-problem-acknowledgment.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Relatable Problem Acknowledgment](../../../by-pattern/zh-CN/hook-relatable-problem-acknowledgment.md) examples
 
 ## Video Info
 

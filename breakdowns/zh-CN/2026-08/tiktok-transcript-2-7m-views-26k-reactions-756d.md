@@ -80,8 +80,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical question with ominous implication](../../by-pattern/zh-CN/hook-rhetorical-question-with-ominous-implication.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical question with ominous implication](../../../by-pattern/zh-CN/hook-rhetorical-question-with-ominous-implication.md) examples
 
 ## Video Info
 

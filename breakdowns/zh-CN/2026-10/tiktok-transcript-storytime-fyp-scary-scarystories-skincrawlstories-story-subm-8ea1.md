@@ -144,8 +144,8 @@ my babysitter was secretly teaching my five year old what to do when his real pa
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Shocking Secret Reveal](../../by-pattern/zh-CN/hook-shocking-secret-reveal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Shocking Secret Reveal](../../../by-pattern/zh-CN/hook-shocking-secret-reveal.md) examples
 
 ## Video Info
 

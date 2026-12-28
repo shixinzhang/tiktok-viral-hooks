@@ -116,8 +116,8 @@ what people should never do business sorry friends today I will have to pour a b
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Direct warning with list promise](../../by-pattern/zh-CN/hook-direct-warning-with-list-promise.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Direct warning with list promise](../../../by-pattern/zh-CN/hook-direct-warning-with-list-promise.md) examples
 
 ## Video Info
 

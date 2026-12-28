@@ -101,8 +101,8 @@
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Aspirational Challenge](../../by-pattern/en/hook-aspirational-challenge.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Aspirational Challenge](../../../by-pattern/en/hook-aspirational-challenge.md) examples
 
 ## Video Info
 

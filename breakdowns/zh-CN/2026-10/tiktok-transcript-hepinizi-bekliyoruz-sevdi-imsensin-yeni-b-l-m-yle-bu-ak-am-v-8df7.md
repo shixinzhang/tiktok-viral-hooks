@@ -71,8 +71,8 @@ biz napıyoduk ki ha şey anons vericez ha tamam sevdiğim sensin bu akşam star
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [casual confusion](../../by-pattern/zh-CN/hook-casual-confusion.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [casual confusion](../../../by-pattern/zh-CN/hook-casual-confusion.md) examples
 
 ## Video Info
 

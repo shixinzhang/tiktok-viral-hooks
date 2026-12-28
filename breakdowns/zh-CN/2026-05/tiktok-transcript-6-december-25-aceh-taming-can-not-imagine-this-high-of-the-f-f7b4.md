@@ -85,8 +85,8 @@ Did you know? No. You did. Did no, you, you know, did. No, you did this is becau
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Question-Answer Mismatch](../../by-pattern/zh-CN/hook-question-answer-mismatch.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Question-Answer Mismatch](../../../by-pattern/zh-CN/hook-question-answer-mismatch.md) examples
 
 ## Video Info
 

@@ -75,8 +75,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Shock + Challenge + Follow CTA](../../by-pattern/en/hook-shock-challenge-follow-cta.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Shock + Challenge + Follow CTA](../../../by-pattern/en/hook-shock-challenge-follow-cta.md) examples
 
 ## Video Info
 

@@ -70,8 +70,8 @@ Everyone should take magnesium if they're struggling to sleep. Magnesium glycina
 
 ## Browse More
 
-- All [fitness](../../by-niche/zh-CN/fitness.md) breakdowns
-- All [Universal Command](../../by-pattern/zh-CN/hook-universal-command.md) examples
+- All [fitness](../../../by-niche/zh-CN/fitness.md) breakdowns
+- All [Universal Command](../../../by-pattern/zh-CN/hook-universal-command.md) examples
 
 ## Video Info
 

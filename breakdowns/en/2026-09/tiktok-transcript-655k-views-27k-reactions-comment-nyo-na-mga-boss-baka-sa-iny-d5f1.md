@@ -84,8 +84,8 @@ Kung bibigyan kita ng pera, saan mo ito gagamitin? Isulat sa comment section ang
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Hypothetical question](../../by-pattern/en/hook-hypothetical-question.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Hypothetical question](../../../by-pattern/en/hook-hypothetical-question.md) examples
 
 ## Video Info
 

@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Nonsense Rhyme](../../by-pattern/en/hook-nonsense-rhyme.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Nonsense Rhyme](../../../by-pattern/en/hook-nonsense-rhyme.md) examples
 
 ## Video Info
 

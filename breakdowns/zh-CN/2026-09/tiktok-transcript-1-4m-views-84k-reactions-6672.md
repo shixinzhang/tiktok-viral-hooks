@@ -79,8 +79,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrast & Confession](../../by-pattern/zh-CN/hook-contrast-confession.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrast & Confession](../../../by-pattern/zh-CN/hook-contrast-confession.md) examples
 
 ## Video Info
 

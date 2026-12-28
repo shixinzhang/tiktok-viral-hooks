@@ -89,8 +89,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Accusation with Shock Value](../../by-pattern/en/hook-direct-accusation-with-shock-value.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Accusation with Shock Value](../../../by-pattern/en/hook-direct-accusation-with-shock-value.md) examples
 
 ## Video Info
 

@@ -69,8 +69,8 @@ I'm going to get a little bit of wate
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Unexpected interruption](../../by-pattern/zh-CN/hook-unexpected-interruption.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Unexpected interruption](../../../by-pattern/zh-CN/hook-unexpected-interruption.md) examples
 
 ## Video Info
 

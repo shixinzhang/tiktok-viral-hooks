@@ -99,8 +99,8 @@ Do you want to stay here in Spain legally because you have arrived as a tourist 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Problem-Solution Hook](../../by-pattern/zh-CN/hook-problem-solution-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Problem-Solution Hook](../../../by-pattern/zh-CN/hook-problem-solution-hook.md) examples
 
 ## Video Info
 

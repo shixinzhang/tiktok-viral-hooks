@@ -73,8 +73,8 @@ mindmap
 
 ## Browse More
 
-- All [marketing](../../by-niche/zh-CN/marketing.md) breakdowns
-- All [Direct Address & Platform Transition](../../by-pattern/zh-CN/hook-direct-address-platform-transition.md) examples
+- All [marketing](../../../by-niche/zh-CN/marketing.md) breakdowns
+- All [Direct Address & Platform Transition](../../../by-pattern/zh-CN/hook-direct-address-platform-transition.md) examples
 
 ## Video Info
 

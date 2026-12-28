@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Challenge/Question Hook](../../by-pattern/en/hook-challenge-question-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Challenge/Question Hook](../../../by-pattern/en/hook-challenge-question-hook.md) examples
 
 ## Video Info
 

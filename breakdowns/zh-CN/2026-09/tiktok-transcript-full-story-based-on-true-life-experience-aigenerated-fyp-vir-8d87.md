@@ -118,8 +118,8 @@ Mama! Mama, I have good news. Shh! Lower your voice. Let's go inside. Mama, what
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Urgent Secret](../../by-pattern/zh-CN/hook-urgent-secret.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Urgent Secret](../../../by-pattern/zh-CN/hook-urgent-secret.md) examples
 
 ## Video Info
 

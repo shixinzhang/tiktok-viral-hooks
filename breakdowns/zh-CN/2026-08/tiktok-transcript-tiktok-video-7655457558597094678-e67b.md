@@ -103,8 +103,8 @@ you have 10/2 for God God knows you've been moving away from him for a long time
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct address with spiritual conviction](../../by-pattern/zh-CN/hook-direct-address-with-spiritual-conviction.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct address with spiritual conviction](../../../by-pattern/zh-CN/hook-direct-address-with-spiritual-conviction.md) examples
 
 ## Video Info
 

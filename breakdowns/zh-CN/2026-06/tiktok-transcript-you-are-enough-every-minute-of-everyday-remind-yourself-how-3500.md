@@ -90,8 +90,8 @@ Before you go to bed tonight, I want you to remember this. Nothing drains you mo
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct address + time constraint](../../by-pattern/zh-CN/hook-direct-address-time-constraint.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct address + time constraint](../../../by-pattern/zh-CN/hook-direct-address-time-constraint.md) examples
 
 ## Video Info
 

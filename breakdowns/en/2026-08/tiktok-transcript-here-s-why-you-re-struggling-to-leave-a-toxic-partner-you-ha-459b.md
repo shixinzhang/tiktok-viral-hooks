@@ -113,8 +113,8 @@ you're not gonna leave that toxic relationship until a few things happen one you
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct address with a promise of a solution](../../by-pattern/en/hook-direct-address-with-a-promise-of-a-solution.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct address with a promise of a solution](../../../by-pattern/en/hook-direct-address-with-a-promise-of-a-solution.md) examples
 
 ## Video Info
 

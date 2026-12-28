@@ -27,12 +27,7 @@
 
 *[Read the full transcript on TokTranscript →](https://toktranscript.com/plaza/{{ slug }}?utm_source=github&utm_medium=breakdown&utm_campaign=transcript_full)*
 
-## Browse More
-
-- All [{{ niche }}](../../by-niche/{{ lang }}/{{ niche_slug }}.md) breakdowns
-{%- if hook_pattern and hook_pattern_slug %}
-- All [{{ hook_pattern }}](../../by-pattern/{{ lang }}/hook-{{ hook_pattern_slug }}.md) examples
-{%- endif %}
+{% include "browse.md.j2" %}
 
 ## Video Info
 

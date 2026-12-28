@@ -78,8 +78,8 @@ Ma sarawadau ka, sumra peisigati, pamina ki khalak peisota n
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Unfamiliar language opener](../../by-pattern/zh-CN/hook-unfamiliar-language-opener.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Unfamiliar language opener](../../../by-pattern/zh-CN/hook-unfamiliar-language-opener.md) examples
 
 ## Video Info
 

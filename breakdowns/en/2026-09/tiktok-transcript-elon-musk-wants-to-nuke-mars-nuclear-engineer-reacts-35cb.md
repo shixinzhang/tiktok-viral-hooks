@@ -111,8 +111,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Myth Busting](../../by-pattern/en/hook-myth-busting.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Myth Busting](../../../by-pattern/en/hook-myth-busting.md) examples
 
 ## Video Info
 

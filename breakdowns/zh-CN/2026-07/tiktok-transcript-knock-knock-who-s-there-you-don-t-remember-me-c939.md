@@ -78,8 +78,8 @@ Will you remember me in six seconds? Yeah. Will you remember me in six weeks? Wh
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Escalating Question](../../by-pattern/zh-CN/hook-escalating-question.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Escalating Question](../../../by-pattern/zh-CN/hook-escalating-question.md) examples
 
 ## Video Info
 

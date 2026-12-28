@@ -82,8 +82,8 @@ When you step on a beetle, your weight falls on your exoskeleton and when discov
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrast & Surprise](../../by-pattern/zh-CN/hook-contrast-surprise.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrast & Surprise](../../../by-pattern/zh-CN/hook-contrast-surprise.md) examples
 
 ## Video Info
 

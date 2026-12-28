@@ -118,8 +118,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Audio Branding](../../by-pattern/zh-CN/hook-audio-branding.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Audio Branding](../../../by-pattern/zh-CN/hook-audio-branding.md) examples
 
 ## Video Info
 

@@ -112,8 +112,8 @@ If you're seeing this, it's not by accident. I'm about to help you to feel very 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct address with promise of validation](../../by-pattern/en/hook-direct-address-with-promise-of-validation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct address with promise of validation](../../../by-pattern/en/hook-direct-address-with-promise-of-validation.md) examples
 
 ## Video Info
 

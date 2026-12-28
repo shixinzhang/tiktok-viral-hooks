@@ -76,8 +76,8 @@ I don't care what people say about me, because I know who I am. I don't live to 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Defiant self-declaration](../../by-pattern/zh-CN/hook-defiant-self-declaration.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Defiant self-declaration](../../../by-pattern/zh-CN/hook-defiant-self-declaration.md) examples
 
 ## Video Info
 

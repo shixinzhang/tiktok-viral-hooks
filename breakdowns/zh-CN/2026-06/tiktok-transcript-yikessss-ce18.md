@@ -97,8 +97,8 @@ So if you had a daughter and she was 10 and she got. And she was gonna give birt
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Hypothetical Scenario](../../by-pattern/zh-CN/hook-hypothetical-scenario.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Hypothetical Scenario](../../../by-pattern/zh-CN/hook-hypothetical-scenario.md) examples
 
 ## Video Info
 

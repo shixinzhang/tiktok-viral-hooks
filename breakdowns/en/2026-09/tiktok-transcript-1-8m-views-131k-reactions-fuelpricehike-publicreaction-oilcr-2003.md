@@ -79,8 +79,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Provocative Statement](../../by-pattern/en/hook-provocative-statement.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Provocative Statement](../../../by-pattern/en/hook-provocative-statement.md) examples
 
 ## Video Info
 

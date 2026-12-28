@@ -121,8 +121,8 @@ Whenever it is done Serving food at the prison restaurant, Jack was deliberately
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [intriguing anomaly](../../by-pattern/en/hook-intriguing-anomaly.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [intriguing anomaly](../../../by-pattern/en/hook-intriguing-anomaly.md) examples
 
 ## Video Info
 

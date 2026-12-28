@@ -72,8 +72,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct request with unexpected twist](../../by-pattern/en/hook-direct-request-with-unexpected-twist.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct request with unexpected twist](../../../by-pattern/en/hook-direct-request-with-unexpected-twist.md) examples
 
 ## Video Info
 

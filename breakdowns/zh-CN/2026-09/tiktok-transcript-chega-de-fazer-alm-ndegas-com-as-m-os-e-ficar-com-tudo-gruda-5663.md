@@ -82,8 +82,8 @@ pare de fazer almôndegas com as mãos. além de grudar e fazer sujeira, aquele 
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Problem-Agitation-Solution](../../by-pattern/zh-CN/hook-problem-agitation-solution.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Problem-Agitation-Solution](../../../by-pattern/zh-CN/hook-problem-agitation-solution.md) examples
 
 ## Video Info
 

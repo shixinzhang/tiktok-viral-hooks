@@ -85,8 +85,8 @@ What? What? What?
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Repetitive shock](../../by-pattern/en/hook-repetitive-shock.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Repetitive shock](../../../by-pattern/en/hook-repetitive-shock.md) examples
 
 ## Video Info
 

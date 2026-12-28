@@ -89,8 +89,8 @@ Plan Cul Love bombing Ghosting relationship thinking at what point did falling i
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Rhetorical Question](../../by-pattern/en/hook-rhetorical-question.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Rhetorical Question](../../../by-pattern/en/hook-rhetorical-question.md) examples
 
 ## Video Info
 

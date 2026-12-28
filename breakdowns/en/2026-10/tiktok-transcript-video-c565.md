@@ -77,8 +77,8 @@ I came to say goodbye where are you going so I will ask for the light Charli wil
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Emotional Confession](../../by-pattern/en/hook-emotional-confession.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Emotional Confession](../../../by-pattern/en/hook-emotional-confession.md) examples
 
 ## Video Info
 

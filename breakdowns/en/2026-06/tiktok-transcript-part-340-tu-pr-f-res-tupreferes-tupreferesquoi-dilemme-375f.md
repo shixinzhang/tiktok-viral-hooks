@@ -95,8 +95,8 @@ Tu préfères, version nourriture, tu préfères manger que du bœuf ou manger q
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Interactive choice hook](../../by-pattern/en/hook-interactive-choice-hook.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Interactive choice hook](../../../by-pattern/en/hook-interactive-choice-hook.md) examples
 
 ## Video Info
 

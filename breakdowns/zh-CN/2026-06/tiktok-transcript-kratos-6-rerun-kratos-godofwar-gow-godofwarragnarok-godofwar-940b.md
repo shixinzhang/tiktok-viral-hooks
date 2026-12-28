@@ -92,8 +92,8 @@ Kratos coming! Hide on the sharp shit now! Calm down! Nigga, don't call the fuck
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Urgent Call to Action](../../by-pattern/zh-CN/hook-urgent-call-to-action.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Urgent Call to Action](../../../by-pattern/zh-CN/hook-urgent-call-to-action.md) examples
 
 ## Video Info
 

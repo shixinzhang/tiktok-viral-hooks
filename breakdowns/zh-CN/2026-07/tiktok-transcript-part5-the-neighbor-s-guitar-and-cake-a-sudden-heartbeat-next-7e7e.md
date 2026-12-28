@@ -113,8 +113,8 @@ the woman screamed as soon as she got home she felt so ashamed of what she did t
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Emotional Cold Open](../../by-pattern/zh-CN/hook-emotional-cold-open.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Emotional Cold Open](../../../by-pattern/zh-CN/hook-emotional-cold-open.md) examples
 
 ## Video Info
 

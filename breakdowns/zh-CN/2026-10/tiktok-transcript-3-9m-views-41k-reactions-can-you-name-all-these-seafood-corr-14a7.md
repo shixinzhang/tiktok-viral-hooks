@@ -72,8 +72,8 @@ Shrimp, lobster, crab, oyster, squid, octopus,
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Rapid-fire Seafood Enumeration](../../by-pattern/zh-CN/hook-rapid-fire-seafood-enumeration.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Rapid-fire Seafood Enumeration](../../../by-pattern/zh-CN/hook-rapid-fire-seafood-enumeration.md) examples
 
 ## Video Info
 

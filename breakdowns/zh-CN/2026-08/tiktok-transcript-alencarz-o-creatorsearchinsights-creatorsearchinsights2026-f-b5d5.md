@@ -98,8 +98,8 @@ cês querem saber o real motivo da gente ter terminado foi tudo porque ele não 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity gap + direct address](../../by-pattern/zh-CN/hook-curiosity-gap-direct-address.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity gap + direct address](../../../by-pattern/zh-CN/hook-curiosity-gap-direct-address.md) examples
 
 ## Video Info
 

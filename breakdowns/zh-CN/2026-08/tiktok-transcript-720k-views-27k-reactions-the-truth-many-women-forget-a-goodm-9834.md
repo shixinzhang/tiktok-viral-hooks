@@ -85,8 +85,8 @@ The truth many women forget. A good man is not impressed by beauty alone. He rem
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrarian truth](../../by-pattern/zh-CN/hook-contrarian-truth.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrarian truth](../../../by-pattern/zh-CN/hook-contrarian-truth.md) examples
 
 ## Video Info
 

@@ -95,8 +95,8 @@ Mexicans in danger of losing four straight fights here. And that is the plastic 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Shocking Stat](../../by-pattern/en/hook-shocking-stat.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Shocking Stat](../../../by-pattern/en/hook-shocking-stat.md) examples
 
 ## Video Info
 

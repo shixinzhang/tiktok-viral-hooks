@@ -103,8 +103,8 @@ She lost her identity. She had traded her identity. Tony, she was not even aroun
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Bold Claim + Direct Address](../../by-pattern/zh-CN/hook-bold-claim-direct-address.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Bold Claim + Direct Address](../../../by-pattern/zh-CN/hook-bold-claim-direct-address.md) examples
 
 ## Video Info
 

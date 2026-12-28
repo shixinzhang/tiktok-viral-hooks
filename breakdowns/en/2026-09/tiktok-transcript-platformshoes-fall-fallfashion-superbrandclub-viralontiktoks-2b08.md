@@ -74,8 +74,8 @@ I
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Incomplete / Unverifiable](../../by-pattern/en/hook-incomplete-unverifiable.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Incomplete / Unverifiable](../../../by-pattern/en/hook-incomplete-unverifiable.md) examples
 
 ## Video Info
 

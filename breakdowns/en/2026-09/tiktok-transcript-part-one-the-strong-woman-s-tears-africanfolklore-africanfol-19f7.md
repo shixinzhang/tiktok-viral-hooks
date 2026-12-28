@@ -111,8 +111,8 @@ Michael, I'm going into labor tomorrow. And there you are again with another sid
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Urgent Confrontation](../../by-pattern/en/hook-urgent-confrontation.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Urgent Confrontation](../../../by-pattern/en/hook-urgent-confrontation.md) examples
 
 ## Video Info
 

@@ -87,8 +87,8 @@ What's your secret that could literally ruin your life if it came out? I run a c
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Rhetorical question + shocking reveal](../../by-pattern/zh-CN/hook-rhetorical-question-shocking-reveal.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Rhetorical question + shocking reveal](../../../by-pattern/zh-CN/hook-rhetorical-question-shocking-reveal.md) examples
 
 ## Video Info
 

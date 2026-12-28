@@ -177,8 +177,8 @@ What if you could build your own AI assistant? One that writes emails, books, me
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [What if + aspirational promise](../../by-pattern/en/hook-what-if-aspirational-promise.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [What if + aspirational promise](../../../by-pattern/en/hook-what-if-aspirational-promise.md) examples
 
 ## Video Info
 

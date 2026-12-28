@@ -92,8 +92,8 @@ Did you know that in hiroshima, japan, there is a ghost train that passes every 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Did you know + specific location + supernatural element](../../by-pattern/en/hook-did-you-know-specific-location-supernatural-element.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Did you know + specific location + supernatural element](../../../by-pattern/en/hook-did-you-know-specific-location-supernatural-element.md) examples
 
 ## Video Info
 

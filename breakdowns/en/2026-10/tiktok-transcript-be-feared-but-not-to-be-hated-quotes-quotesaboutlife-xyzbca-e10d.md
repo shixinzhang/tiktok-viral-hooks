@@ -83,8 +83,8 @@ Is it better to be loved or feared? It's a good question, but if I had my choice
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Dilemma Question + Personal Stance](../../by-pattern/en/hook-dilemma-question-personal-stance.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Dilemma Question + Personal Stance](../../../by-pattern/en/hook-dilemma-question-personal-stance.md) examples
 
 ## Video Info
 

@@ -67,8 +67,8 @@ Then they got up. I have written a poem for you. I will listen to you, and I wil
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Unexpected declaration](../../by-pattern/en/hook-unexpected-declaration.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Unexpected declaration](../../../by-pattern/en/hook-unexpected-declaration.md) examples
 
 ## Video Info
 

@@ -91,8 +91,8 @@ Never leave piles of worn clothes on chairs or couches, even if you think you'll
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Command + Consequence](../../by-pattern/zh-CN/hook-direct-command-consequence.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Command + Consequence](../../../by-pattern/zh-CN/hook-direct-command-consequence.md) examples
 
 ## Video Info
 

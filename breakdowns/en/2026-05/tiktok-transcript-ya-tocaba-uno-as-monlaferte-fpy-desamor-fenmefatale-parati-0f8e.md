@@ -89,8 +89,8 @@ papá esta carta es para ti porque aunque siempre serás el primer hombre que m�
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contradiction Hook](../../by-pattern/en/hook-contradiction-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contradiction Hook](../../../by-pattern/en/hook-contradiction-hook.md) examples
 
 ## Video Info
 

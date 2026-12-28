@@ -65,8 +65,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Music Bed With Subscribe CTA](../../by-pattern/en/hook-music-bed-with-subscribe-cta.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Music Bed With Subscribe CTA](../../../by-pattern/en/hook-music-bed-with-subscribe-cta.md) examples
 
 ## Video Info
 

@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Sudden Chaos Opener](../../by-pattern/zh-CN/hook-sudden-chaos-opener.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Sudden Chaos Opener](../../../by-pattern/zh-CN/hook-sudden-chaos-opener.md) examples
 
 ## Video Info
 

@@ -87,8 +87,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Promise of wealth](../../by-pattern/zh-CN/hook-promise-of-wealth.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Promise of wealth](../../../by-pattern/zh-CN/hook-promise-of-wealth.md) examples
 
 ## Video Info
 

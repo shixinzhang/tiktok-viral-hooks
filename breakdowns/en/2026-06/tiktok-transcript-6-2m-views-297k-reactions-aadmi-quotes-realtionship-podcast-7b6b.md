@@ -82,8 +82,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contradiction/Revelation](../../by-pattern/en/hook-contradiction-revelation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contradiction/Revelation](../../../by-pattern/en/hook-contradiction-revelation.md) examples
 
 ## Video Info
 

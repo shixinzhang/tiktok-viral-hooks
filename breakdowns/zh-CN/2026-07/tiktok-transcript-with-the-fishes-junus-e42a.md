@@ -83,8 +83,8 @@ I'm a Diver, tell me what the mission, all up in this pussy like he on a secret 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Identity + Call to Action](../../by-pattern/zh-CN/hook-identity-call-to-action.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Identity + Call to Action](../../../by-pattern/zh-CN/hook-identity-call-to-action.md) examples
 
 ## Video Info
 

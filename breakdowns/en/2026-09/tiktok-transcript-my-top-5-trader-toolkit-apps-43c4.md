@@ -92,8 +92,8 @@ My top five trader toolkit, trading view for charts, trades Ella for journaling,
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Listicle teaser](../../by-pattern/en/hook-listicle-teaser.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Listicle teaser](../../../by-pattern/en/hook-listicle-teaser.md) examples
 
 ## Video Info
 

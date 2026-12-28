@@ -103,8 +103,8 @@ Oh love so rich those walks like that, right? A gentle romantic walk, love, Dece
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Contrasting setup](../../by-pattern/zh-CN/hook-contrasting-setup.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Contrasting setup](../../../by-pattern/zh-CN/hook-contrasting-setup.md) examples
 
 ## Video Info
 

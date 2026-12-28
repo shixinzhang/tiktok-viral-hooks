@@ -99,8 +99,8 @@ Hey, why are you washing the car so slowly? Hurry up and go get us drinks. I'm s
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Conflict Hook](../../by-pattern/en/hook-conflict-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Conflict Hook](../../../by-pattern/en/hook-conflict-hook.md) examples
 
 ## Video Info
 

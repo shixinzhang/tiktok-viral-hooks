@@ -2,7 +2,7 @@
 
 > {{ count }} viral TikTok videos in this niche, with hook analysis and mind maps.
 
-[← Back to README](../../README.md){% if lang != "en" %}.{{ lang }}.md{% endif %}
+{% if lang == "zh-CN" %}[← 返回中文首页](../../README.zh-CN.md){% else %}[← Back to README](../../README.md){% endif %}
 
 {% for item in items %}
 - [{{ item.title }}]({{ item.relpath }}) — {{ item.views_formatted }} views · `{{ item.hook_pattern or "unknown" }}` · {{ item.posted_date }}

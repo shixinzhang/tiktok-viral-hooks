@@ -134,8 +134,8 @@ Mama, that small house is where you will be staying. This one here, this gate ma
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Shocking Revelation](../../by-pattern/zh-CN/hook-shocking-revelation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Shocking Revelation](../../../by-pattern/zh-CN/hook-shocking-revelation.md) examples
 
 ## Video Info
 

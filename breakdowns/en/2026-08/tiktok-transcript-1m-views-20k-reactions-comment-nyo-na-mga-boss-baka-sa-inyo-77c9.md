@@ -102,8 +102,8 @@ Piliin mo ang gusto mo. A. Pera B. Sasakyan C. Motor o D.
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Interactive Choice Hook](../../by-pattern/en/hook-interactive-choice-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Interactive Choice Hook](../../../by-pattern/en/hook-interactive-choice-hook.md) examples
 
 ## Video Info
 

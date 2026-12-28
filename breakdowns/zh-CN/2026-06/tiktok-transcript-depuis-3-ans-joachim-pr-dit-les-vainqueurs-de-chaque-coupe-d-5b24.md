@@ -102,8 +102,8 @@ cet homme avait prédit les 3 derniers vainqueurs de la coupe du monde et aujour
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Pattern: Prediction Reveal](../../by-pattern/zh-CN/hook-pattern-prediction-reveal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Pattern: Prediction Reveal](../../../by-pattern/zh-CN/hook-pattern-prediction-reveal.md) examples
 
 ## Video Info
 

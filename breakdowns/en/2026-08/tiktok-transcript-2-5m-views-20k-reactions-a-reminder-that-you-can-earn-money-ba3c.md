@@ -102,8 +102,8 @@ If you want to know the best way to cash in on your earnings, it's to maximize t
 
 ## Browse More
 
-- All [marketing](../../by-niche/en/marketing.md) breakdowns
-- All [Direct benefit promise](../../by-pattern/en/hook-direct-benefit-promise.md) examples
+- All [marketing](../../../by-niche/en/marketing.md) breakdowns
+- All [Direct benefit promise](../../../by-pattern/en/hook-direct-benefit-promise.md) examples
 
 ## Video Info
 

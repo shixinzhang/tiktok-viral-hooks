@@ -79,8 +79,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Price reveal with freebie](../../by-pattern/en/hook-price-reveal-with-freebie.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Price reveal with freebie](../../../by-pattern/en/hook-price-reveal-with-freebie.md) examples
 
 ## Video Info
 

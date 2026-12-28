@@ -75,8 +75,8 @@ So I ask myself, do I let you go? Do I keep you in the frame of my min
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Rhetorical Question](../../by-pattern/en/hook-rhetorical-question.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Rhetorical Question](../../../by-pattern/en/hook-rhetorical-question.md) examples
 
 ## Video Info
 

@@ -76,8 +76,8 @@ Hello sa inyong lahat! Makikipag-ugnayan ako sa inyo kung isusulat ninyo ang yes
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct address + conditional reward](../../by-pattern/zh-CN/hook-direct-address-conditional-reward.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct address + conditional reward](../../../by-pattern/zh-CN/hook-direct-address-conditional-reward.md) examples
 
 ## Video Info
 

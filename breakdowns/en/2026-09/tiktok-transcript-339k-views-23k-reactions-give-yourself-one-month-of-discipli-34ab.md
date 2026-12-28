@@ -172,8 +172,8 @@ Make a commitment for one month, one month to your body, one month to your mind,
 
 ## Browse More
 
-- All [fitness](../../by-niche/en/fitness.md) breakdowns
-- All [Triadic structure with a challenge](../../by-pattern/en/hook-triadic-structure-with-a-challenge.md) examples
+- All [fitness](../../../by-niche/en/fitness.md) breakdowns
+- All [Triadic structure with a challenge](../../../by-pattern/en/hook-triadic-structure-with-a-challenge.md) examples
 
 ## Video Info
 

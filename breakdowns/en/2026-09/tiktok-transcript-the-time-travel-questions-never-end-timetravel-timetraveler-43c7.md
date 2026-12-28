@@ -85,8 +85,8 @@ I just saw a video of a guy saying that because our solar system is moving throu
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mind-Blowing Fact](../../by-pattern/en/hook-mind-blowing-fact.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mind-Blowing Fact](../../../by-pattern/en/hook-mind-blowing-fact.md) examples
 
 ## Video Info
 

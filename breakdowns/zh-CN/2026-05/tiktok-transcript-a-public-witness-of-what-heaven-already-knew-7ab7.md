@@ -96,8 +96,8 @@ I knew I loved you the moment I realized I didn't have to fix myself to be loved
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Relatable vulnerability + unexpected twist](../../by-pattern/zh-CN/hook-relatable-vulnerability-unexpected-twist.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Relatable vulnerability + unexpected twist](../../../by-pattern/zh-CN/hook-relatable-vulnerability-unexpected-twist.md) examples
 
 ## Video Info
 

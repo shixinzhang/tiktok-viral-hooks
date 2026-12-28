@@ -80,8 +80,8 @@ To be honest, there was already a heated argument before this game. Some people 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Controversy Hook](../../by-pattern/en/hook-controversy-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Controversy Hook](../../../by-pattern/en/hook-controversy-hook.md) examples
 
 ## Video Info
 

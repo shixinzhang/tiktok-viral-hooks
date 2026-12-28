@@ -90,8 +90,8 @@ If this is you walking through the store constantly readjusting your baby, you n
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem Callout](../../by-pattern/en/hook-problem-callout.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem Callout](../../../by-pattern/en/hook-problem-callout.md) examples
 
 ## Video Info
 

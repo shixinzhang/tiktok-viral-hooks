@@ -84,8 +84,8 @@ I once loved a flower so much, instead of picking it, I left it alone. Not every
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Unexpected twist on a common metaphor](../../by-pattern/zh-CN/hook-unexpected-twist-on-a-common-metaphor.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Unexpected twist on a common metaphor](../../../by-pattern/zh-CN/hook-unexpected-twist-on-a-common-metaphor.md) examples
 
 ## Video Info
 

@@ -88,8 +88,8 @@ Ojalá un día te duela mi ausencia como a mí me está matando la tuya. Ojalá 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Ojalá + dolor inverso](../../by-pattern/en/hook-ojal-dolor-inverso.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Ojalá + dolor inverso](../../../by-pattern/en/hook-ojal-dolor-inverso.md) examples
 
 ## Video Info
 

@@ -89,8 +89,8 @@ It's only been one day and I'm already sick and tired of these rainbows everywhe
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrarian Complaint](../../by-pattern/zh-CN/hook-contrarian-complaint.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrarian Complaint](../../../by-pattern/zh-CN/hook-contrarian-complaint.md) examples
 
 ## Video Info
 

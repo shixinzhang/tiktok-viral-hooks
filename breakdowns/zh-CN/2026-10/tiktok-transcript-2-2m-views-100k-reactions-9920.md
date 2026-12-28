@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrast with others + honesty claim](../../by-pattern/zh-CN/hook-contrast-with-others-honesty-claim.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrast with others + honesty claim](../../../by-pattern/zh-CN/hook-contrast-with-others-honesty-claim.md) examples
 
 ## Video Info
 

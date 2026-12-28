@@ -83,8 +83,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Question Hook](../../by-pattern/en/hook-direct-question-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Question Hook](../../../by-pattern/en/hook-direct-question-hook.md) examples
 
 ## Video Info
 

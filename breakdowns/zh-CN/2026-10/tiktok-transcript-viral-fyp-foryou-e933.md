@@ -112,8 +112,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Storytelling with a twist](../../by-pattern/zh-CN/hook-storytelling-with-a-twist.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Storytelling with a twist](../../../by-pattern/zh-CN/hook-storytelling-with-a-twist.md) examples
 
 ## Video Info
 

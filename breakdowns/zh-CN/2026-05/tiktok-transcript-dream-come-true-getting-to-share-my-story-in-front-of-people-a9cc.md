@@ -156,8 +156,8 @@ good evening faculty families friends and most importantly the Blue Valley North
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Shared anticipation](../../by-pattern/zh-CN/hook-shared-anticipation.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Shared anticipation](../../../by-pattern/zh-CN/hook-shared-anticipation.md) examples
 
 ## Video Info
 

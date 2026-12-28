@@ -114,8 +114,8 @@ Unethical ways to make fucking money, part four. Stop looking for a boss and sta
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Controversial Curiosity Hook](../../by-pattern/en/hook-controversial-curiosity-hook.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Controversial Curiosity Hook](../../../by-pattern/en/hook-controversial-curiosity-hook.md) examples
 
 ## Video Info
 

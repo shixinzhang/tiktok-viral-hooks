@@ -97,8 +97,8 @@ Una persona che ti ha tradito farà di tutto per evitarti, perché tu sei il pro
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Psychological insight](../../by-pattern/zh-CN/hook-psychological-insight.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Psychological insight](../../../by-pattern/zh-CN/hook-psychological-insight.md) examples
 
 ## Video Info
 

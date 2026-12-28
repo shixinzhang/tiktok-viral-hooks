@@ -119,8 +119,8 @@ Here is the analysis of this video's virality in the format you requested.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mystery Hook](../../by-pattern/en/hook-mystery-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mystery Hook](../../../by-pattern/en/hook-mystery-hook.md) examples
 
 ## Video Info
 

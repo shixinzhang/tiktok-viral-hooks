@@ -94,8 +94,8 @@ How much will your son learn? Play with your friends. Father John is the only pu
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Provocative Question Hook](../../by-pattern/en/hook-provocative-question-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Provocative Question Hook](../../../by-pattern/en/hook-provocative-question-hook.md) examples
 
 ## Video Info
 

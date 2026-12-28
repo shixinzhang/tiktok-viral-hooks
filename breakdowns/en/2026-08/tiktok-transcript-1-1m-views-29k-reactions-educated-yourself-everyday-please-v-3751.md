@@ -141,8 +141,8 @@ Education is not only something you get in school. Education is not only about e
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Reframe common belief](../../by-pattern/en/hook-reframe-common-belief.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Reframe common belief](../../../by-pattern/en/hook-reframe-common-belief.md) examples
 
 ## Video Info
 

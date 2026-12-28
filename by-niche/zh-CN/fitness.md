@@ -2,7 +2,7 @@
 
 > 7 viral TikTok videos in this niche, with hook analysis and mind maps.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Magnesium Glycinate For Better Sleep: Dosage Guide](../../breakdowns/zh-CN/2026-07/tiktok-transcript-this-supplement-will-change-your-life-menopause-magnesium-su-603d.md) — 3.6M views · `Universal Command` · 2026-07-01

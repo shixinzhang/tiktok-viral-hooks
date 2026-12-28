@@ -136,8 +136,8 @@ Funke, yes, do I know you? It's me, Toonde, from years ago in Mushin. Ah, Toonde
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Recognition Hook](../../by-pattern/zh-CN/hook-recognition-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Recognition Hook](../../../by-pattern/zh-CN/hook-recognition-hook.md) examples
 
 ## Video Info
 

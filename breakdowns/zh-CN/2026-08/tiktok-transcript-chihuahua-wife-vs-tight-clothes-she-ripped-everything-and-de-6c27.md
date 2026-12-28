@@ -72,8 +72,8 @@ Oh I'm sorry. O
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Emotional exclamation](../../by-pattern/zh-CN/hook-emotional-exclamation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Emotional exclamation](../../../by-pattern/zh-CN/hook-emotional-exclamation.md) examples
 
 ## Video Info
 

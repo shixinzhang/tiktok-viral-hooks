@@ -77,8 +77,8 @@ What are you afraid of losing, when nothing in the world actually belongs to you
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical Question](../../by-pattern/en/hook-rhetorical-question.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical Question](../../../by-pattern/en/hook-rhetorical-question.md) examples
 
 ## Video Info
 

@@ -114,8 +114,8 @@ When the falcon arrives, it is 40 years old Glory be to Allah the Great begins i
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity gap with specific age](../../by-pattern/en/hook-curiosity-gap-with-specific-age.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity gap with specific age](../../../by-pattern/en/hook-curiosity-gap-with-specific-age.md) examples
 
 ## Video Info
 

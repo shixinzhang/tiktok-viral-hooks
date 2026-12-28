@@ -131,8 +131,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Warning + Timeframe](../../by-pattern/en/hook-warning-timeframe.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Warning + Timeframe](../../../by-pattern/en/hook-warning-timeframe.md) examples
 
 ## Video Info
 

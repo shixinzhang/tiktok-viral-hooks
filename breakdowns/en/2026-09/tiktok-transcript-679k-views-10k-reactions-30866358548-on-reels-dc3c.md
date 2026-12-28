@@ -67,8 +67,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Intriguing Regional Dialogue](../../by-pattern/en/hook-intriguing-regional-dialogue.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Intriguing Regional Dialogue](../../../by-pattern/en/hook-intriguing-regional-dialogue.md) examples
 
 ## Video Info
 

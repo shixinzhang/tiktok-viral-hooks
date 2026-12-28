@@ -112,8 +112,8 @@ I've heard your opinions against college, and I want to ask if you think it's en
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Challenge + Question](../../by-pattern/zh-CN/hook-challenge-question.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Challenge + Question](../../../by-pattern/zh-CN/hook-challenge-question.md) examples
 
 ## Video Info
 

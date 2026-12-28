@@ -88,8 +88,8 @@ The most powerful skill you can develop is to learn how to control your mood. Yo
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Authority Statement](../../by-pattern/zh-CN/hook-authority-statement.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Authority Statement](../../../by-pattern/zh-CN/hook-authority-statement.md) examples
 
 ## Video Info
 

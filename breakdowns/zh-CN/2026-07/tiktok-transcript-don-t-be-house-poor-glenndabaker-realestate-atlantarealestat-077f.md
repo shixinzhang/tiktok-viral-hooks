@@ -93,8 +93,8 @@ A lot of people think that if you can afford a house that's X number of dollars,
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Myth vs. Reality](../../by-pattern/zh-CN/hook-myth-vs-reality.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Myth vs. Reality](../../../by-pattern/zh-CN/hook-myth-vs-reality.md) examples
 
 ## Video Info
 

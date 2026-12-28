@@ -91,8 +91,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Shared experience + rhetorical question](../../by-pattern/en/hook-shared-experience-rhetorical-question.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Shared experience + rhetorical question](../../../by-pattern/en/hook-shared-experience-rhetorical-question.md) examples
 
 ## Video Info
 

@@ -94,8 +94,8 @@ Quand un homme mord constamment sa femme, ce n'est pas forcément parce qu'il ve
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Contrarian Reframe](../../by-pattern/zh-CN/hook-contrarian-reframe.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Contrarian Reframe](../../../by-pattern/zh-CN/hook-contrarian-reframe.md) examples
 
 ## Video Info
 

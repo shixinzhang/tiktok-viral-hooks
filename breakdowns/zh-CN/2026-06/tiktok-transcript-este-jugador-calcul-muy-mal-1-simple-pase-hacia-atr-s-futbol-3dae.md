@@ -136,8 +136,8 @@ Este jugador calculó muy mal 1 simple pase hacia atrás y estuvo a punto de mar
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Miscalculation / Near Own Goal](../../by-pattern/zh-CN/hook-miscalculation-near-own-goal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Miscalculation / Near Own Goal](../../../by-pattern/zh-CN/hook-miscalculation-near-own-goal.md) examples
 
 ## Video Info
 

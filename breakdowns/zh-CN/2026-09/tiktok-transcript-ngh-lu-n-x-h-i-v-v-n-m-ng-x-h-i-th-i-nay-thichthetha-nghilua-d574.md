@@ -118,8 +118,8 @@ trong nhịp sống hiện đại mạng xã hội không còn là một công c
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Provocative Metaphor](../../by-pattern/zh-CN/hook-provocative-metaphor.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Provocative Metaphor](../../../by-pattern/zh-CN/hook-provocative-metaphor.md) examples
 
 ## Video Info
 

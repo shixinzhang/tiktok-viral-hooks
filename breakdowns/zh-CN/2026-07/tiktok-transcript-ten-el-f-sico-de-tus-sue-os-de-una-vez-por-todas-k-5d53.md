@@ -145,8 +145,8 @@ Hey, let's talk about physical changes. I can change my nose and get it super fl
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Impossible Claim](../../by-pattern/zh-CN/hook-impossible-claim.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Impossible Claim](../../../by-pattern/zh-CN/hook-impossible-claim.md) examples
 
 ## Video Info
 

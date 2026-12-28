@@ -80,8 +80,8 @@ Tinatanong kita huwag lagpasa ng video ito. Maaring dumating ang isang biyaya sa
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct challenge with conditional promise](../../by-pattern/zh-CN/hook-direct-challenge-with-conditional-promise.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct challenge with conditional promise](../../../by-pattern/zh-CN/hook-direct-challenge-with-conditional-promise.md) examples
 
 ## Video Info
 

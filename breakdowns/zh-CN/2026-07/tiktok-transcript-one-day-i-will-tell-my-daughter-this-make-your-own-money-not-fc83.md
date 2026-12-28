@@ -89,8 +89,8 @@ I will tell my daughter this one day. Make your own money. Not because you won't
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Promise + Imperative](../../by-pattern/zh-CN/hook-promise-imperative.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Promise + Imperative](../../../by-pattern/zh-CN/hook-promise-imperative.md) examples
 
 ## Video Info
 

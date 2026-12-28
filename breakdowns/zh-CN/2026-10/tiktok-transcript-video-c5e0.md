@@ -91,8 +91,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Controversial Quote + Threat](../../by-pattern/zh-CN/hook-controversial-quote-threat.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Controversial Quote + Threat](../../../by-pattern/zh-CN/hook-controversial-quote-threat.md) examples
 
 ## Video Info
 

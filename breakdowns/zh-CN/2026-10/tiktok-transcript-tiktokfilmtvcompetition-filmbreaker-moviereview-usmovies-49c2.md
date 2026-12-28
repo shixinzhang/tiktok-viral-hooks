@@ -127,8 +127,8 @@ je suis la fille la plus riche de toute l'école mais je suis tombée sous le ch
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Status Contrast](../../by-pattern/zh-CN/hook-status-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Status Contrast](../../../by-pattern/zh-CN/hook-status-contrast.md) examples
 
 ## Video Info
 

@@ -87,8 +87,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Promise of wealth](../../by-pattern/en/hook-promise-of-wealth.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Promise of wealth](../../../by-pattern/en/hook-promise-of-wealth.md) examples
 
 ## Video Info
 

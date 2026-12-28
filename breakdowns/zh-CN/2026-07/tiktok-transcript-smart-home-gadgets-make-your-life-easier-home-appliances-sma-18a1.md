@@ -64,8 +64,8 @@ s
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [One-word teaser](../../by-pattern/zh-CN/hook-one-word-teaser.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [One-word teaser](../../../by-pattern/zh-CN/hook-one-word-teaser.md) examples
 
 ## Video Info
 

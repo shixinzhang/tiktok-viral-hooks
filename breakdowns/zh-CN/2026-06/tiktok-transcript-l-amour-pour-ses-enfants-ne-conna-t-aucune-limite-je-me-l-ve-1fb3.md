@@ -93,8 +93,8 @@ je donnerai ma vie pour mes enfants et je le pense vraiment parce que l'amour qu
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Sacrificial Love](../../by-pattern/zh-CN/hook-sacrificial-love.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Sacrificial Love](../../../by-pattern/zh-CN/hook-sacrificial-love.md) examples
 
 ## Video Info
 

@@ -106,8 +106,8 @@ Stop washing your face like this. You have this or this. They're not blackheads,
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Pattern interrupt + callout](../../by-pattern/en/hook-pattern-interrupt-callout.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Pattern interrupt + callout](../../../by-pattern/en/hook-pattern-interrupt-callout.md) examples
 
 ## Video Info
 

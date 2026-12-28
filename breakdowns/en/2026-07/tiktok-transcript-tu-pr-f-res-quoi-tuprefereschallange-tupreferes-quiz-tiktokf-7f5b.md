@@ -89,8 +89,8 @@ tu préfères édition impossible pizza à l'ananas ou pizza chèvre miel la mou
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Impossible Choice](../../by-pattern/en/hook-impossible-choice.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Impossible Choice](../../../by-pattern/en/hook-impossible-choice.md) examples
 
 ## Video Info
 

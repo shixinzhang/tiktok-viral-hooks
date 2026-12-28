@@ -76,8 +76,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Provocative Paradox](../../by-pattern/zh-CN/hook-provocative-paradox.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Provocative Paradox](../../../by-pattern/zh-CN/hook-provocative-paradox.md) examples
 
 ## Video Info
 

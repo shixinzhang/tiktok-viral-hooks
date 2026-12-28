@@ -82,8 +82,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contradiction/Revelation](../../by-pattern/zh-CN/hook-contradiction-revelation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contradiction/Revelation](../../../by-pattern/zh-CN/hook-contradiction-revelation.md) examples
 
 ## Video Info
 

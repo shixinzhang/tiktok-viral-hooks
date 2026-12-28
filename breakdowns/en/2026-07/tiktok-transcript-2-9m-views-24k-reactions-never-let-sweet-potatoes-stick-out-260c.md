@@ -91,8 +91,8 @@ Dude, get back here! You're exposing yourself! Exposing myself? I just want some
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Unexpected Personification](../../by-pattern/en/hook-unexpected-personification.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Unexpected Personification](../../../by-pattern/en/hook-unexpected-personification.md) examples
 
 ## Video Info
 

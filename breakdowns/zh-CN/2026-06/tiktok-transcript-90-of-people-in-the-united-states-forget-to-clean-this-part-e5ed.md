@@ -103,8 +103,8 @@ Every year, thousands of drivers across the United States break down because of 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Cost Shock + Urgency](../../by-pattern/zh-CN/hook-cost-shock-urgency.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Cost Shock + Urgency](../../../by-pattern/zh-CN/hook-cost-shock-urgency.md) examples
 
 ## Video Info
 

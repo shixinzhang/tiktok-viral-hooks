@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Direct Question](../../by-pattern/en/hook-direct-question.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Direct Question](../../../by-pattern/en/hook-direct-question.md) examples
 
 ## Video Info
 

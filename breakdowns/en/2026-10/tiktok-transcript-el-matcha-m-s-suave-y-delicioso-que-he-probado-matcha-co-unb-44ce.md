@@ -81,8 +81,8 @@ quieres todos los beneficios del matcha pero no te gusta ese sabor intenso que s
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Problem-Solution](../../by-pattern/en/hook-problem-solution.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Problem-Solution](../../../by-pattern/en/hook-problem-solution.md) examples
 
 ## Video Info
 

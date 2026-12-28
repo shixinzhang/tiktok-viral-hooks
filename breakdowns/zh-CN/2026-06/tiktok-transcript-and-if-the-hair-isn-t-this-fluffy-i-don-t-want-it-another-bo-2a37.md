@@ -89,8 +89,8 @@ Okay so y'all know I keep me a half way. It's officially spring break and my hai
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Shared identity + relatable problem](../../by-pattern/zh-CN/hook-shared-identity-relatable-problem.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Shared identity + relatable problem](../../../by-pattern/zh-CN/hook-shared-identity-relatable-problem.md) examples
 
 ## Video Info
 

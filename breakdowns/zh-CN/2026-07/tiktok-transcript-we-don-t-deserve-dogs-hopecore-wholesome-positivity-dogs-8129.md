@@ -73,8 +73,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Shock non-sequitur](../../by-pattern/zh-CN/hook-shock-non-sequitur.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Shock non-sequitur](../../../by-pattern/zh-CN/hook-shock-non-sequitur.md) examples
 
 ## Video Info
 

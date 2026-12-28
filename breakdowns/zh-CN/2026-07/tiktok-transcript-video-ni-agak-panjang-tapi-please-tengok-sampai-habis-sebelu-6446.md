@@ -167,8 +167,8 @@ Today I want to teach you tips and tricks to buy gold. So you can buy it at the 
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Value Promise](../../by-pattern/zh-CN/hook-value-promise.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Value Promise](../../../by-pattern/zh-CN/hook-value-promise.md) examples
 
 ## Video Info
 

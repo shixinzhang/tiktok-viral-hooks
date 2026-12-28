@@ -97,8 +97,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [invocation_declaration](../../by-pattern/en/hook-invocation-declaration.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [invocation_declaration](../../../by-pattern/en/hook-invocation-declaration.md) examples
 
 ## Video Info
 

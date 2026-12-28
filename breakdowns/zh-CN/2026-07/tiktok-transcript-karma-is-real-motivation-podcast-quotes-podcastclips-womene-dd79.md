@@ -90,8 +90,8 @@ Karma is real yeah you can hurt people and think nothing will happen maybe not t
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Bold Statement](../../by-pattern/zh-CN/hook-bold-statement.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Bold Statement](../../../by-pattern/zh-CN/hook-bold-statement.md) examples
 
 ## Video Info
 

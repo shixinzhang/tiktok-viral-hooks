@@ -84,8 +84,8 @@ When the man drinks spirulina This is how he might feel in his body In just twen
 
 ## Browse More
 
-- All [fitness](../../by-niche/zh-CN/fitness.md) breakdowns
-- All [Curiosity gap + time promise](../../by-pattern/zh-CN/hook-curiosity-gap-time-promise.md) examples
+- All [fitness](../../../by-niche/zh-CN/fitness.md) breakdowns
+- All [Curiosity gap + time promise](../../../by-pattern/zh-CN/hook-curiosity-gap-time-promise.md) examples
 
 ## Video Info
 

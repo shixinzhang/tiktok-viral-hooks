@@ -104,8 +104,8 @@ Congratulations. You've been hired as a night shift truck driver hauling dried m
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Second-person immersive setup](../../by-pattern/en/hook-second-person-immersive-setup.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Second-person immersive setup](../../../by-pattern/en/hook-second-person-immersive-setup.md) examples
 
 ## Video Info
 

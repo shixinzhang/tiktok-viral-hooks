@@ -127,8 +127,8 @@ Need a shoe shine today? Leave it. Mr Kingston kid. Probably just looking for ha
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Assumption vs. Reality](../../by-pattern/en/hook-assumption-vs-reality.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Assumption vs. Reality](../../../by-pattern/en/hook-assumption-vs-reality.md) examples
 
 ## Video Info
 

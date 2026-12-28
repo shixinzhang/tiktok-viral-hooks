@@ -89,8 +89,8 @@ Kalau kamu rutin minum ginsomin tiap hari, selama 7 hari, apa yang bakalan terja
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity Gap](../../by-pattern/en/hook-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity Gap](../../../by-pattern/en/hook-curiosity-gap.md) examples
 
 ## Video Info
 

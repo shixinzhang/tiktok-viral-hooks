@@ -82,8 +82,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Universal Truth Callout](../../by-pattern/zh-CN/hook-universal-truth-callout.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Universal Truth Callout](../../../by-pattern/zh-CN/hook-universal-truth-callout.md) examples
 
 ## Video Info
 

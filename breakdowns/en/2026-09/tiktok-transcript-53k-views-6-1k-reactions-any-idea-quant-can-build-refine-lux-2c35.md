@@ -134,8 +134,8 @@ Remember gold is going every single day just by using this simple technique and 
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Impossible promise](../../by-pattern/en/hook-impossible-promise.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Impossible promise](../../../by-pattern/en/hook-impossible-promise.md) examples
 
 ## Video Info
 

@@ -114,8 +114,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct address + contrarian stance](../../by-pattern/en/hook-direct-address-contrarian-stance.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct address + contrarian stance](../../../by-pattern/en/hook-direct-address-contrarian-stance.md) examples
 
 ## Video Info
 

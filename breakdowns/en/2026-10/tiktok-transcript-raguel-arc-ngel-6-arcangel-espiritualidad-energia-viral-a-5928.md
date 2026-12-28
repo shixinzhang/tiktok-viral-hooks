@@ -121,8 +121,8 @@ te voy a presentar a dos arcángeles con nombre estrategia y puntos fuertes porq
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-Solution Promise](../../by-pattern/en/hook-problem-solution-promise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-Solution Promise](../../../by-pattern/en/hook-problem-solution-promise.md) examples
 
 ## Video Info
 

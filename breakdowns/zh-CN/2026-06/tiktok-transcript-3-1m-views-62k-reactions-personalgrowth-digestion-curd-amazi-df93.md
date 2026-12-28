@@ -75,8 +75,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [numbered list with specific duration](../../by-pattern/zh-CN/hook-numbered-list-with-specific-duration.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [numbered list with specific duration](../../../by-pattern/zh-CN/hook-numbered-list-with-specific-duration.md) examples
 
 ## Video Info
 

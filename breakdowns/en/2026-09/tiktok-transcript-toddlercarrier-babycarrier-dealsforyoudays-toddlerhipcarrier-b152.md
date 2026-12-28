@@ -66,8 +66,8 @@ Permanece a la escucha doce de la
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Sensory Immersion](../../by-pattern/en/hook-sensory-immersion.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Sensory Immersion](../../../by-pattern/en/hook-sensory-immersion.md) examples
 
 ## Video Info
 

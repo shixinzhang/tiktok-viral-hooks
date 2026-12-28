@@ -87,8 +87,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Imminent Danger + Visual Surprise](../../by-pattern/en/hook-imminent-danger-visual-surprise.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Imminent Danger + Visual Surprise](../../../by-pattern/en/hook-imminent-danger-visual-surprise.md) examples
 
 ## Video Info
 

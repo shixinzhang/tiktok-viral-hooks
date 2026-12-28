@@ -93,8 +93,8 @@ what i don't understand is that you didn't give me respect during my relationshi
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct accusation with emotional contrast](../../by-pattern/zh-CN/hook-direct-accusation-with-emotional-contrast.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct accusation with emotional contrast](../../../by-pattern/zh-CN/hook-direct-accusation-with-emotional-contrast.md) examples
 
 ## Video Info
 

@@ -102,8 +102,8 @@ This is the hard truth that everyone's avoiding. What do you think men want? Wom
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Suppressed Truth + Direct Question](../../by-pattern/zh-CN/hook-suppressed-truth-direct-question.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Suppressed Truth + Direct Question](../../../by-pattern/zh-CN/hook-suppressed-truth-direct-question.md) examples
 
 ## Video Info
 

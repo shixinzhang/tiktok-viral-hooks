@@ -131,8 +131,8 @@ Why do you need this job? I don't need this job. Oh, so. So why are you here? I'
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Deflection and Confidence](../../by-pattern/zh-CN/hook-deflection-and-confidence.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Deflection and Confidence](../../../by-pattern/zh-CN/hook-deflection-and-confidence.md) examples
 
 ## Video Info
 

@@ -89,8 +89,8 @@ Let's see if you have good taste. Would you rather eat only chicken or eat only 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Challenge + Binary Choice](../../by-pattern/en/hook-challenge-binary-choice.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Challenge + Binary Choice](../../../by-pattern/en/hook-challenge-binary-choice.md) examples
 
 ## Video Info
 

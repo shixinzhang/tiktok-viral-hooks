@@ -94,8 +94,8 @@ Imagine you walked outside and saw dozens of your neighbors violently dancing un
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Imaginary scenario](../../by-pattern/en/hook-imaginary-scenario.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Imaginary scenario](../../../by-pattern/en/hook-imaginary-scenario.md) examples
 
 ## Video Info
 

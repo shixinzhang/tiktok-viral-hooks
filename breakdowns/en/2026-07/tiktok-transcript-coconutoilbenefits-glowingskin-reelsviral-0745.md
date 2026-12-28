@@ -89,8 +89,8 @@
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Problem-Solution Promise](../../by-pattern/en/hook-problem-solution-promise.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Problem-Solution Promise](../../../by-pattern/en/hook-problem-solution-promise.md) examples
 
 ## Video Info
 

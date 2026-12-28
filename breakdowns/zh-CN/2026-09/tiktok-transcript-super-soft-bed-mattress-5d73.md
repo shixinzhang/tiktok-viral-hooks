@@ -90,8 +90,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Problem-Solution with Price Hook](../../by-pattern/zh-CN/hook-problem-solution-with-price-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Problem-Solution with Price Hook](../../../by-pattern/zh-CN/hook-problem-solution-with-price-hook.md) examples
 
 ## Video Info
 

@@ -85,8 +85,8 @@ When Billy Batson says, Shazam, it looks like his bones stretch, his muscles gro
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Visual Misconception Correction](../../by-pattern/zh-CN/hook-visual-misconception-correction.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Visual Misconception Correction](../../../by-pattern/zh-CN/hook-visual-misconception-correction.md) examples
 
 ## Video Info
 

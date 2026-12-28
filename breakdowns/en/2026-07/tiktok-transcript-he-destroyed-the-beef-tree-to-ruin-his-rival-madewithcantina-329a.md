@@ -89,8 +89,8 @@ Excuse me, is your sign correct? Beef for only $1 a pound! Yes ma'am, $1 a pound
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Question + Incredible Claim](../../by-pattern/en/hook-question-incredible-claim.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Question + Incredible Claim](../../../by-pattern/en/hook-question-incredible-claim.md) examples
 
 ## Video Info
 

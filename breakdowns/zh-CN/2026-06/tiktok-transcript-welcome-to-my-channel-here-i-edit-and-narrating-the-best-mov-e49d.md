@@ -133,8 +133,8 @@ A woman and her older sister. Both were in the same body for twenty years. The o
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity gap with shocking premise](../../by-pattern/zh-CN/hook-curiosity-gap-with-shocking-premise.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity gap with shocking premise](../../../by-pattern/zh-CN/hook-curiosity-gap-with-shocking-premise.md) examples
 
 ## Video Info
 

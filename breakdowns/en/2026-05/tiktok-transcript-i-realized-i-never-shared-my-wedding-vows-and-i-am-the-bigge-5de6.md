@@ -81,8 +81,8 @@ Lastly, my one selfish wish in this marriage is simple. Outlive me so I never ha
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Selfish wish twist](../../by-pattern/en/hook-selfish-wish-twist.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Selfish wish twist](../../../by-pattern/en/hook-selfish-wish-twist.md) examples
 
 ## Video Info
 

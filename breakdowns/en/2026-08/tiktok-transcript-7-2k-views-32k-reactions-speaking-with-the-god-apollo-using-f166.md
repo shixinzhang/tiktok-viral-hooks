@@ -117,8 +117,8 @@ Apollo has a very different approach because he is still bound. He is not risen.
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Mythological twist](../../by-pattern/en/hook-mythological-twist.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Mythological twist](../../../by-pattern/en/hook-mythological-twist.md) examples
 
 ## Video Info
 

@@ -110,8 +110,8 @@ Why did Trump file bankruptcy six times, but still stayed a billionaire? Wait, h
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Curiosity Gap + Contradiction](../../by-pattern/zh-CN/hook-curiosity-gap-contradiction.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Curiosity Gap + Contradiction](../../../by-pattern/zh-CN/hook-curiosity-gap-contradiction.md) examples
 
 ## Video Info
 

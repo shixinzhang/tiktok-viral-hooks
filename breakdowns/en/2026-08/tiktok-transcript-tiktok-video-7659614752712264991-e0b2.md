@@ -86,8 +86,8 @@ If your bitch ass don't text me goodnight before you go to bed, I take that shit
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Conditional threat with exaggerated consequence](../../by-pattern/en/hook-conditional-threat-with-exaggerated-consequence.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Conditional threat with exaggerated consequence](../../../by-pattern/en/hook-conditional-threat-with-exaggerated-consequence.md) examples
 
 ## Video Info
 

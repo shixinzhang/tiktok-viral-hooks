@@ -78,8 +78,8 @@ I do drink beet juice every day. What does beet juice do? So beet juice, uh, has
 
 ## Browse More
 
-- All [fitness](../../by-niche/en/fitness.md) breakdowns
-- All [Personal confession + curiosity gap](../../by-pattern/en/hook-personal-confession-curiosity-gap.md) examples
+- All [fitness](../../../by-niche/en/fitness.md) breakdowns
+- All [Personal confession + curiosity gap](../../../by-pattern/en/hook-personal-confession-curiosity-gap.md) examples
 
 ## Video Info
 

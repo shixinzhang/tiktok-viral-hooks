@@ -125,8 +125,8 @@ O, heto ang kanin mo. Diyan ka kumain sa gilid. Aba, ang kapal din naman ang muk
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Immediate Conflict](../../by-pattern/en/hook-immediate-conflict.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Immediate Conflict](../../../by-pattern/en/hook-immediate-conflict.md) examples
 
 ## Video Info
 

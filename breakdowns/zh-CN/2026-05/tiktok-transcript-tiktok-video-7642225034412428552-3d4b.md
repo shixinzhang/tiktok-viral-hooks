@@ -104,8 +104,8 @@ soy consciente del error que cometí y del daño que te causé no lo digo por de
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Vulnerability & Accountability](../../by-pattern/zh-CN/hook-vulnerability-accountability.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Vulnerability & Accountability](../../../by-pattern/zh-CN/hook-vulnerability-accountability.md) examples
 
 ## Video Info
 

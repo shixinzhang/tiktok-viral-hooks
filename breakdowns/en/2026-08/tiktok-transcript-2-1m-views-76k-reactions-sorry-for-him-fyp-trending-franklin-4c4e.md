@@ -66,8 +66,8 @@ This is t
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Mystery/Cliffhanger](../../by-pattern/en/hook-mystery-cliffhanger.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Mystery/Cliffhanger](../../../by-pattern/en/hook-mystery-cliffhanger.md) examples
 
 ## Video Info
 

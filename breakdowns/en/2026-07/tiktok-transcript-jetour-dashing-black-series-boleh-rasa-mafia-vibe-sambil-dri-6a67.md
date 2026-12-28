@@ -87,8 +87,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Misdirection + Curiosity Gap](../../by-pattern/en/hook-misdirection-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Misdirection + Curiosity Gap](../../../by-pattern/en/hook-misdirection-curiosity-gap.md) examples
 
 ## Video Info
 

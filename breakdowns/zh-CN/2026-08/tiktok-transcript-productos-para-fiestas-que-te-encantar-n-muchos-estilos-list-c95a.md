@@ -97,8 +97,8 @@ Hola amigo, soy alex de iutenson. ¿Aún estás buscando los proveedores de coti
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Question Hook](../../by-pattern/zh-CN/hook-question-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Question Hook](../../../by-pattern/zh-CN/hook-question-hook.md) examples
 
 ## Video Info
 

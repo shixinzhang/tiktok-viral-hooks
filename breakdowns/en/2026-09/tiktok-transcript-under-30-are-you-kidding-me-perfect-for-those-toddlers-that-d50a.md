@@ -83,8 +83,8 @@ Moms with clingy babies. Look what I found! My one year old is 26 pounds and he 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Call-Out + Curiosity Gap](../../by-pattern/en/hook-direct-call-out-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Call-Out + Curiosity Gap](../../../by-pattern/en/hook-direct-call-out-curiosity-gap.md) examples
 
 ## Video Info
 

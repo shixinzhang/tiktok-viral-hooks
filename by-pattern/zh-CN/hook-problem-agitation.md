@@ -2,7 +2,7 @@
 
 > 4 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [How a Sling Carrier Stops Constant Baby Holding](../../breakdowns/zh-CN/2026-09/tiktok-transcript-my-biggest-baby-hack-slingcarrier-babycarrier-momsoftiktok-b-b0df.md) — 1.3M views · `other` · 2026-09-18

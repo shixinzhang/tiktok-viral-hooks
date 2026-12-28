@@ -72,8 +72,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct request with unexpected twist](../../by-pattern/zh-CN/hook-direct-request-with-unexpected-twist.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct request with unexpected twist](../../../by-pattern/zh-CN/hook-direct-request-with-unexpected-twist.md) examples
 
 ## Video Info
 

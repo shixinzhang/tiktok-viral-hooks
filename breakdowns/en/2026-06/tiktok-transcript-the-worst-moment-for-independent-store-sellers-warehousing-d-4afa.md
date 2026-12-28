@@ -84,8 +84,8 @@ The worst moment for independent store sellers, returns. Cause for the returns a
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-Agitate](../../by-pattern/en/hook-problem-agitate.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-Agitate](../../../by-pattern/en/hook-problem-agitate.md) examples
 
 ## Video Info
 

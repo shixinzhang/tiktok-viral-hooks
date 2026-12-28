@@ -78,8 +78,8 @@ I'm going to go to the
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [False expectation](../../by-pattern/en/hook-false-expectation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [False expectation](../../../by-pattern/en/hook-false-expectation.md) examples
 
 ## Video Info
 

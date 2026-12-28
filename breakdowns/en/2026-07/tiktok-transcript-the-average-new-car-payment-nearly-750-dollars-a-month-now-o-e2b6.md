@@ -97,8 +97,8 @@ $750 a month? Why is that the new average car payment in America now? A recent s
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Shocking Statistic](../../by-pattern/en/hook-shocking-statistic.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Shocking Statistic](../../../by-pattern/en/hook-shocking-statistic.md) examples
 
 ## Video Info
 

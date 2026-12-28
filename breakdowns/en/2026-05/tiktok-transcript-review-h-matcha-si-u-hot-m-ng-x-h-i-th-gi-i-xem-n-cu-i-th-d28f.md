@@ -94,8 +94,8 @@ review real lake matcha super hot social networks all over the world to watch Is
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity Gap](../../by-pattern/en/hook-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity Gap](../../../by-pattern/en/hook-curiosity-gap.md) examples
 
 ## Video Info
 

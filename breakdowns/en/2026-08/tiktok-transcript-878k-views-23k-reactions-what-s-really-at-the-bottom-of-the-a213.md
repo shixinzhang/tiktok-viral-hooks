@@ -111,8 +111,8 @@ Here's what's at the bottom of the Epstein rabbit hole. Congratulations, you've 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Curiosity gap + direct address](../../by-pattern/en/hook-curiosity-gap-direct-address.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Curiosity gap + direct address](../../../by-pattern/en/hook-curiosity-gap-direct-address.md) examples
 
 ## Video Info
 

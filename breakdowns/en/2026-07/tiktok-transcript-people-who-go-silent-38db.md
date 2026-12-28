@@ -111,8 +111,8 @@ People who go silent when something upsets or hurts them are often experiencing 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Psychological label reveal](../../by-pattern/en/hook-psychological-label-reveal.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Psychological label reveal](../../../by-pattern/en/hook-psychological-label-reveal.md) examples
 
 ## Video Info
 

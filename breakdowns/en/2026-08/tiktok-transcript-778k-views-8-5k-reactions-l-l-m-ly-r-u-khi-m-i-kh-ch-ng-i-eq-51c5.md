@@ -131,8 +131,8 @@ Nếu đang rót rượu mời khách mà lỡ tay làm rượu đổ ra bàn, b
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Scenario question + promise of story](../../by-pattern/en/hook-scenario-question-promise-of-story.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Scenario question + promise of story](../../../by-pattern/en/hook-scenario-question-promise-of-story.md) examples
 
 ## Video Info
 

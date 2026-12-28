@@ -75,8 +75,8 @@ You wanna get in it? Yeah. Show everybody how easy it is. Yeah. So easy you just
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Challenge/Invitation Hook](../../by-pattern/en/hook-challenge-invitation-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Challenge/Invitation Hook](../../../by-pattern/en/hook-challenge-invitation-hook.md) examples
 
 ## Video Info
 

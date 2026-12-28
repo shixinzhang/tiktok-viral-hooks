@@ -69,8 +69,8 @@ Outro
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Minimalist Hook](../../by-pattern/en/hook-minimalist-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Minimalist Hook](../../../by-pattern/en/hook-minimalist-hook.md) examples
 
 ## Video Info
 

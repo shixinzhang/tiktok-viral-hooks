@@ -168,8 +168,8 @@ He had to play soccer, he stopped 1 war. Ladies and gentlemen, settle down. Toda
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Contrast Hook](../../by-pattern/zh-CN/hook-contrast-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Contrast Hook](../../../by-pattern/zh-CN/hook-contrast-hook.md) examples
 
 ## Video Info
 

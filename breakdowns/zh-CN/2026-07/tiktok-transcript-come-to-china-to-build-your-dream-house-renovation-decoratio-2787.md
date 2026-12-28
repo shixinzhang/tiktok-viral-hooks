@@ -88,8 +88,8 @@ Why more and more people like come to China to decorate their home? Because at G
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity Gap + Benefit Stacking](../../by-pattern/zh-CN/hook-curiosity-gap-benefit-stacking.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity Gap + Benefit Stacking](../../../by-pattern/zh-CN/hook-curiosity-gap-benefit-stacking.md) examples
 
 ## Video Info
 

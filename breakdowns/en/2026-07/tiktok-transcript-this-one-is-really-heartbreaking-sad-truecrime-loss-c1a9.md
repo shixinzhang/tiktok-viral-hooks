@@ -90,8 +90,8 @@ This woman literally chopped her baby's arms off with a kitchen knife, all becau
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Shocking Statement](../../by-pattern/en/hook-shocking-statement.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Shocking Statement](../../../by-pattern/en/hook-shocking-statement.md) examples
 
 ## Video Info
 

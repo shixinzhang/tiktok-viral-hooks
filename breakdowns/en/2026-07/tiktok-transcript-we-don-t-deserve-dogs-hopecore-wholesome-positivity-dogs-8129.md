@@ -73,8 +73,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Shock non-sequitur](../../by-pattern/en/hook-shock-non-sequitur.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Shock non-sequitur](../../../by-pattern/en/hook-shock-non-sequitur.md) examples
 
 ## Video Info
 

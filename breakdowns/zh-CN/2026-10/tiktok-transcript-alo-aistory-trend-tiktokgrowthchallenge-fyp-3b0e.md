@@ -103,8 +103,8 @@ Potatoes This Low Advance I'm going to Dubai for a year until I get back. There 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [absurdist non-sequitur](../../by-pattern/zh-CN/hook-absurdist-non-sequitur.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [absurdist non-sequitur](../../../by-pattern/zh-CN/hook-absurdist-non-sequitur.md) examples
 
 ## Video Info
 

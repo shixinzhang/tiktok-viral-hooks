@@ -92,8 +92,8 @@ Hey, Carrot! Want some fertilizer? Yeah, of course! Dude, why are you pulling th
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Unexpected personification + immediate conflict](../../by-pattern/en/hook-unexpected-personification-immediate-conflict.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Unexpected personification + immediate conflict](../../../by-pattern/en/hook-unexpected-personification-immediate-conflict.md) examples
 
 ## Video Info
 

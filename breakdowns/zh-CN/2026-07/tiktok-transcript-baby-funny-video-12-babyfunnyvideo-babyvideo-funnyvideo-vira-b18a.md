@@ -79,8 +79,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Price reveal with freebie](../../by-pattern/zh-CN/hook-price-reveal-with-freebie.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Price reveal with freebie](../../../by-pattern/zh-CN/hook-price-reveal-with-freebie.md) examples
 
 ## Video Info
 

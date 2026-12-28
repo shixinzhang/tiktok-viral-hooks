@@ -100,8 +100,8 @@ Congratulations. You have two beautiful babies. However, there are two things yo
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Unexpected reveal](../../by-pattern/en/hook-unexpected-reveal.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Unexpected reveal](../../../by-pattern/en/hook-unexpected-reveal.md) examples
 
 ## Video Info
 

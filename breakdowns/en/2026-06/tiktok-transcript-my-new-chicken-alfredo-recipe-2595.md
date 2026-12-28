@@ -110,8 +110,8 @@ Let me show you how to make my incredible chicken Alfredo recipe. Hmm. But that 
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Direct invitation with sensory payoff](../../by-pattern/en/hook-direct-invitation-with-sensory-payoff.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Direct invitation with sensory payoff](../../../by-pattern/en/hook-direct-invitation-with-sensory-payoff.md) examples
 
 ## Video Info
 

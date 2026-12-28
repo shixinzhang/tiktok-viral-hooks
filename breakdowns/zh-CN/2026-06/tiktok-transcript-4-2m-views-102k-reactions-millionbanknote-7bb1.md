@@ -100,8 +100,8 @@
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Aspirational Challenge](../../by-pattern/zh-CN/hook-aspirational-challenge.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Aspirational Challenge](../../../by-pattern/zh-CN/hook-aspirational-challenge.md) examples
 
 ## Video Info
 

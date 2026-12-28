@@ -93,8 +93,8 @@ This is my favorite dinner bei
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Identity + Benefit](../../by-pattern/zh-CN/hook-identity-benefit.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Identity + Benefit](../../../by-pattern/zh-CN/hook-identity-benefit.md) examples
 
 ## Video Info
 

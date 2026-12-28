@@ -75,8 +75,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Challenge + Call to Action](../../by-pattern/en/hook-challenge-call-to-action.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Challenge + Call to Action](../../../by-pattern/en/hook-challenge-call-to-action.md) examples
 
 ## Video Info
 

@@ -104,8 +104,8 @@ Bop, bop, bop, bop Du hast eine Idee, oh yeah, mein Name Fahrein im Lamborghini,
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Identity + Status Reveal](../../by-pattern/zh-CN/hook-identity-status-reveal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Identity + Status Reveal](../../../by-pattern/zh-CN/hook-identity-status-reveal.md) examples
 
 ## Video Info
 

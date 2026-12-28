@@ -120,8 +120,8 @@ mom why don't you have pictures of me on the fridge because the photos we are th
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Question-Answer Emotional Hook](../../by-pattern/zh-CN/hook-question-answer-emotional-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Question-Answer Emotional Hook](../../../by-pattern/zh-CN/hook-question-answer-emotional-hook.md) examples
 
 ## Video Info
 

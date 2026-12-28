@@ -1,8 +1,8 @@
-# Hook Pattern: Challenge Question
+# Hook Pattern: Challenge question
 
 > 3 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Would You Touch This Arrow Mark Twice](../../breakdowns/zh-CN/2026-10/tiktok-transcript-10m-views-171k-reactions-03045658506-5568.md) — 4.3M views · `other` · 2026-10-05

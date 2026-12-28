@@ -62,8 +62,8 @@ Thank
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Gratitude](../../by-pattern/en/hook-direct-gratitude.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Gratitude](../../../by-pattern/en/hook-direct-gratitude.md) examples
 
 ## Video Info
 

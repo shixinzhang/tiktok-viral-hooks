@@ -75,8 +75,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Provocative Taunt + Complaint](../../by-pattern/zh-CN/hook-provocative-taunt-complaint.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Provocative Taunt + Complaint](../../../by-pattern/zh-CN/hook-provocative-taunt-complaint.md) examples
 
 ## Video Info
 

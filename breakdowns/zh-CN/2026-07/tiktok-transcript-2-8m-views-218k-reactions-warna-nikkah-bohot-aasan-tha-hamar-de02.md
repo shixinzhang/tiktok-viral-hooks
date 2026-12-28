@@ -82,8 +82,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Bold accusation + contrast](../../by-pattern/zh-CN/hook-bold-accusation-contrast.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Bold accusation + contrast](../../../by-pattern/zh-CN/hook-bold-accusation-contrast.md) examples
 
 ## Video Info
 

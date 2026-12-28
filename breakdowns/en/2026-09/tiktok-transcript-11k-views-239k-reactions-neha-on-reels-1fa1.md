@@ -71,8 +71,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Curiosity + Authority](../../by-pattern/en/hook-curiosity-authority.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Curiosity + Authority](../../../by-pattern/en/hook-curiosity-authority.md) examples
 
 ## Video Info
 

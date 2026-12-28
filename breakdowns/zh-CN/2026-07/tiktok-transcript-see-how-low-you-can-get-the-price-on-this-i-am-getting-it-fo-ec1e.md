@@ -85,8 +85,8 @@ Check out the price I'm getting this for right now! I was shocked to see the cou
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Price Shock + Curiosity Gap](../../by-pattern/zh-CN/hook-price-shock-curiosity-gap.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Price Shock + Curiosity Gap](../../../by-pattern/zh-CN/hook-price-shock-curiosity-gap.md) examples
 
 ## Video Info
 

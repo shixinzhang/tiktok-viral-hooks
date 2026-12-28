@@ -108,8 +108,8 @@ What's up? Women deserve this real life chat. So, background? I've been enlisted
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Provocative Statement + Implied Debate](../../by-pattern/en/hook-provocative-statement-implied-debate.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Provocative Statement + Implied Debate](../../../by-pattern/en/hook-provocative-statement-implied-debate.md) examples
 
 ## Video Info
 

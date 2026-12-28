@@ -155,8 +155,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Accidental Action](../../by-pattern/zh-CN/hook-accidental-action.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Accidental Action](../../../by-pattern/zh-CN/hook-accidental-action.md) examples
 
 ## Video Info
 

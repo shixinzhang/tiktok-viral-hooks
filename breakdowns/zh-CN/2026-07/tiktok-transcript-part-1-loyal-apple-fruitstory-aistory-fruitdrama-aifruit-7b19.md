@@ -87,8 +87,8 @@ I don't know who to save. My sneaky link or my strawberry wife. Apple, no! You c
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Dilemma Hook](../../by-pattern/zh-CN/hook-dilemma-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Dilemma Hook](../../../by-pattern/zh-CN/hook-dilemma-hook.md) examples
 
 ## Video Info
 

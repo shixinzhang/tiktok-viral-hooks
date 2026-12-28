@@ -91,8 +91,8 @@ Hey! What are you peeling my skin for? I'm doing this for your own good! Peeling
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [False accusation / misunderstanding](../../by-pattern/en/hook-false-accusation-misunderstanding.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [False accusation / misunderstanding](../../../by-pattern/en/hook-false-accusation-misunderstanding.md) examples
 
 ## Video Info
 

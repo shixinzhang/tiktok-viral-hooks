@@ -72,8 +72,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrasting Parallelism](../../by-pattern/zh-CN/hook-contrasting-parallelism.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrasting Parallelism](../../../by-pattern/zh-CN/hook-contrasting-parallelism.md) examples
 
 ## Video Info
 

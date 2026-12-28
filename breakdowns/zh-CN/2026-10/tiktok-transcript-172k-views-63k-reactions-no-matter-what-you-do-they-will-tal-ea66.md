@@ -89,8 +89,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [If you do X, people say Y; if you do Z, people say W](../../by-pattern/zh-CN/hook-if-you-do-x-people-say-y-if-you-do-z-people-say-w.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [If you do X, people say Y; if you do Z, people say W](../../../by-pattern/zh-CN/hook-if-you-do-x-people-say-y-if-you-do-z-people-say-w.md) examples
 
 ## Video Info
 

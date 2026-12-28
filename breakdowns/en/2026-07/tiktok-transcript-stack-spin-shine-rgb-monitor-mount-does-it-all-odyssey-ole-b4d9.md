@@ -82,8 +82,8 @@ I'm gonna tell you why. Three reasons you need this monitor mount here. It can h
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [List-based promise](../../by-pattern/en/hook-list-based-promise.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [List-based promise](../../../by-pattern/en/hook-list-based-promise.md) examples
 
 ## Video Info
 

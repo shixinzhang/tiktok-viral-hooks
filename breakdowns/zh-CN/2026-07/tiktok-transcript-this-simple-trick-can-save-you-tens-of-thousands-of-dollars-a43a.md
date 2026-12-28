@@ -90,8 +90,8 @@ Congratulations on closing on your first home. Your loan is for $300,000 at 3.5 
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Congratulatory surprise](../../by-pattern/zh-CN/hook-congratulatory-surprise.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Congratulatory surprise](../../../by-pattern/zh-CN/hook-congratulatory-surprise.md) examples
 
 ## Video Info
 

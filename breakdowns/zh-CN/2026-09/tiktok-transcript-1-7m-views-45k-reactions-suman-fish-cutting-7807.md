@@ -105,8 +105,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical question + challenge](../../by-pattern/zh-CN/hook-rhetorical-question-challenge.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical question + challenge](../../../by-pattern/zh-CN/hook-rhetorical-question-challenge.md) examples
 
 ## Video Info
 

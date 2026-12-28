@@ -132,8 +132,8 @@ This is sympathy, this is empathy. What's the difference? Sympathy is feeling so
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Curiosity gap with binary contrast](../../by-pattern/en/hook-curiosity-gap-with-binary-contrast.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Curiosity gap with binary contrast](../../../by-pattern/en/hook-curiosity-gap-with-binary-contrast.md) examples
 
 ## Video Info
 

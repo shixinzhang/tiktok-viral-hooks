@@ -84,8 +84,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Sacred Reversal Paradox](../../by-pattern/zh-CN/hook-sacred-reversal-paradox.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Sacred Reversal Paradox](../../../by-pattern/zh-CN/hook-sacred-reversal-paradox.md) examples
 
 ## Video Info
 

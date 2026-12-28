@@ -91,8 +91,8 @@ Banks don't want you to know this trick because it saves you money and not them.
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Forbidden Knowledge / Insider Secret](../../by-pattern/zh-CN/hook-forbidden-knowledge-insider-secret.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Forbidden Knowledge / Insider Secret](../../../by-pattern/zh-CN/hook-forbidden-knowledge-insider-secret.md) examples
 
 ## Video Info
 

@@ -116,8 +116,8 @@ If becoming a widow is the only way to end this suffering, then I am ready. Toda
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Dark promise / revenge setup](../../by-pattern/zh-CN/hook-dark-promise-revenge-setup.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Dark promise / revenge setup](../../../by-pattern/zh-CN/hook-dark-promise-revenge-setup.md) examples
 
 ## Video Info
 

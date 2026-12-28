@@ -161,8 +161,8 @@ Almost everything you were taught in school is an engineered lie and cover story
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Listicle with urgency](../../by-pattern/en/hook-listicle-with-urgency.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Listicle with urgency](../../../by-pattern/en/hook-listicle-with-urgency.md) examples
 
 ## Video Info
 

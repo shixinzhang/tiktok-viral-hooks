@@ -133,8 +133,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Character introduction with vivid detail](../../by-pattern/zh-CN/hook-character-introduction-with-vivid-detail.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Character introduction with vivid detail](../../../by-pattern/zh-CN/hook-character-introduction-with-vivid-detail.md) examples
 
 ## Video Info
 

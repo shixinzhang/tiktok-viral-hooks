@@ -112,8 +112,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct address with immediate action](../../by-pattern/en/hook-direct-address-with-immediate-action.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct address with immediate action](../../../by-pattern/en/hook-direct-address-with-immediate-action.md) examples
 
 ## Video Info
 

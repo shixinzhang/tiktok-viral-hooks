@@ -78,8 +78,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Callout/Contrast](../../by-pattern/en/hook-callout-contrast.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Callout/Contrast](../../../by-pattern/en/hook-callout-contrast.md) examples
 
 ## Video Info
 

@@ -90,8 +90,8 @@ If you're really a millionaire, tell me the three best stocks to buy to get rich
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Unexpected twist](../../by-pattern/en/hook-unexpected-twist.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Unexpected twist](../../../by-pattern/en/hook-unexpected-twist.md) examples
 
 ## Video Info
 

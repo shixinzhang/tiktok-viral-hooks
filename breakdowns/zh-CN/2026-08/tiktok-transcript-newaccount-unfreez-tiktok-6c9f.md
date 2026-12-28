@@ -82,8 +82,8 @@ I'm so
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Emotional confession](../../by-pattern/zh-CN/hook-emotional-confession.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Emotional confession](../../../by-pattern/zh-CN/hook-emotional-confession.md) examples
 
 ## Video Info
 

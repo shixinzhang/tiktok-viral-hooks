@@ -137,8 +137,8 @@ Nếu đường tăng buộc phải loại bỏ một người, ông ấy sẽ l
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Rhetorical question + familiar characters](../../by-pattern/en/hook-rhetorical-question-familiar-characters.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Rhetorical question + familiar characters](../../../by-pattern/en/hook-rhetorical-question-familiar-characters.md) examples
 
 ## Video Info
 

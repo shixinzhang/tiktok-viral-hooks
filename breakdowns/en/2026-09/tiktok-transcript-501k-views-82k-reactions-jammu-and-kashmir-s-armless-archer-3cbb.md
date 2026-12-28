@@ -90,8 +90,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Divine Command + Conditional Blessing](../../by-pattern/en/hook-divine-command-conditional-blessing.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Divine Command + Conditional Blessing](../../../by-pattern/en/hook-divine-command-conditional-blessing.md) examples
 
 ## Video Info
 

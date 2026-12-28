@@ -76,8 +76,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Superstition Challenge](../../by-pattern/en/hook-superstition-challenge.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Superstition Challenge](../../../by-pattern/en/hook-superstition-challenge.md) examples
 
 ## Video Info
 

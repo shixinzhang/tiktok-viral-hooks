@@ -65,8 +65,8 @@ Outro
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Musical Hook](../../by-pattern/zh-CN/hook-musical-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Musical Hook](../../../by-pattern/zh-CN/hook-musical-hook.md) examples
 
 ## Video Info
 

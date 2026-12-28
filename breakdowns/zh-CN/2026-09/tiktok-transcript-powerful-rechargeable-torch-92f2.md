@@ -86,8 +86,8 @@
 
 ## Browse More
 
-- All [tech](../../by-niche/zh-CN/tech.md) breakdowns
-- All [Price Shock + Product Reveal](../../by-pattern/zh-CN/hook-price-shock-product-reveal.md) examples
+- All [tech](../../../by-niche/zh-CN/tech.md) breakdowns
+- All [Price Shock + Product Reveal](../../../by-pattern/zh-CN/hook-price-shock-product-reveal.md) examples
 
 ## Video Info
 

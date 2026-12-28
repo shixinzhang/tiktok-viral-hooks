@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Call to Action with Curiosity](../../by-pattern/zh-CN/hook-direct-call-to-action-with-curiosity.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Call to Action with Curiosity](../../../by-pattern/zh-CN/hook-direct-call-to-action-with-curiosity.md) examples
 
 ## Video Info
 

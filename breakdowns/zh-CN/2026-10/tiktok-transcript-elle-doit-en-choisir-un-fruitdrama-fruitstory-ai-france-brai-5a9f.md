@@ -103,8 +103,8 @@ choisis ton futur mari non je vais tester les 3 ah on peut gagner du temps non 1
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Challenge/Test Hook](../../by-pattern/zh-CN/hook-challenge-test-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Challenge/Test Hook](../../../by-pattern/zh-CN/hook-challenge-test-hook.md) examples
 
 ## Video Info
 

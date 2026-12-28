@@ -2,7 +2,7 @@
 
 > 13 viral TikTok videos in this niche, with hook analysis and mind maps.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Powerful Rechargeable Torch for 90 Rupees](../../breakdowns/zh-CN/2026-09/tiktok-transcript-powerful-rechargeable-torch-92f2.md) — 7.7M views · `Price Shock + Product Reveal` · 2026-09-11

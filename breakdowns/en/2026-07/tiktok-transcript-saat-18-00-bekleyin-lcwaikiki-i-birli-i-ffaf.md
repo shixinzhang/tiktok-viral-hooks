@@ -82,8 +82,8 @@ I said yesterday There is something that has not changed for a long time and It'
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Mystery/Curiosity Gap](../../by-pattern/en/hook-mystery-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Mystery/Curiosity Gap](../../../by-pattern/en/hook-mystery-curiosity-gap.md) examples
 
 ## Video Info
 

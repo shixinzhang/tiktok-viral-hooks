@@ -95,8 +95,8 @@ There is no better juice than you mixing carrots, beetroot,, cabbage, lemon will
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Bold Claim](../../by-pattern/zh-CN/hook-bold-claim.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Bold Claim](../../../by-pattern/zh-CN/hook-bold-claim.md) examples
 
 ## Video Info
 

@@ -111,8 +111,8 @@ Sending you 8 ideas to start with a short video, remember to memorize 8 sentence
 
 ## Browse More
 
-- All [marketing](../../by-niche/zh-CN/marketing.md) breakdowns
-- All [List-based promise](../../by-pattern/zh-CN/hook-list-based-promise.md) examples
+- All [marketing](../../../by-niche/zh-CN/marketing.md) breakdowns
+- All [List-based promise](../../../by-pattern/zh-CN/hook-list-based-promise.md) examples
 
 ## Video Info
 

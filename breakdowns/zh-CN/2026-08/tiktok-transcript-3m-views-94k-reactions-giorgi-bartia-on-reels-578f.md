@@ -123,8 +123,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Question-Answer Interview](../../by-pattern/zh-CN/hook-question-answer-interview.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Question-Answer Interview](../../../by-pattern/zh-CN/hook-question-answer-interview.md) examples
 
 ## Video Info
 

@@ -115,8 +115,8 @@ my twin brother Chris and I were 9 when we Learned Morse code we tapped messages
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Childhood secret code setup](../../by-pattern/en/hook-childhood-secret-code-setup.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Childhood secret code setup](../../../by-pattern/en/hook-childhood-secret-code-setup.md) examples
 
 ## Video Info
 

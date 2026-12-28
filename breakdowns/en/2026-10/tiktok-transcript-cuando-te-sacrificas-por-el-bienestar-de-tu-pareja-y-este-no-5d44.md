@@ -108,8 +108,8 @@ you're cooking again at this hour, it's not like I'm his mother. is that if he d
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [conflict setup](../../by-pattern/en/hook-conflict-setup.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [conflict setup](../../../by-pattern/en/hook-conflict-setup.md) examples
 
 ## Video Info
 

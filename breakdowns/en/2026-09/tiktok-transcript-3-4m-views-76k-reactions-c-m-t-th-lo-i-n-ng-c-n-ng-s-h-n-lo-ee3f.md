@@ -90,8 +90,8 @@ Có một thể loại đàn ông còn đáng sợ hơn loại ngoại tình Đ�
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Contrarian Comparison Hook](../../by-pattern/en/hook-contrarian-comparison-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Contrarian Comparison Hook](../../../by-pattern/en/hook-contrarian-comparison-hook.md) examples
 
 ## Video Info
 

@@ -116,8 +116,8 @@ This is one of the biggest doors and window factory in China. You really need so
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Scale shock](../../by-pattern/en/hook-scale-shock.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Scale shock](../../../by-pattern/en/hook-scale-shock.md) examples
 
 ## Video Info
 

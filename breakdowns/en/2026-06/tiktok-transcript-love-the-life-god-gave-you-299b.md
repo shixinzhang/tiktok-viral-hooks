@@ -75,8 +75,8 @@ Your normal day is someone else's dream, my friend. That roof over your head, th
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Perspective Shift](../../by-pattern/en/hook-perspective-shift.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Perspective Shift](../../../by-pattern/en/hook-perspective-shift.md) examples
 
 ## Video Info
 

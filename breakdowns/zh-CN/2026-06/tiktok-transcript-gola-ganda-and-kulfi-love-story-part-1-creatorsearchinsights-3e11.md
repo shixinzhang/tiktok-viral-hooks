@@ -92,8 +92,8 @@ How many times did my father tell me to marry? But he does not listen to me. The
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Rhetorical question + contradiction](../../by-pattern/zh-CN/hook-rhetorical-question-contradiction.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Rhetorical question + contradiction](../../../by-pattern/zh-CN/hook-rhetorical-question-contradiction.md) examples
 
 ## Video Info
 

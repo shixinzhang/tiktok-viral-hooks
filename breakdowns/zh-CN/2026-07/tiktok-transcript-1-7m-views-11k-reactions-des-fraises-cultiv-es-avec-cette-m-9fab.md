@@ -95,8 +95,8 @@ Thank
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Emotional Gratitude](../../by-pattern/zh-CN/hook-emotional-gratitude.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Emotional Gratitude](../../../by-pattern/zh-CN/hook-emotional-gratitude.md) examples
 
 ## Video Info
 

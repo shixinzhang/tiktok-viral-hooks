@@ -87,8 +87,8 @@ _(transcript not available)_
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Misdirection + Curiosity Gap](../../by-pattern/zh-CN/hook-misdirection-curiosity-gap.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Misdirection + Curiosity Gap](../../../by-pattern/zh-CN/hook-misdirection-curiosity-gap.md) examples
 
 ## Video Info
 

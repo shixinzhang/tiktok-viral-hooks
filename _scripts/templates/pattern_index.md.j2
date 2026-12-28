@@ -1,8 +1,8 @@
 # Hook Pattern: {{ pattern_title }}
 
-> {{ count }} viral TikTok videos that use this hook pattern.
+{% if pattern_title == "Unclassified" %}> {{ count }} videos without a classified opening pattern.{% else %}> {{ count }} viral TikTok videos that use this hook pattern.{% endif %}
 
-[← Back to README](../../README.md){% if lang != "en" %}.{{ lang }}.md{% endif %}
+{% if lang == "zh-CN" %}[← 返回中文首页](../../README.zh-CN.md){% else %}[← Back to README](../../README.md){% endif %}
 
 {% for item in items %}
 - [{{ item.title }}]({{ item.relpath }}) — {{ item.views_formatted }} views · `{{ item.niche }}` · {{ item.posted_date }}

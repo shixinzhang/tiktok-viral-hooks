@@ -70,8 +70,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Metaphorical Comparison](../../by-pattern/zh-CN/hook-metaphorical-comparison.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Metaphorical Comparison](../../../by-pattern/zh-CN/hook-metaphorical-comparison.md) examples
 
 ## Video Info
 

@@ -85,8 +85,8 @@ here's how I made this insane Roblox thumbnail in 2 minutes type short prompt in
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Speed/Result Promise](../../by-pattern/zh-CN/hook-speed-result-promise.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Speed/Result Promise](../../../by-pattern/zh-CN/hook-speed-result-promise.md) examples
 
 ## Video Info
 

@@ -93,8 +93,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical question + shocking claim](../../by-pattern/en/hook-rhetorical-question-shocking-claim.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical question + shocking claim](../../../by-pattern/en/hook-rhetorical-question-shocking-claim.md) examples
 
 ## Video Info
 

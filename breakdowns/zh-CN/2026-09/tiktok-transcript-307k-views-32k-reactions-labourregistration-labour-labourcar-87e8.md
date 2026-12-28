@@ -100,8 +100,8 @@
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Direct Benefit Announcement](../../by-pattern/zh-CN/hook-direct-benefit-announcement.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Direct Benefit Announcement](../../../by-pattern/zh-CN/hook-direct-benefit-announcement.md) examples
 
 ## Video Info
 

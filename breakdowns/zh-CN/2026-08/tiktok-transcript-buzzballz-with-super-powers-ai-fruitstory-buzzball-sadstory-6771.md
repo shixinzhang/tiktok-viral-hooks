@@ -114,8 +114,8 @@ Fire, shadow. Ice. And the little girl was born with no powers. Then she will ha
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Contrast and promise](../../by-pattern/zh-CN/hook-contrast-and-promise.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Contrast and promise](../../../by-pattern/zh-CN/hook-contrast-and-promise.md) examples
 
 ## Video Info
 

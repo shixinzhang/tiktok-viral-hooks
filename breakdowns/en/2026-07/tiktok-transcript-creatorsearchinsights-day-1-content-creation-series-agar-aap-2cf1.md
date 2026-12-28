@@ -96,8 +96,8 @@ Day 1 of Content Creation Series अजर आप Content Creation स्टा�
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-Agitation-Solution (PAS)](../../by-pattern/en/hook-problem-agitation-solution-pas.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-Agitation-Solution (PAS)](../../../by-pattern/en/hook-problem-agitation-solution-pas.md) examples
 
 ## Video Info
 

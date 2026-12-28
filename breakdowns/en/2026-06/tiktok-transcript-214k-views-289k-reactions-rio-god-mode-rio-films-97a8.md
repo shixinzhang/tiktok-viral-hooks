@@ -68,8 +68,8 @@ Oh I'm not goi
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Defiance/Reversal](../../by-pattern/en/hook-defiance-reversal.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Defiance/Reversal](../../../by-pattern/en/hook-defiance-reversal.md) examples
 
 ## Video Info
 

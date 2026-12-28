@@ -99,8 +99,8 @@ we'll see if you have good taste do you prefer 1 beef burger or 1 vegetarian bur
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Challenge/Test](../../by-pattern/en/hook-challenge-test.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Challenge/Test](../../../by-pattern/en/hook-challenge-test.md) examples
 
 ## Video Info
 

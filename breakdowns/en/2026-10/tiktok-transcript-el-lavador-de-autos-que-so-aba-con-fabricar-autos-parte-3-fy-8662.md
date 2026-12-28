@@ -104,8 +104,8 @@ tantos años soñando con esto y llegó la hora todavía despierto mi hijo hoy e
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Dream Fulfillment](../../by-pattern/en/hook-dream-fulfillment.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Dream Fulfillment](../../../by-pattern/en/hook-dream-fulfillment.md) examples
 
 ## Video Info
 

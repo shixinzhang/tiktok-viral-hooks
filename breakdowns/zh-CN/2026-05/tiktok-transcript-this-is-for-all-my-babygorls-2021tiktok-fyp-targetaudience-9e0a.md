@@ -76,8 +76,8 @@ This is for all my baby girls. I see your comments, ladies, and they make me smi
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct address to a specific audience](../../by-pattern/zh-CN/hook-direct-address-to-a-specific-audience.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct address to a specific audience](../../../by-pattern/zh-CN/hook-direct-address-to-a-specific-audience.md) examples
 
 ## Video Info
 

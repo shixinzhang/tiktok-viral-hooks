@@ -88,8 +88,8 @@ Never ignore god, that's what the devil wants. If you omit this divine video, yo
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Fear of consequence](../../by-pattern/zh-CN/hook-fear-of-consequence.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Fear of consequence](../../../by-pattern/zh-CN/hook-fear-of-consequence.md) examples
 
 ## Video Info
 

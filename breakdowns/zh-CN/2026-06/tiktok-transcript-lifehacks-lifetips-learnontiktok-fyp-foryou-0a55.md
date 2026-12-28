@@ -110,8 +110,8 @@ these are practical life hacks you've probably never seen before especially No. 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity Gap with Specific Promise](../../by-pattern/zh-CN/hook-curiosity-gap-with-specific-promise.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity Gap with Specific Promise](../../../by-pattern/zh-CN/hook-curiosity-gap-with-specific-promise.md) examples
 
 ## Video Info
 

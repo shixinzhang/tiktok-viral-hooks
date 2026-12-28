@@ -73,8 +73,8 @@ Yo, I love, I remember when, yo, let's do it Remember w
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Nostalgic callback](../../by-pattern/en/hook-nostalgic-callback.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Nostalgic callback](../../../by-pattern/en/hook-nostalgic-callback.md) examples
 
 ## Video Info
 

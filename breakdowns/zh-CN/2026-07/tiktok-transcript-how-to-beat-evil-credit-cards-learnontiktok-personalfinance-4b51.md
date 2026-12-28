@@ -87,8 +87,8 @@ Hey, you got some money I can borrow? Sure, you can have up to $1,000. Cool, I'l
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Unexpected Generosity](../../by-pattern/zh-CN/hook-unexpected-generosity.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Unexpected Generosity](../../../by-pattern/zh-CN/hook-unexpected-generosity.md) examples
 
 ## Video Info
 

@@ -103,8 +103,8 @@ Are we finally moving today? Is it the job in Leki? I am moving. Funky. You are 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Question Hook](../../by-pattern/en/hook-question-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Question Hook](../../../by-pattern/en/hook-question-hook.md) examples
 
 ## Video Info
 

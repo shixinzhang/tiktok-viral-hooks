@@ -83,8 +83,8 @@ Son, today I want to tell you four secrets of a successful married life. First, 
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [List-based curiosity gap](../../by-pattern/zh-CN/hook-list-based-curiosity-gap.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [List-based curiosity gap](../../../by-pattern/zh-CN/hook-list-based-curiosity-gap.md) examples
 
 ## Video Info
 

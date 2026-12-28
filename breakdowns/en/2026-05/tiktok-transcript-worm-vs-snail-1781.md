@@ -91,8 +91,8 @@ I'm sorry. I'm not going
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Subverted Expectation](../../by-pattern/en/hook-subverted-expectation.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Subverted Expectation](../../../by-pattern/en/hook-subverted-expectation.md) examples
 
 ## Video Info
 

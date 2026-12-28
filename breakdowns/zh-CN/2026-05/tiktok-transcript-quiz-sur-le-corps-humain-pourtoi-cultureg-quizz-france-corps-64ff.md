@@ -85,8 +85,8 @@ What causes headaches? Stress Like the video. If you had the right answer, no on
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Challenge with stakes](../../by-pattern/zh-CN/hook-challenge-with-stakes.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Challenge with stakes](../../../by-pattern/zh-CN/hook-challenge-with-stakes.md) examples
 
 ## Video Info
 

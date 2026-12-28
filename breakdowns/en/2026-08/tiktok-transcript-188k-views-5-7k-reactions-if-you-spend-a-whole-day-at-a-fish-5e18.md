@@ -105,8 +105,8 @@ Spend your whole day standing in a fish market and you'll walk out smelling like
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Metaphor/Contrast Hook](../../by-pattern/en/hook-metaphor-contrast-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Metaphor/Contrast Hook](../../../by-pattern/en/hook-metaphor-contrast-hook.md) examples
 
 ## Video Info
 

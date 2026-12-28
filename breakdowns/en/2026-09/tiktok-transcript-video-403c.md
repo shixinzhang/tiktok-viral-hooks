@@ -114,8 +114,8 @@ snowflake. even though i dont have a lot of money i will always be there for you
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Emotional direct address](../../by-pattern/en/hook-emotional-direct-address.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Emotional direct address](../../../by-pattern/en/hook-emotional-direct-address.md) examples
 
 ## Video Info
 

@@ -2,7 +2,7 @@
 
 > 1 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Afghan Regime Releases Anti-Pakistan Song Namak Haram](../../breakdowns/zh-CN/2026-10/tiktok-transcript-hindutva-knight-afghan-regime-has-released-a-song-called-nam-1115.md) — 139.5K views · `entertainment` · 2026-10-31

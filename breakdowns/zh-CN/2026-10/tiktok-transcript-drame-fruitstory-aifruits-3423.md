@@ -137,8 +137,8 @@ here is your peace of the month carottino you worked well thanks boss may God ke
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Problem-Solution Setup](../../by-pattern/zh-CN/hook-problem-solution-setup.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Problem-Solution Setup](../../../by-pattern/zh-CN/hook-problem-solution-setup.md) examples
 
 ## Video Info
 

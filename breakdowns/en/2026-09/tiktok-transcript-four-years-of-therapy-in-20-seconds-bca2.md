@@ -85,8 +85,8 @@ Okay, here's four years of therapy in 20 seconds. Fear shows you what matters. A
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Time Compression Promise](../../by-pattern/en/hook-time-compression-promise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Time Compression Promise](../../../by-pattern/en/hook-time-compression-promise.md) examples
 
 ## Video Info
 

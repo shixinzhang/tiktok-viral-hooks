@@ -65,8 +65,8 @@ Thank you. Thank you. Thank you. I
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Repetitive Gratitude](../../by-pattern/en/hook-repetitive-gratitude.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Repetitive Gratitude](../../../by-pattern/en/hook-repetitive-gratitude.md) examples
 
 ## Video Info
 

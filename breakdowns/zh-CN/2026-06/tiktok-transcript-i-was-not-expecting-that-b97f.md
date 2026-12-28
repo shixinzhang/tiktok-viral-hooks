@@ -100,8 +100,8 @@ cut it in half peel it stretch it and stick it it says you have to wait 30 minut
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Instructional/ASMR-like sequence](../../by-pattern/zh-CN/hook-instructional-asmr-like-sequence.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Instructional/ASMR-like sequence](../../../by-pattern/zh-CN/hook-instructional-asmr-like-sequence.md) examples
 
 ## Video Info
 

@@ -77,8 +77,8 @@ O
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Single-word exclamation](../../by-pattern/zh-CN/hook-single-word-exclamation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Single-word exclamation](../../../by-pattern/zh-CN/hook-single-word-exclamation.md) examples
 
 ## Video Info
 

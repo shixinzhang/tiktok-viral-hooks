@@ -96,8 +96,8 @@ There is a kind of building a TikTok channel that doesn't need a script, you don
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Contrarian opener](../../by-pattern/en/hook-contrarian-opener.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Contrarian opener](../../../by-pattern/en/hook-contrarian-opener.md) examples
 
 ## Video Info
 

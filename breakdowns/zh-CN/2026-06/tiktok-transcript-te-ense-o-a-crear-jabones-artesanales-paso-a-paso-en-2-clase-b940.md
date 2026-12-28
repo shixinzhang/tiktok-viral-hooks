@@ -101,8 +101,8 @@ See how my 59-year-old grandfather creates beautiful soaps that his customers ha
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity Gap with Specific Age](../../by-pattern/zh-CN/hook-curiosity-gap-with-specific-age.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity Gap with Specific Age](../../../by-pattern/zh-CN/hook-curiosity-gap-with-specific-age.md) examples
 
 ## Video Info
 

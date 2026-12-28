@@ -96,8 +96,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Breaking news + escalating chaos](../../by-pattern/zh-CN/hook-breaking-news-escalating-chaos.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Breaking news + escalating chaos](../../../by-pattern/zh-CN/hook-breaking-news-escalating-chaos.md) examples
 
 ## Video Info
 

@@ -73,8 +73,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Shock + Challenge](../../by-pattern/en/hook-shock-challenge.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Shock + Challenge](../../../by-pattern/en/hook-shock-challenge.md) examples
 
 ## Video Info
 

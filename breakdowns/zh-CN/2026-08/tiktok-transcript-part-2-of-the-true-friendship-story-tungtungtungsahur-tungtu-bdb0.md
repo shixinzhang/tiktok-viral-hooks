@@ -118,8 +118,8 @@ Can I quickly go to TTT and tell him the good news? Yes. Tell him he is fired. H
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Unexpected twist](../../by-pattern/zh-CN/hook-unexpected-twist.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Unexpected twist](../../../by-pattern/zh-CN/hook-unexpected-twist.md) examples
 
 ## Video Info
 

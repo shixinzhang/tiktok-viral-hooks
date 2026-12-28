@@ -112,8 +112,8 @@ estas son las propuestas de Abelardo de la Espriella para gobernar a Colombia pr
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [List of bold proposals](../../by-pattern/en/hook-list-of-bold-proposals.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [List of bold proposals](../../../by-pattern/en/hook-list-of-bold-proposals.md) examples
 
 ## Video Info
 

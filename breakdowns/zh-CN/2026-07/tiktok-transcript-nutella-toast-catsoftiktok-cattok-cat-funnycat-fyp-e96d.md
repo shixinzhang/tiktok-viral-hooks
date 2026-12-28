@@ -63,8 +63,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct request](../../by-pattern/zh-CN/hook-direct-request.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct request](../../../by-pattern/zh-CN/hook-direct-request.md) examples
 
 ## Video Info
 

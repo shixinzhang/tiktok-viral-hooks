@@ -81,8 +81,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [contrast](../../by-pattern/en/hook-contrast.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [contrast](../../../by-pattern/en/hook-contrast.md) examples
 
 ## Video Info
 

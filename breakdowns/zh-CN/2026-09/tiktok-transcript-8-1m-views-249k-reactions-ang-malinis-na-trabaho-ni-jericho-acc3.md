@@ -103,8 +103,8 @@ Sir, kailangan niyo po ba ng shoeshine? Hayaan mo na, Mr. Villanueva. Baka limos
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Immediate Conflict & Misjudgment](../../by-pattern/zh-CN/hook-immediate-conflict-misjudgment.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Immediate Conflict & Misjudgment](../../../by-pattern/zh-CN/hook-immediate-conflict-misjudgment.md) examples
 
 ## Video Info
 

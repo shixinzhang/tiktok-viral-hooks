@@ -97,8 +97,8 @@ you have 15/2 for God and you have them please send this verse to the Bible to 1
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct challenge + call to action](../../by-pattern/zh-CN/hook-direct-challenge-call-to-action.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct challenge + call to action](../../../by-pattern/zh-CN/hook-direct-challenge-call-to-action.md) examples
 
 ## Video Info
 

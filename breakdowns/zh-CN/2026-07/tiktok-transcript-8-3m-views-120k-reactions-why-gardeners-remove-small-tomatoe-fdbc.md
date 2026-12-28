@@ -85,8 +85,8 @@ Mmm, this one looks good, plump and full. This one's not bad either. Still about
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Sensory Appreciation](../../by-pattern/zh-CN/hook-sensory-appreciation.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Sensory Appreciation](../../../by-pattern/zh-CN/hook-sensory-appreciation.md) examples
 
 ## Video Info
 

@@ -76,8 +76,8 @@ Mus
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Audio-only hook](../../by-pattern/en/hook-audio-only-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Audio-only hook](../../../by-pattern/en/hook-audio-only-hook.md) examples
 
 ## Video Info
 

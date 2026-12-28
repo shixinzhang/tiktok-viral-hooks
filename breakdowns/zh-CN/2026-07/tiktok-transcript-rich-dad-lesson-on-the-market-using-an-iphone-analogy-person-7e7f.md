@@ -87,8 +87,8 @@ I'm gonna give you this iPhone 13, but I want it back in a year, okay? Random, b
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Curiosity Gap](../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Curiosity Gap](../../../by-pattern/zh-CN/hook-curiosity-gap.md) examples
 
 ## Video Info
 

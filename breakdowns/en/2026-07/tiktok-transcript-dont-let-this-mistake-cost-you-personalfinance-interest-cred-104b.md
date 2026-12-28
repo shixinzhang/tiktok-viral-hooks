@@ -100,8 +100,8 @@ can I borrow $100 I'll pay you back in a month wait can I also get that too sure
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Hypothetical scenario with immediate stakes](../../by-pattern/en/hook-hypothetical-scenario-with-immediate-stakes.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Hypothetical scenario with immediate stakes](../../../by-pattern/en/hook-hypothetical-scenario-with-immediate-stakes.md) examples
 
 ## Video Info
 

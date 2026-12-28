@@ -96,8 +96,8 @@ Many people don't know the correct way to fold clothes. Let's see how many you k
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Challenge/Knowledge Gap](../../by-pattern/en/hook-challenge-knowledge-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Challenge/Knowledge Gap](../../../by-pattern/en/hook-challenge-knowledge-gap.md) examples
 
 ## Video Info
 

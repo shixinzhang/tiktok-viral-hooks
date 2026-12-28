@@ -98,8 +98,8 @@ I believe Islam is the Antichrist. According to the Hadiths, Muhammad was visite
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Shocking Claim](../../by-pattern/zh-CN/hook-shocking-claim.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Shocking Claim](../../../by-pattern/zh-CN/hook-shocking-claim.md) examples
 
 ## Video Info
 

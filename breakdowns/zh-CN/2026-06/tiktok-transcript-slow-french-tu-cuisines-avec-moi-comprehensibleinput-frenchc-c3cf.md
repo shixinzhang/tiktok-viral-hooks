@@ -88,8 +88,8 @@ Today you cook with me. I am in the kitchen and I will prepare food for myself a
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Invitation to participate](../../by-pattern/zh-CN/hook-invitation-to-participate.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Invitation to participate](../../../by-pattern/zh-CN/hook-invitation-to-participate.md) examples
 
 ## Video Info
 

@@ -89,8 +89,8 @@ and lastly I vow that when death does choose to take my hand I will hold you wit
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [conditional promise](../../by-pattern/en/hook-conditional-promise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [conditional promise](../../../by-pattern/en/hook-conditional-promise.md) examples
 
 ## Video Info
 

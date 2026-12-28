@@ -66,8 +66,8 @@ This is t
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Mystery/Cliffhanger](../../by-pattern/zh-CN/hook-mystery-cliffhanger.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Mystery/Cliffhanger](../../../by-pattern/zh-CN/hook-mystery-cliffhanger.md) examples
 
 ## Video Info
 

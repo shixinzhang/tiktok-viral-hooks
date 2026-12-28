@@ -91,8 +91,8 @@ we'll see if you're smart do you prefer nuggets or cookies drink vegetables or d
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Challenge + Binary Choice](../../by-pattern/zh-CN/hook-challenge-binary-choice.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Challenge + Binary Choice](../../../by-pattern/zh-CN/hook-challenge-binary-choice.md) examples
 
 ## Video Info
 

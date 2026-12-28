@@ -91,8 +91,8 @@ If you always feel like money is never enough, earning as much as you spend, tod
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [Problem-Agitate-Solution](../../by-pattern/en/hook-problem-agitate-solution.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [Problem-Agitate-Solution](../../../by-pattern/en/hook-problem-agitate-solution.md) examples
 
 ## Video Info
 

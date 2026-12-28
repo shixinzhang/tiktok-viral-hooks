@@ -116,8 +116,8 @@ Steaming girl took the ink painting she bought for 1 5 million to curry favor wi
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Conflict setup with high stakes](../../by-pattern/en/hook-conflict-setup-with-high-stakes.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Conflict setup with high stakes](../../../by-pattern/en/hook-conflict-setup-with-high-stakes.md) examples
 
 ## Video Info
 

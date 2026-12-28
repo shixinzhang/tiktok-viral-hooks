@@ -109,8 +109,8 @@ Do you know why the rich dropped out of school? Because the school does not form
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Rhetorical question + contrarian statement](../../by-pattern/zh-CN/hook-rhetorical-question-contrarian-statement.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Rhetorical question + contrarian statement](../../../by-pattern/zh-CN/hook-rhetorical-question-contrarian-statement.md) examples
 
 ## Video Info
 

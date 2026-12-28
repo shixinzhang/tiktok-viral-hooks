@@ -99,8 +99,8 @@ these events testify to a deep malaise it's a crisis of meaning 1 benchmark cris
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem Declaration](../../by-pattern/en/hook-problem-declaration.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem Declaration](../../../by-pattern/en/hook-problem-declaration.md) examples
 
 ## Video Info
 

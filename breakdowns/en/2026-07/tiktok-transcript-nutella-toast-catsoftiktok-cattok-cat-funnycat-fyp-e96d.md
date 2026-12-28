@@ -63,8 +63,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct request](../../by-pattern/en/hook-direct-request.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct request](../../../by-pattern/en/hook-direct-request.md) examples
 
 ## Video Info
 

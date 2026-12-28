@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Authority + Consequence](../../by-pattern/en/hook-authority-consequence.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Authority + Consequence](../../../by-pattern/en/hook-authority-consequence.md) examples
 
 ## Video Info
 

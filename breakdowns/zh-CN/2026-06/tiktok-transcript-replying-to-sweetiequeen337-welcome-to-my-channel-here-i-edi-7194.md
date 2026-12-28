@@ -135,8 +135,8 @@ Suddenly mom twist His paws throat the girl. He grabbed it and hit it with a sto
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Immediate conflict](../../by-pattern/zh-CN/hook-immediate-conflict.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Immediate conflict](../../../by-pattern/zh-CN/hook-immediate-conflict.md) examples
 
 ## Video Info
 

@@ -116,8 +116,8 @@ Did you know that in France, in the region of, there is an old bridge, nicknamed
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Mystery/Curiosity Gap](../../by-pattern/zh-CN/hook-mystery-curiosity-gap.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Mystery/Curiosity Gap](../../../by-pattern/zh-CN/hook-mystery-curiosity-gap.md) examples
 
 ## Video Info
 

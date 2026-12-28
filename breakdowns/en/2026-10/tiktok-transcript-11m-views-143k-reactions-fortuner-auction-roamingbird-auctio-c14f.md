@@ -80,8 +80,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Contrast Hook: 'Others do X, but I do Y'](../../by-pattern/en/hook-contrast-hook-others-do-x-but-i-do-y.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Contrast Hook: 'Others do X, but I do Y'](../../../by-pattern/en/hook-contrast-hook-others-do-x-but-i-do-y.md) examples
 
 ## Video Info
 

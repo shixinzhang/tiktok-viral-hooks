@@ -86,8 +86,8 @@ Unexpectedly There is such a thing Water vapor that can squeeze fruit into juice
 
 ## Browse More
 
-- All [food](../../by-niche/zh-CN/food.md) breakdowns
-- All [Unexpected twist](../../by-pattern/zh-CN/hook-unexpected-twist.md) examples
+- All [food](../../../by-niche/zh-CN/food.md) breakdowns
+- All [Unexpected twist](../../../by-pattern/zh-CN/hook-unexpected-twist.md) examples
 
 ## Video Info
 

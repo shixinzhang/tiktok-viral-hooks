@@ -83,8 +83,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Confusing opener](../../by-pattern/zh-CN/hook-confusing-opener.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Confusing opener](../../../by-pattern/zh-CN/hook-confusing-opener.md) examples
 
 ## Video Info
 

@@ -29,6 +29,9 @@ jobs:
       - name: Update indexes
         run: python _scripts/update_indexes.py
 
+      - name: Check navigation before publishing
+        run: python -m unittest discover -s _scripts -p 'test_*.py'
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"

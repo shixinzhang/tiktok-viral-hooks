@@ -77,8 +77,8 @@
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Conditional promise](../../by-pattern/en/hook-conditional-promise.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Conditional promise](../../../by-pattern/en/hook-conditional-promise.md) examples
 
 ## Video Info
 

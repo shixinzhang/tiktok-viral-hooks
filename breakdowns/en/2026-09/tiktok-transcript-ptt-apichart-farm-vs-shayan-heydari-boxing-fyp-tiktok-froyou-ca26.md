@@ -97,8 +97,8 @@ Oh no! And there's a lot of blood. Oh no! This was a serious Muay Thai clash. PT
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Shock and Awe](../../by-pattern/en/hook-shock-and-awe.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Shock and Awe](../../../by-pattern/en/hook-shock-and-awe.md) examples
 
 ## Video Info
 

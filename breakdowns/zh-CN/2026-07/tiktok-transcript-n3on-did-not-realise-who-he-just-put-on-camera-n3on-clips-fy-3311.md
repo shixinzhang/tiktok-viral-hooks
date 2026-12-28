@@ -78,8 +78,8 @@ Hello. How you guys doing? Hey, nice to meet you. Nice to meet you. No camera. I
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Unexpected response](../../by-pattern/zh-CN/hook-unexpected-response.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Unexpected response](../../../by-pattern/zh-CN/hook-unexpected-response.md) examples
 
 ## Video Info
 

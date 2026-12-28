@@ -107,8 +107,8 @@ Nah, nah, nah. I finally found the damn culprit draining my battery. My stupid m
 
 ## Browse More
 
-- All [tech](../../by-niche/en/tech.md) breakdowns
-- All [Frustration Resolution](../../by-pattern/en/hook-frustration-resolution.md) examples
+- All [tech](../../../by-niche/en/tech.md) breakdowns
+- All [Frustration Resolution](../../../by-pattern/en/hook-frustration-resolution.md) examples
 
 ## Video Info
 

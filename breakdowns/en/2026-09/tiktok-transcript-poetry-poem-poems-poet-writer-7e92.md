@@ -90,8 +90,8 @@ After all that, you have to wake up fine the next day, staring at the ceiling. Y
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Consequence Hook](../../by-pattern/en/hook-consequence-hook.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Consequence Hook](../../../by-pattern/en/hook-consequence-hook.md) examples
 
 ## Video Info
 

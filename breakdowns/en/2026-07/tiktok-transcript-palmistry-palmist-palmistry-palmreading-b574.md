@@ -83,8 +83,8 @@ There is a connected diagonal line between the life infra and the wisdom line in
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Reveal a hidden sign](../../by-pattern/en/hook-reveal-a-hidden-sign.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Reveal a hidden sign](../../../by-pattern/en/hook-reveal-a-hidden-sign.md) examples
 
 ## Video Info
 

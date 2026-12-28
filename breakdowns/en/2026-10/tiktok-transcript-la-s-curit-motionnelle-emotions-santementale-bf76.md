@@ -111,8 +111,8 @@ Quand 1 homme touche sa copine uniquement lorsqu'il veut 1 rapport intime, cela 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-Solution Hook](../../by-pattern/en/hook-problem-solution-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-Solution Hook](../../../by-pattern/en/hook-problem-solution-hook.md) examples
 
 ## Video Info
 

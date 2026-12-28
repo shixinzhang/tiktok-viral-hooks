@@ -82,8 +82,8 @@ Your fear of rejection is pure lack of shame. Son of a bitch. You have no sorrow
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Confrontational Reframe](../../by-pattern/en/hook-confrontational-reframe.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Confrontational Reframe](../../../by-pattern/en/hook-confrontational-reframe.md) examples
 
 ## Video Info
 

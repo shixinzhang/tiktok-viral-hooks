@@ -64,8 +64,8 @@ s
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [One-word teaser](../../by-pattern/en/hook-one-word-teaser.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [One-word teaser](../../../by-pattern/en/hook-one-word-teaser.md) examples
 
 ## Video Info
 

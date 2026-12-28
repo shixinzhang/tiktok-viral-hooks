@@ -2,7 +2,7 @@
 
 > 3 viral TikTok videos that use this hook pattern.
 
-[← Back to README](../../README.md).zh-CN.md
+[← 返回中文首页](../../README.zh-CN.md)
 
 
 - [Wait Until 6 PM Lc Waikiki Collaboration](../../breakdowns/zh-CN/2026-07/tiktok-transcript-saat-18-00-bekleyin-lcwaikiki-i-birli-i-ffaf.md) — 29.9M views · `other` · 2026-07-16

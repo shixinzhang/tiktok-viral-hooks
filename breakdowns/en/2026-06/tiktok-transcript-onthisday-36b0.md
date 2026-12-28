@@ -98,8 +98,8 @@ I'm a black woman and I believe that white privilege fucking exists. And the rea
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Controversial Identity Declaration](../../by-pattern/en/hook-controversial-identity-declaration.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Controversial Identity Declaration](../../../by-pattern/en/hook-controversial-identity-declaration.md) examples
 
 ## Video Info
 

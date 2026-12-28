@@ -108,8 +108,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Narrative hook with immediate conflict](../../by-pattern/zh-CN/hook-narrative-hook-with-immediate-conflict.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Narrative hook with immediate conflict](../../../by-pattern/zh-CN/hook-narrative-hook-with-immediate-conflict.md) examples
 
 ## Video Info
 

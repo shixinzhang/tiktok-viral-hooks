@@ -96,8 +96,8 @@ Here's all of algebra in one minute. So first we have A squared times a to the t
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Promise of rapid mastery](../../by-pattern/en/hook-promise-of-rapid-mastery.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Promise of rapid mastery](../../../by-pattern/en/hook-promise-of-rapid-mastery.md) examples
 
 ## Video Info
 

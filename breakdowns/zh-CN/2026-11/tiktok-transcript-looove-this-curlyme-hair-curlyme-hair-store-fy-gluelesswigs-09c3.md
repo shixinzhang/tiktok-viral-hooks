@@ -75,7 +75,7 @@ this is cr
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
 
 ## Video Info
 

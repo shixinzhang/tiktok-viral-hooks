@@ -87,8 +87,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Imminent Danger + Visual Surprise](../../by-pattern/zh-CN/hook-imminent-danger-visual-surprise.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Imminent Danger + Visual Surprise](../../../by-pattern/zh-CN/hook-imminent-danger-visual-surprise.md) examples
 
 ## Video Info
 

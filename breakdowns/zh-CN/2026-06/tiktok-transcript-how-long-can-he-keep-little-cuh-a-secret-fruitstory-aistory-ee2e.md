@@ -96,8 +96,8 @@ I have to hurry. She can't find out I'm black, CUH. I need to get there before s
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Misdirection / Unexpected Reveal](../../by-pattern/zh-CN/hook-misdirection-unexpected-reveal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Misdirection / Unexpected Reveal](../../../by-pattern/zh-CN/hook-misdirection-unexpected-reveal.md) examples
 
 ## Video Info
 

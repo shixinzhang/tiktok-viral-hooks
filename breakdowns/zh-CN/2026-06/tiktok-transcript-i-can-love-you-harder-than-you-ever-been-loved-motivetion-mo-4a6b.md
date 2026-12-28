@@ -83,8 +83,8 @@ The most dangerous thing about me. I can love you harder than anyone ever has. A
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Contrast & Paradox](../../by-pattern/zh-CN/hook-contrast-paradox.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Contrast & Paradox](../../../by-pattern/zh-CN/hook-contrast-paradox.md) examples
 
 ## Video Info
 

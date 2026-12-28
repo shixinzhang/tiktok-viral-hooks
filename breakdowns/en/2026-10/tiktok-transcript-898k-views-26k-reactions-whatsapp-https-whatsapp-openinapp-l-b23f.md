@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Personal Confession + Unmet Need](../../by-pattern/en/hook-personal-confession-unmet-need.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Personal Confession + Unmet Need](../../../by-pattern/en/hook-personal-confession-unmet-need.md) examples
 
 ## Video Info
 

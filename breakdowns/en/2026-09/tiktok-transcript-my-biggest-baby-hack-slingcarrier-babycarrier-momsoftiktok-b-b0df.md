@@ -100,8 +100,8 @@ If your baby starts crying and whining the second you put them down and you end 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Problem-Agitation](../../by-pattern/en/hook-problem-agitation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Problem-Agitation](../../../by-pattern/en/hook-problem-agitation.md) examples
 
 ## Video Info
 

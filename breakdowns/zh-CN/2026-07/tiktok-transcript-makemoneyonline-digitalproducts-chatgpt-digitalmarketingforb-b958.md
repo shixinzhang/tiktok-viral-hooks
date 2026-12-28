@@ -98,8 +98,8 @@ I'm gonna show you how to make money in the next 24 hours using nothing but chat
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Immediate Value Promise](../../by-pattern/zh-CN/hook-immediate-value-promise.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Immediate Value Promise](../../../by-pattern/zh-CN/hook-immediate-value-promise.md) examples
 
 ## Video Info
 

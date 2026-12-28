@@ -79,8 +79,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Exaggerated Self-Praise with Contrast](../../by-pattern/en/hook-exaggerated-self-praise-with-contrast.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Exaggerated Self-Praise with Contrast](../../../by-pattern/en/hook-exaggerated-self-praise-with-contrast.md) examples
 
 ## Video Info
 

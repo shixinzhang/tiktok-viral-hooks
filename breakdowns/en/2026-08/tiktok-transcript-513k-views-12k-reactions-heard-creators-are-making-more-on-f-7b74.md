@@ -93,8 +93,8 @@ Let me tell y'all something. If you create content and you are still sleeping on
 
 ## Browse More
 
-- All [marketing](../../by-niche/en/marketing.md) breakdowns
-- All [Direct address + wake-up call](../../by-pattern/en/hook-direct-address-wake-up-call.md) examples
+- All [marketing](../../../by-niche/en/marketing.md) breakdowns
+- All [Direct address + wake-up call](../../../by-pattern/en/hook-direct-address-wake-up-call.md) examples
 
 ## Video Info
 

@@ -71,8 +71,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Address & Platform Transition](../../by-pattern/en/hook-direct-address-platform-transition.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Address & Platform Transition](../../../by-pattern/en/hook-direct-address-platform-transition.md) examples
 
 ## Video Info
 

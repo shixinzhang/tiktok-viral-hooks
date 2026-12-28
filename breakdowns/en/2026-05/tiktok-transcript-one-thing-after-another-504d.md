@@ -91,8 +91,8 @@ The Ebola outbreak that is happening right now just got declared a global health
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Urgent News Alert](../../by-pattern/en/hook-urgent-news-alert.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Urgent News Alert](../../../by-pattern/en/hook-urgent-news-alert.md) examples
 
 ## Video Info
 

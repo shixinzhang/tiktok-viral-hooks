@@ -103,8 +103,8 @@ Can I ask you a question? Just. Just hypothetical.
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Hypothetical Question](../../by-pattern/en/hook-hypothetical-question.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Hypothetical Question](../../../by-pattern/en/hook-hypothetical-question.md) examples
 
 ## Video Info
 

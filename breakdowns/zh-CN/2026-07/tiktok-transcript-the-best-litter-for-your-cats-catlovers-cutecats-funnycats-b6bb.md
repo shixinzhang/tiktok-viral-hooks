@@ -62,8 +62,8 @@ Thank
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Gratitude](../../by-pattern/zh-CN/hook-direct-gratitude.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Gratitude](../../../by-pattern/zh-CN/hook-direct-gratitude.md) examples
 
 ## Video Info
 

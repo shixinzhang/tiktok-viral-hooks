@@ -62,8 +62,8 @@ I Talk about it. I want you to t
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [absurdist command](../../by-pattern/en/hook-absurdist-command.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [absurdist command](../../../by-pattern/en/hook-absurdist-command.md) examples
 
 ## Video Info
 

@@ -116,8 +116,8 @@ la jeune fille haut assez bas sur la plage sans que sa compagne ne s'en étonne 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Mysterious Action](../../by-pattern/en/hook-mysterious-action.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Mysterious Action](../../../by-pattern/en/hook-mysterious-action.md) examples
 
 ## Video Info
 

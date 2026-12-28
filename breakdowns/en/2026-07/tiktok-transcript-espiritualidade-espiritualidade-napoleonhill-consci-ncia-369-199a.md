@@ -92,8 +92,8 @@ if you act like God is inside you your voice changes your posture changes you st
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Conditional transformation](../../by-pattern/en/hook-conditional-transformation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Conditional transformation](../../../by-pattern/en/hook-conditional-transformation.md) examples
 
 ## Video Info
 

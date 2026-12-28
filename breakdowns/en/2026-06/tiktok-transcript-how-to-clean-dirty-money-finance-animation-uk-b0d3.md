@@ -99,8 +99,8 @@ How do criminals really clean dirty money? Tom has a huge problem. He's just mad
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical question + personal stake](../../by-pattern/en/hook-rhetorical-question-personal-stake.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical question + personal stake](../../../by-pattern/en/hook-rhetorical-question-personal-stake.md) examples
 
 ## Video Info
 

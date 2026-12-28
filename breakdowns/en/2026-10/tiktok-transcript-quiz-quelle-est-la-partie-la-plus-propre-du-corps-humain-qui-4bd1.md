@@ -90,8 +90,8 @@ What is the cleanest part of the human body The eyes No one can answer the last 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Surprising Question with Immediate Answer](../../by-pattern/en/hook-surprising-question-with-immediate-answer.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Surprising Question with Immediate Answer](../../../by-pattern/en/hook-surprising-question-with-immediate-answer.md) examples
 
 ## Video Info
 

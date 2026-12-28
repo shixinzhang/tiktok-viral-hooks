@@ -118,8 +118,8 @@ Hi guys, I guess this is part 2 of women defunct TikTok famous ex lied about and
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Part 2 / Continuation Hook](../../by-pattern/zh-CN/hook-part-2-continuation-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Part 2 / Continuation Hook](../../../by-pattern/zh-CN/hook-part-2-continuation-hook.md) examples
 
 ## Video Info
 

@@ -147,8 +147,8 @@ Arthur Boteng isn't just a name in that photo. Then tell me what he is. He's the
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Mystery Reveal](../../by-pattern/zh-CN/hook-mystery-reveal.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Mystery Reveal](../../../by-pattern/zh-CN/hook-mystery-reveal.md) examples
 
 ## Video Info
 

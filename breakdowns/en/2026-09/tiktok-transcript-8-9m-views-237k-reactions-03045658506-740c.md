@@ -74,8 +74,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Question](../../by-pattern/en/hook-direct-question.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Question](../../../by-pattern/en/hook-direct-question.md) examples
 
 ## Video Info
 

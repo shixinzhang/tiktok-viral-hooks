@@ -90,8 +90,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Value affirmation](../../by-pattern/en/hook-value-affirmation.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Value affirmation](../../../by-pattern/en/hook-value-affirmation.md) examples
 
 ## Video Info
 

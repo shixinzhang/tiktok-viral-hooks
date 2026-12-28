@@ -85,8 +85,8 @@ Don't tell your dreams to everybody around Some people smile, but wanna see you 
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Cautionary advice with contrast](../../by-pattern/en/hook-cautionary-advice-with-contrast.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Cautionary advice with contrast](../../../by-pattern/en/hook-cautionary-advice-with-contrast.md) examples
 
 ## Video Info
 

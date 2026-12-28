@@ -77,8 +77,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Provocative Statement](../../by-pattern/zh-CN/hook-provocative-statement.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Provocative Statement](../../../by-pattern/zh-CN/hook-provocative-statement.md) examples
 
 ## Video Info
 

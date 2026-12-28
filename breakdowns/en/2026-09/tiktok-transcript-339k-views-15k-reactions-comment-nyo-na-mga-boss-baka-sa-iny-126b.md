@@ -82,8 +82,8 @@ Hello sa inyong lahat! Kung lumabas ang video na ito sa iyong feed, swerte ka!
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Address + Luck/Exclusivity](../../by-pattern/en/hook-direct-address-luck-exclusivity.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Address + Luck/Exclusivity](../../../by-pattern/en/hook-direct-address-luck-exclusivity.md) examples
 
 ## Video Info
 

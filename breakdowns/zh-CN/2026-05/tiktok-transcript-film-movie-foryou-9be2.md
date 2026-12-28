@@ -122,8 +122,8 @@ La chica colocó un rastreador gps en la espalda de su novio mientras lo abrazab
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Mystery/Deception Hook](../../by-pattern/zh-CN/hook-mystery-deception-hook.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Mystery/Deception Hook](../../../by-pattern/zh-CN/hook-mystery-deception-hook.md) examples
 
 ## Video Info
 

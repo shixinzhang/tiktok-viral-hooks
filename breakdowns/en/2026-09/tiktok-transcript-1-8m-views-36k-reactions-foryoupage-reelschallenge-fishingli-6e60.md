@@ -88,8 +88,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct benefit + urgency + share incentive](../../by-pattern/en/hook-direct-benefit-urgency-share-incentive.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct benefit + urgency + share incentive](../../../by-pattern/en/hook-direct-benefit-urgency-share-incentive.md) examples
 
 ## Video Info
 

@@ -75,8 +75,8 @@ No boyfriend, no problem. No girlfriend, no problem. But no money, big problem.
 
 ## Browse More
 
-- All [finance](../../by-niche/en/finance.md) breakdowns
-- All [contrast escalation](../../by-pattern/en/hook-contrast-escalation.md) examples
+- All [finance](../../../by-niche/en/finance.md) breakdowns
+- All [contrast escalation](../../../by-pattern/en/hook-contrast-escalation.md) examples
 
 ## Video Info
 

@@ -108,8 +108,8 @@ Eight weird habits that physically upgrade your frequency. 1. Hum for 30 seconds
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Curiosity gap with a numbered list](../../by-pattern/zh-CN/hook-curiosity-gap-with-a-numbered-list.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Curiosity gap with a numbered list](../../../by-pattern/zh-CN/hook-curiosity-gap-with-a-numbered-list.md) examples
 
 ## Video Info
 

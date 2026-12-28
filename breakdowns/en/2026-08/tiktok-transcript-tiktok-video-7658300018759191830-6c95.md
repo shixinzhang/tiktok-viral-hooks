@@ -102,8 +102,8 @@ already Rocío you have 10/2 for God today and you have them please share this B
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Call-to-Action + Scripture](../../by-pattern/en/hook-direct-call-to-action-scripture.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Call-to-Action + Scripture](../../../by-pattern/en/hook-direct-call-to-action-scripture.md) examples
 
 ## Video Info
 

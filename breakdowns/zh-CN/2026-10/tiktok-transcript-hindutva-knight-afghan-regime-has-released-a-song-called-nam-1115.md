@@ -99,8 +99,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Direct accusation with repeated betrayal label](../../by-pattern/zh-CN/hook-direct-accusation-with-repeated-betrayal-label.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Direct accusation with repeated betrayal label](../../../by-pattern/zh-CN/hook-direct-accusation-with-repeated-betrayal-label.md) examples
 
 ## Video Info
 

@@ -138,8 +138,8 @@ Please sit down. Welcome, everyone. I must apologize for dragging you all here s
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Urgency + Apology](../../by-pattern/en/hook-urgency-apology.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Urgency + Apology](../../../by-pattern/en/hook-urgency-apology.md) examples
 
 ## Video Info
 

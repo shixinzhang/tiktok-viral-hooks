@@ -109,8 +109,8 @@ if someone replaces you with someone else let go if someone goes a week without 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [conditional cascade](../../by-pattern/en/hook-conditional-cascade.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [conditional cascade](../../../by-pattern/en/hook-conditional-cascade.md) examples
 
 ## Video Info
 

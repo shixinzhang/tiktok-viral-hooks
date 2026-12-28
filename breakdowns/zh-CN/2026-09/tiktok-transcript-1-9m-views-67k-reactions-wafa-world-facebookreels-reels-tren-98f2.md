@@ -72,8 +72,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Direct Benefit Hook](../../by-pattern/zh-CN/hook-direct-benefit-hook.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Direct Benefit Hook](../../../by-pattern/zh-CN/hook-direct-benefit-hook.md) examples
 
 ## Video Info
 

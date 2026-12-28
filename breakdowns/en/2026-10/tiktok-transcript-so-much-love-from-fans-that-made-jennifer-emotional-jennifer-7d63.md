@@ -79,8 +79,8 @@ So much. Stop crying. Please stop. It is a very big opportunity for me. And I do
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Emotional Direct Address](../../by-pattern/en/hook-emotional-direct-address.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Emotional Direct Address](../../../by-pattern/en/hook-emotional-direct-address.md) examples
 
 ## Video Info
 

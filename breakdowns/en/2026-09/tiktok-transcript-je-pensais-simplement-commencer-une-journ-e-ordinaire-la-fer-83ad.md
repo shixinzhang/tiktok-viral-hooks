@@ -100,8 +100,8 @@ Je pensais simplement commencer 1 journée ordinaire à la ferme, mais ici ce so
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Expectation vs. Reality / Simple Pleasures](../../by-pattern/en/hook-expectation-vs-reality-simple-pleasures.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Expectation vs. Reality / Simple Pleasures](../../../by-pattern/en/hook-expectation-vs-reality-simple-pleasures.md) examples
 
 ## Video Info
 

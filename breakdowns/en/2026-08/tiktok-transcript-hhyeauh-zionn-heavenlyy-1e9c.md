@@ -81,8 +81,8 @@ We're not going to no more parties. We're not going to no more parties, bro. Not
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Repetition for emphasis](../../by-pattern/en/hook-repetition-for-emphasis.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Repetition for emphasis](../../../by-pattern/en/hook-repetition-for-emphasis.md) examples
 
 ## Video Info
 

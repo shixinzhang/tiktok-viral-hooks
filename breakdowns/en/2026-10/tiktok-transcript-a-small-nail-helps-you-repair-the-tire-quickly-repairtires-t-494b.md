@@ -89,8 +89,8 @@ Whoever invented this deserves a raise. Y'all want to see a lifesaver? See that 
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Praise + Question Hook](../../by-pattern/en/hook-praise-question-hook.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Praise + Question Hook](../../../by-pattern/en/hook-praise-question-hook.md) examples
 
 ## Video Info
 

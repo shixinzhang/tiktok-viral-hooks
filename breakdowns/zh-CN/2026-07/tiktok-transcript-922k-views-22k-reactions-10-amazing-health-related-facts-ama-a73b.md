@@ -83,8 +83,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Numbered list teaser](../../by-pattern/zh-CN/hook-numbered-list-teaser.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Numbered list teaser](../../../by-pattern/zh-CN/hook-numbered-list-teaser.md) examples
 
 ## Video Info
 

@@ -91,8 +91,8 @@ This is where you can get unlimited steak and sides non stop for 90 minutes. Eve
 
 ## Browse More
 
-- All [food](../../by-niche/en/food.md) breakdowns
-- All [Scarcity + Abundance](../../by-pattern/en/hook-scarcity-abundance.md) examples
+- All [food](../../../by-niche/en/food.md) breakdowns
+- All [Scarcity + Abundance](../../../by-pattern/en/hook-scarcity-abundance.md) examples
 
 ## Video Info
 

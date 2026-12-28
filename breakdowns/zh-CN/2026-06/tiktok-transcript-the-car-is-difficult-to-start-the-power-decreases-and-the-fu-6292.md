@@ -103,8 +103,8 @@ Can you find the oil dipstick on the engine? Then you can find the small black p
 
 ## Browse More
 
-- All [tech](../../by-niche/zh-CN/tech.md) breakdowns
-- All [Challenge question](../../by-pattern/zh-CN/hook-challenge-question.md) examples
+- All [tech](../../../by-niche/zh-CN/tech.md) breakdowns
+- All [Challenge question](../../../by-pattern/zh-CN/hook-challenge-question.md) examples
 
 ## Video Info
 

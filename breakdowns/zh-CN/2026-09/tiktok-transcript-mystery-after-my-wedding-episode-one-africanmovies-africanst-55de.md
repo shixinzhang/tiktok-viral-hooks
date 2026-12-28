@@ -118,8 +118,8 @@ Madam, I know your parents. That's the only reason I'm telling you this. Telling
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Secret Warning](../../by-pattern/zh-CN/hook-secret-warning.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Secret Warning](../../../by-pattern/zh-CN/hook-secret-warning.md) examples
 
 ## Video Info
 

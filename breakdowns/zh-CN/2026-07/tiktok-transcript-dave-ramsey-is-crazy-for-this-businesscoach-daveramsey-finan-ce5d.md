@@ -80,8 +80,8 @@ Dave Ramsey just lost all credibility with me. I just saw a thing where he was a
 
 ## Browse More
 
-- All [finance](../../by-niche/zh-CN/finance.md) breakdowns
-- All [Authority challenge](../../by-pattern/zh-CN/hook-authority-challenge.md) examples
+- All [finance](../../../by-niche/zh-CN/finance.md) breakdowns
+- All [Authority challenge](../../../by-pattern/zh-CN/hook-authority-challenge.md) examples
 
 ## Video Info
 

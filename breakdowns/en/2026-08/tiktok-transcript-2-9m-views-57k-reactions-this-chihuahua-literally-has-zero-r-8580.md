@@ -79,8 +79,8 @@ Shhh.. Tha
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Whisper + Gratitude](../../by-pattern/en/hook-whisper-gratitude.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Whisper + Gratitude](../../../by-pattern/en/hook-whisper-gratitude.md) examples
 
 ## Video Info
 

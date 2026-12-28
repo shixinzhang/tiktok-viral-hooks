@@ -87,8 +87,8 @@ mindmap
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Curiosity gap with promise of coolness](../../by-pattern/zh-CN/hook-curiosity-gap-with-promise-of-coolness.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Curiosity gap with promise of coolness](../../../by-pattern/zh-CN/hook-curiosity-gap-with-promise-of-coolness.md) examples
 
 ## Video Info
 

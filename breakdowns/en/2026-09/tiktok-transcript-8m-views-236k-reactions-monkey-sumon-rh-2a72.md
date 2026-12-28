@@ -80,8 +80,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Cultural Name-Drop](../../by-pattern/en/hook-cultural-name-drop.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Cultural Name-Drop](../../../by-pattern/en/hook-cultural-name-drop.md) examples
 
 ## Video Info
 

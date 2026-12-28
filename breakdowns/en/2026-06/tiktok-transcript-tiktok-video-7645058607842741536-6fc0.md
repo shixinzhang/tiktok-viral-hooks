@@ -78,8 +78,8 @@ in India before selling their buffalo breeders often take care of their appearan
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Curiosity gap](../../by-pattern/en/hook-curiosity-gap.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Curiosity gap](../../../by-pattern/en/hook-curiosity-gap.md) examples
 
 ## Video Info
 

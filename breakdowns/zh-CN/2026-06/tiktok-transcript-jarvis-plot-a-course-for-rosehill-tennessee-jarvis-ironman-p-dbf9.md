@@ -99,8 +99,8 @@ Okay. Jarvis, are you there? At your service. Fantastic. Can you open up a map o
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Call and response](../../by-pattern/zh-CN/hook-call-and-response.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Call and response](../../../by-pattern/zh-CN/hook-call-and-response.md) examples
 
 ## Video Info
 

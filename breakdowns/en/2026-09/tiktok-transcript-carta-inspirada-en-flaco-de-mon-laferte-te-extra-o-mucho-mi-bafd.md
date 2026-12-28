@@ -141,8 +141,8 @@ to you my I don't know if you've ever read this and if I am sincere I don't thin
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Emotional confession with poetic metaphor](../../by-pattern/en/hook-emotional-confession-with-poetic-metaphor.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Emotional confession with poetic metaphor](../../../by-pattern/en/hook-emotional-confession-with-poetic-metaphor.md) examples
 
 ## Video Info
 

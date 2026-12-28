@@ -93,8 +93,8 @@ People I just got home. I had done my shopping I was getting ready to go out and
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Emotional confession with reluctant disclosure](../../by-pattern/en/hook-emotional-confession-with-reluctant-disclosure.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Emotional confession with reluctant disclosure](../../../by-pattern/en/hook-emotional-confession-with-reluctant-disclosure.md) examples
 
 ## Video Info
 

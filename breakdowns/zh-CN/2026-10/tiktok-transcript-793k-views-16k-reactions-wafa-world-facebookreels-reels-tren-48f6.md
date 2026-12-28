@@ -72,8 +72,8 @@ mindmap
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Sensory Immersion + Time-Stop Promise](../../by-pattern/zh-CN/hook-sensory-immersion-time-stop-promise.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Sensory Immersion + Time-Stop Promise](../../../by-pattern/zh-CN/hook-sensory-immersion-time-stop-promise.md) examples
 
 ## Video Info
 

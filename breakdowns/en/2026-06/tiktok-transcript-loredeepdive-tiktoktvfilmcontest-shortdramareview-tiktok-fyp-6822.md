@@ -130,8 +130,8 @@ Me and my little sister randomly got two systems. One that shrinks things 100 x,
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Choice with consequence](../../by-pattern/en/hook-choice-with-consequence.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Choice with consequence](../../../by-pattern/en/hook-choice-with-consequence.md) examples
 
 ## Video Info
 

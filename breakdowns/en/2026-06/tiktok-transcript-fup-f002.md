@@ -120,8 +120,8 @@ this video should be watched by every girl I am very often written about the bre
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Direct Address + Authority](../../by-pattern/en/hook-direct-address-authority.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Direct Address + Authority](../../../by-pattern/en/hook-direct-address-authority.md) examples
 
 ## Video Info
 

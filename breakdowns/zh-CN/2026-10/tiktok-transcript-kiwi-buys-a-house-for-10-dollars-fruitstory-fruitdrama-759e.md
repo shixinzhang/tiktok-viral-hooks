@@ -106,8 +106,8 @@ $10 for a house? You're seriously selling it for that little? I've tried selling
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [shock value question](../../by-pattern/zh-CN/hook-shock-value-question.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [shock value question](../../../by-pattern/zh-CN/hook-shock-value-question.md) examples
 
 ## Video Info
 

@@ -101,8 +101,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/zh-CN/other.md) breakdowns
-- All [Metaphorical contrast](../../by-pattern/zh-CN/hook-metaphorical-contrast.md) examples
+- All [other](../../../by-niche/zh-CN/other.md) breakdowns
+- All [Metaphorical contrast](../../../by-pattern/zh-CN/hook-metaphorical-contrast.md) examples
 
 ## Video Info
 

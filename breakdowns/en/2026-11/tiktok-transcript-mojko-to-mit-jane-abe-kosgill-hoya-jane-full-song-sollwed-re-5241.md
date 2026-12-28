@@ -85,8 +85,8 @@
 
 ## Browse More
 
-- All [entertainment](../../by-niche/en/entertainment.md) breakdowns
-- All [Emotional confession with musical element](../../by-pattern/en/hook-emotional-confession-with-musical-element.md) examples
+- All [entertainment](../../../by-niche/en/entertainment.md) breakdowns
+- All [Emotional confession with musical element](../../../by-pattern/en/hook-emotional-confession-with-musical-element.md) examples
 
 ## Video Info
 

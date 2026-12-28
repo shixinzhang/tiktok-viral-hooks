@@ -101,8 +101,8 @@ what do you mean oh it's a halfway summer it's a halfway summer y'all what this 
 
 ## Browse More
 
-- All [beauty](../../by-niche/zh-CN/beauty.md) breakdowns
-- All [Surprise Reveal](../../by-pattern/zh-CN/hook-surprise-reveal.md) examples
+- All [beauty](../../../by-niche/zh-CN/beauty.md) breakdowns
+- All [Surprise Reveal](../../../by-pattern/zh-CN/hook-surprise-reveal.md) examples
 
 ## Video Info
 

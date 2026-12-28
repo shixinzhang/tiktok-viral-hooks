@@ -89,8 +89,8 @@
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Rhetorical Question + Praise](../../by-pattern/en/hook-rhetorical-question-praise.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Rhetorical Question + Praise](../../../by-pattern/en/hook-rhetorical-question-praise.md) examples
 
 ## Video Info
 

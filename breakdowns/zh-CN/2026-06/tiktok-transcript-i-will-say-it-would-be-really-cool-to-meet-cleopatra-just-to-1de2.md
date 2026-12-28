@@ -98,8 +98,8 @@ if you could go back in time and have sex with one historical figure who would i
 
 ## Browse More
 
-- All [entertainment](../../by-niche/zh-CN/entertainment.md) breakdowns
-- All [Hypothetical Question](../../by-pattern/zh-CN/hook-hypothetical-question.md) examples
+- All [entertainment](../../../by-niche/zh-CN/entertainment.md) breakdowns
+- All [Hypothetical Question](../../../by-pattern/zh-CN/hook-hypothetical-question.md) examples
 
 ## Video Info
 

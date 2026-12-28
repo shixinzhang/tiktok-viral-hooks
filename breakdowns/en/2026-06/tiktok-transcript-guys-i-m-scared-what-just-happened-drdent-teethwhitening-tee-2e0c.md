@@ -102,8 +102,8 @@ They said to cut it in half, stretch it like this, and then just put it on. I'm 
 
 ## Browse More
 
-- All [beauty](../../by-niche/en/beauty.md) breakdowns
-- All [Instructional curiosity](../../by-pattern/en/hook-instructional-curiosity.md) examples
+- All [beauty](../../../by-niche/en/beauty.md) breakdowns
+- All [Instructional curiosity](../../../by-pattern/en/hook-instructional-curiosity.md) examples
 
 ## Video Info
 

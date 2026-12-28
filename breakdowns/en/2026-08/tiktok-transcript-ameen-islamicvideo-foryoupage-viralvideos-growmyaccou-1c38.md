@@ -80,8 +80,8 @@ Or may God remove my troubles from my house. Or maybe God is calling me home. Or
 
 ## Browse More
 
-- All [other](../../by-niche/en/other.md) breakdowns
-- All [Repetitive prayer with escalating emotional stakes](../../by-pattern/en/hook-repetitive-prayer-with-escalating-emotional-stakes.md) examples
+- All [other](../../../by-niche/en/other.md) breakdowns
+- All [Repetitive prayer with escalating emotional stakes](../../../by-pattern/en/hook-repetitive-prayer-with-escalating-emotional-stakes.md) examples
 
 ## Video Info
 
