@@ -30,7 +30,7 @@ Most "TikTok tips" lists show you *what* worked. Each breakdown here shows you *
 - **A visual map of the whole script** — Mermaid mind map, renders natively on GitHub
 - **First 60% of the transcript** — read fast, then dive into the [full version](https://toktranscript.com/) if you want it
 
-Want to tear down your own viral candidate? [Paste a TikTok URL into TokTranscript](https://toktranscript.com/?utm_source=github&utm_medium=readme&utm_campaign=hero_cta) and get this same teardown in 30 seconds — free.
+Want to tear down your own viral candidate? [Paste a TikTok URL into TokTranscript](https://toktranscript.com/?utm_source=github&utm_medium=readme&utm_campaign=hero_cta) and get this same teardown in 30 seconds — free. Need audio or cross-platform scripts? Try [TikTok to MP3](https://toktranscript.com/tiktok-to-mp3?utm_source=github&utm_medium=readme&utm_campaign=hero_cta), [Instagram Transcript](https://toktranscript.com/instagram-transcript?utm_source=github&utm_medium=readme&utm_campaign=hero_cta), or [YouTube to MP3](https://toktranscript.com/youtube-to-mp3?utm_source=github&utm_medium=readme&utm_campaign=hero_cta).
 
 ## Browse breakdowns
 
