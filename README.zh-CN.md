@@ -18,7 +18,7 @@
 <br clear="left" />
 <!-- AUTO_GENERATED_FEATURED_END -->
 
-**[在浏览器里检查开场 3 秒的字幕](https://shixinzhang.github.io/tiktok-viral-hooks/)** · 粘贴 SRT，拖动时间线查看哪些字幕跨过剪切点。文件只在本机处理。[Python 脚本和示例](./tools/README.md)
+**[在浏览器里检查开场 3 秒的字幕](https://shixinzhang.github.io/tiktok-viral-hooks/)** · 粘贴 SRT，拖动时间线查看哪些字幕跨过剪切点。[繁體中文版](https://shixinzhang.github.io/tiktok-viral-hooks/zh-tw/) · 文件只在本机处理。[Python 脚本和示例](./tools/README.md)
 
 ## 你能拿到什么
 

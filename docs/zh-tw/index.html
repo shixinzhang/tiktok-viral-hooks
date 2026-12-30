@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SRT 字幕時間軸檢查器｜TikTok 短影音開場 3 秒</title>
+<meta name="description" content="貼上 SRT 字幕或開啟本機檔案，檢查 TikTok 短影音第一句字幕何時出現、哪幾句跨過剪接點。可在 1 至 6 秒之間調整開場長度，字幕留在你的裝置上。">
+<link rel="canonical" href="https://shixinzhang.github.io/tiktok-viral-hooks/zh-tw/">
+<link rel="alternate" hreflang="en" href="https://shixinzhang.github.io/tiktok-viral-hooks/">
+<link rel="alternate" hreflang="zh-Hant" href="https://shixinzhang.github.io/tiktok-viral-hooks/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://shixinzhang.github.io/tiktok-viral-hooks/">
+<link rel="stylesheet" href="../screen.css?v=2">
+<script type="module" src="../screen.js?v=2"></script>
+</head>
+<body>
+<header><strong><i aria-hidden="true">❚❚</i> TikTok Viral Hooks</strong>
+<nav><a href="../" lang="en" hreflang="en">English</a>
+<a href="https://github.com/shixinzhang/tiktok-viral-hooks/tree/main/tools">原始碼與 Python 版 ↗</a></nav></header>
+<main>
+<h1>開場 <em id="duration">3 秒</em>，<br>觀眾看得到哪幾句字幕？</h1>
+<p>拖曳剪接點，檢查第一句字幕出現的時間，以及哪些字幕會延續到下一個鏡頭。</p>
+<section class="deck" aria-label="SRT 字幕時間軸檢查器">
+<div class="input">
+<div class="line"><label for="srt">SRT 字幕</label><button id="load">載入範例</button></div>
+<textarea id="srt" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="在這裡貼上 SRT 字幕" aria-describedby="note">1
+00:00:00,400 --> 00:00:01,600
+聽到回音了嗎？
+
+2
+00:00:01,600 --> 00:00:04,200
+掛一條毛巾，回音就變小了。
+
+3
+00:00:04,200 --> 00:00:06,000
+再聽一次。</textarea>
+<div class="line"><button id="choose">開啟 .srt 檔案</button><button id="clear">清除</button></div>
+<input type="file" id="file" hidden accept=".srt,application/x-subrip,text/plain">
+<p id="note">UTF-8 編碼，最大 2 MB。字幕只在這台裝置上處理。</p>
+</div>
+<div class="monitor">
+<div class="line"><label for="cut">開場時間軸</label><output id="time" for="cut">3.0 s</output></div>
+<div class="scale" aria-hidden="true"><span>0s</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6s</span></div>
+<input id="cut" type="range" min="1" max="6" step=".1" value="3">
+<div id="timeline"></div>
+<div id="summary" role="status"></div>
+<noscript>請啟用 JavaScript，或使用上方連結中的 Python 版。</noscript>
+</div>
+</section>
+<section class="notes">
+<div><h2>試試看，把剪接點移到 4.2 秒</h2>
+<p>範例的第二句從 1.6 秒顯示到 4.2 秒。在第 3 秒剪接，斜線區段代表字幕還會多留 1.2 秒。把剪接點移到 4.2 秒，第二句剛好結束，第三句歸到下一個鏡頭。要確認實際說話的時間，請再聽一次原音。</p></div>
+<div><h2>只有 TikTok 影片連結？</h2>
+<p>如果你有權使用這支公開影片，可以用 <a href="https://toktranscript.com/?ui_lang=zh-TW&amp;utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_window_zh_tw">TokTranscript 產生字幕</a>，匯出 SRT 檔後再回來檢查時間軸。這兩個工具由同一位開發者維護。</p></div>
+</section>
+</main>
+</body></html>

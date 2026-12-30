@@ -33,3 +33,29 @@ test('malformed timing, empty cues and missing separators are rejected', () => {
   }
   assert.deepEqual(parseSrt(' '), [])
 })
+
+test('Traditional Chinese example assigns an exact cut to the following scene', () => {
+  const html = readFileSync('docs/zh-tw/index.html', 'utf8')
+  const cues = parseSrt(html.match(/<textarea[^>]*>([\s\S]*?)<\/textarea>/)[1])
+  const first = opening(cues, 3000)
+  assert.equal(first.gap, 400)
+  assert.equal(first.crossing, 1)
+  assert.equal(first.hits[1].end - 3000, 1200)
+  assert.equal(opening(cues, 4200).crossing, 0)
+  assert.equal(opening(cues, 4200).hits.length, 2)
+  assert.equal(opening(cues, 4201).hits.length, 3)
+  assert.throws(() => parseSrt(sample.trim() + '\n\ninvalid'), error => error.block === 4)
+})
+test('both pages advertise the same translations and use the shared checker', () => {
+  const base = 'https://shixinzhang.github.io/tiktok-viral-hooks/'
+  for (const path of ['', 'zh-tw/']) {
+    const html = readFileSync('docs/' + path + 'index.html', 'utf8')
+    assert.ok(html.includes('rel="canonical" href="' + base + path + '"'))
+    for (const lang of ['en','zh-Hant','x-default']) {
+      const url = base + (lang === 'zh-Hant' ? 'zh-tw/' : '')
+      assert.ok(html.includes('rel="alternate" hreflang="' + lang + '" href="' + url + '"'))
+    }
+    assert.match(html, /type="module" src="(?:\.\.\/)?screen\.js/)
+    assert.ok(html.includes('utm_campaign=hook_window_' + (path ? 'zh_tw' : 'browser')))
+  }
+})

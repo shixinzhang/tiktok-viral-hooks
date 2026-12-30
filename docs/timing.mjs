@@ -15,7 +15,9 @@ export function parseSrt(text) {
     const caption = lines.join(' ').trim()
     if (times.length !== 2 || !(start < end) || !Number.isSafeInteger(end) ||
         !caption || caption.includes('-->')) {
-      throw new Error('Check block ' + (i + 1) + '. Use increasing SRT times, caption text and a blank line between blocks.')
+      const error = new Error('Check block ' + (i + 1) + '. Use increasing SRT times, caption text and a blank line between blocks.')
+      error.block = i + 1
+      throw error
     }
     return {start, end, caption}
   }).sort((a, b) => a.start - b.start)

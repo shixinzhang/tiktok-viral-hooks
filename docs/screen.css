@@ -44,3 +44,14 @@ h2{font-size:19px;margin:0}
   h1{margin:30px 0 8px}main>p{font-size:16px}
   .stamp{font-size:12px}
 }
+
+header nav{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:6px 20px}
+:lang(zh-Hant) h1{font:600 clamp(29px,4.8vw,64px)/1.26 system-ui,sans-serif;letter-spacing:-.035em;text-wrap:balance}
+:lang(zh-Hant) h1 em{font-style:normal}
+:lang(zh-Hant) .caption{font:500 21px/1.5 system-ui,sans-serif}
+:lang(zh-Hant) .notes p{line-height:1.8}
+@media(max-width:560px){
+ header{flex-wrap:wrap}
+ header nav{justify-content:space-between;width:100%}
+ .line{flex-wrap:wrap;gap:4px 12px}
+}

@@ -1,4 +1,6 @@
-import {parseSrt, opening} from './timing.mjs'
+import {parseSrt, opening} from './timing.mjs?v=2'
+
+const zh = document.documentElement.lang === 'zh-Hant'
 
 const get = id => document.getElementById(id)
 const area = get('srt'), file = get('file'), cut = get('cut')
@@ -15,14 +17,14 @@ function node(tag, content, className) {
 
 function render() {
   const limit = Math.round(cut.valueAsNumber * 1000)
-  get('duration').textContent = cut.value + (limit === 1000 ? ' second' : ' seconds')
+  get('duration').textContent = zh ? cut.value + ' 秒' : cut.value + (limit === 1000 ? ' second' : ' seconds')
   get('time').textContent = cut.valueAsNumber.toFixed(1) + ' s'
   cut.setAttribute('aria-valuetext', get('duration').textContent)
   const chart = get('timeline'), summary = get('summary')
   chart.replaceChildren()
   summary.classList.toggle('error', Boolean(error))
   if (!cues.length) {
-    summary.textContent = error || 'Open a file, paste captions or use the sample.'
+    summary.textContent = error || (zh ? '請開啟檔案、貼上字幕或載入範例。' : 'Open a file, paste captions or use the sample.')
     return
   }
   const {hits, gap, crossing} = opening(cues, limit)
@@ -42,7 +44,14 @@ function render() {
     marker.style.left = percent(limit)
     track.append(marker)
     chart.append(track, node('div', stamp(start) + ' – ' + stamp(end) + ' s' +
-      (end > limit ? '   /   crosses cut' : ''), 'stamp'), node('div', caption, 'caption'))
+      (end > limit ? (zh ? '   /   跨過剪接點' : '   /   crosses cut') : ''), 'stamp'), node('div', caption, 'caption'))
+  }
+  if (zh) {
+    summary.textContent = hits.length
+      ? `第一句從 ${stamp(gap)} 秒開始。開場有 ${hits.length} 段字幕，其中 ${crossing} 段跨過剪接點。` +
+        (hits.length > 15 ? '僅顯示前 15 段。' : '')
+      : `剪接點前沒有字幕。第一句從 ${stamp(cues[0].start)} 秒開始。`
+    return
   }
   summary.textContent = hits.length
     ? 'First caption at ' + stamp(gap) + ' s · ' + hits.length +
@@ -58,7 +67,11 @@ function update(message = '') {
   cues = []
   if (!error) {
     try { cues = parseSrt(area.value) }
-    catch (e) { error = e.message }
+    catch (e) {
+      error = zh && e.block
+        ? `請檢查第 ${e.block} 段。結束時間須晚於開始時間，每段須有字幕文字，段落之間請留一行空白。`
+        : e.message
+    }
   }
   area.setAttribute('aria-invalid', String(Boolean(error)))
   render()
@@ -73,14 +86,14 @@ file.onchange = async () => {
   if (!selected) return
   file.value = ''
   const current = ++revision
-  if (selected.size > 2000000) return update('Choose a subtitle file under 2 MB.')
+  if (selected.size > 2000000) return update(zh ? '請選擇不超過 2 MB 的字幕檔。' : 'Choose a subtitle file under 2 MB.')
   try {
     const text = new TextDecoder('utf-8', {fatal: true}).decode(await selected.arrayBuffer())
     if (current !== revision) return
     area.value = text
-    update(text.trim() ? '' : 'This file is empty.')
+    update(text.trim() ? '' : (zh ? '檔案裡沒有字幕。' : 'This file is empty.'))
   } catch {
-    if (current === revision) update('Could not read the file. Save it as UTF-8 and try again.')
+    if (current === revision) update(zh ? '無法讀取字幕檔。請另存為 UTF-8 再試一次。' : 'Could not read the file. Save it as UTF-8 and try again.')
   }
 }
 update()
