@@ -1,0 +1,30 @@
+{% set zh = lang == 'zh-CN' %}
+{% set home = 'https://toktranscript.com/zh' if zh else 'https://toktranscript.com/' %}
+{% macro campaign(name) -%}
+?utm_source=github&utm_medium=breakdown&utm_campaign={{ name }}&utm_content={{ lang }}
+{%- endmacro %}
+
+{% macro transcript(excerpt) -%}
+{% set empty = excerpt.strip() == '_(transcript not available)_' -%}
+{% if zh -%}
+## 视频文稿 · [{{ tool_anchor_attribution }}]({{ home }}{{ campaign('tool_attribution') }})
+
+> 📝 {% if empty %}本页暂无文稿预览。{% else %}下方显示自动生成文稿的前 60%。{% endif %}想提取其他视频的文稿？[在中文版粘贴 TikTok 链接，30 秒免费转写 →]({{ home }}{{ campaign('transcript_cta') }})
+{%- else -%}
+## Video transcript · [{{ tool_anchor_attribution }}]({{ home }}{{ campaign('tool_attribution') }})
+
+> 📝 {% if empty %}No transcript preview is available here.{% else %}This preview shows the first 60% of the auto-generated transcript.{% endif %} Want to transcribe any TikTok in 30 seconds and get the full version? [Try TokTranscript free →]({{ home }}{{ campaign('transcript_cta') }})
+{%- endif %}
+
+{{ excerpt }}
+
+*[{{ ('查看视频详情' if zh else 'View video details') if empty else ('阅读这条视频的完整原文' if zh else 'Read the full transcript on TokTranscript') }} →](https://toktranscript.com/plaza/{{ slug }}{{ campaign('transcript_full') }})*
+{%- endmacro %}
+
+{% macro credit(date) -%}
+| Generated | {{ date }} by [TokTranscript]({{ home }}{{ campaign('video_info') }}) |
+{%- endmacro %}
+
+{% macro footer() -%}
+*{{ '想分析自己的视频？打开英文版爆款拆解工具' if zh else 'Want to analyze your own TikToks like this?' }} [{{ tool_anchor_footer }} →](https://toktranscript.com/viral-breakdown{{ campaign('footer_cta') }})*
+{%- endmacro %}
