@@ -1,4 +1,4 @@
-import {parseSrt, opening} from './timing.mjs?v=2'
+import {parseSrt, opening} from './timing.mjs?v=3'
 
 const zh = document.documentElement.lang === 'zh-Hant'
 
@@ -79,7 +79,13 @@ function update(message = '') {
 area.addEventListener('input', () => update())
 cut.addEventListener('input', render)
 get('clear').onclick = () => { area.value = ''; update(); area.focus() }
-get('load').onclick = () => { area.value = sample; cut.value = '3'; update() }
+function loadSample(text) {
+  area.value = text
+  cut.value = '3'
+  update()
+}
+get('load').onclick = () => loadSample(sample)
+get('bilingual').onclick = () => loadSample(get('two-lines').content.textContent.trim())
 get('choose').onclick = () => file.click()
 file.onchange = async () => {
   const selected = file.files[0]

@@ -9,8 +9,8 @@
 <link rel="alternate" hreflang="en" href="https://shixinzhang.github.io/tiktok-viral-hooks/">
 <link rel="alternate" hreflang="zh-Hant" href="https://shixinzhang.github.io/tiktok-viral-hooks/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://shixinzhang.github.io/tiktok-viral-hooks/">
-<link rel="stylesheet" href="../screen.css?v=2">
-<script type="module" src="../screen.js?v=2"></script>
+<link rel="stylesheet" href="../screen.css?v=3">
+<script type="module" src="../screen.js?v=3"></script>
 </head>
 <body>
 <header><strong><i aria-hidden="true">❚❚</i> TikTok Viral Hooks</strong>
@@ -21,7 +21,16 @@
 <p>拖曳剪接點，檢查第一句字幕出現的時間，以及哪些字幕會延續到下一個鏡頭。</p>
 <section class="deck" aria-label="SRT 字幕時間軸檢查器">
 <div class="input">
-<div class="line"><label for="srt">SRT 字幕</label><button id="load">載入範例</button></div>
+<div class="line"><label for="srt">SRT 字幕</label><div class="samples"><button id="load">載入範例</button><button id="bilingual">雙語範例</button></div></div>
+<template id="two-lines">1
+00:00:00,400 --> 00:00:01,600
+¿Oyes eso?
+聽到了嗎？
+
+2
+00:00:01,600 --> 00:00:04,200
+Quité el eco con una toalla.
+我用一條毛巾消除了回音。</template>
 <textarea id="srt" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="在這裡貼上 SRT 字幕" aria-describedby="note">1
 00:00:00,400 --> 00:00:01,600
 聽到回音了嗎？
@@ -50,7 +59,8 @@
 <div><h2>試試看，把剪接點移到 4.2 秒</h2>
 <p>範例的第二句從 1.6 秒顯示到 4.2 秒。在第 3 秒剪接，斜線區段代表字幕還會多留 1.2 秒。把剪接點移到 4.2 秒，第二句剛好結束，第三句歸到下一個鏡頭。要確認實際說話的時間，請再聽一次原音。</p></div>
 <div><h2>只有 TikTok 影片連結？</h2>
-<p>如果你有權使用這支公開影片，可以用 <a href="https://toktranscript.com/?ui_lang=zh-TW&amp;utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_window_zh_tw">TokTranscript 產生字幕</a>，匯出 SRT 檔後再回來檢查時間軸。這兩個工具由同一位開發者維護。</p></div>
+<p>如果你有權使用這支公開影片，可以用 <a href="https://toktranscript.com/?ui_lang=zh-TW&amp;utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_window_zh_tw">TokTranscript 產生字幕</a>，匯出 SRT 檔後再回來檢查時間軸。這兩個工具由同一位開發者維護。</p>
+<p>選「雙語範例」看看西班牙文和繁中譯文如何共用一段時間碼。你也可以在 <a href="https://toktranscript.com/translate-tiktok?utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_bilingual_zh_tw">TokTranscript 翻譯工具（英文介面）</a>匯出雙語 SRT，確認剪接點會不會截斷第二行譯文。</p></div>
 </section>
 </main>
 </body></html>

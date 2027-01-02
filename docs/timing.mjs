@@ -12,7 +12,7 @@ export function parseSrt(text) {
     if (/^\d+$/.test(lines[0].trim())) lines.shift()
     const times = (lines.shift() || '').split('-->').map(ms)
     const [start, end] = times
-    const caption = lines.join(' ').trim()
+    const caption = lines.join('\n').trim()
     if (times.length !== 2 || !(start < end) || !Number.isSafeInteger(end) ||
         !caption || caption.includes('-->')) {
       const error = new Error('Check block ' + (i + 1) + '. Use increasing SRT times, caption text and a blank line between blocks.')

@@ -24,7 +24,7 @@ test('browser sample and CLI agree on the exclusive cut and original end', () =>
 })
 test('sorts cues, permits multiline text, preserves literal markup', () => {
   const cues = parseSrt('00:00:01.200 --> 00:00:02,000\nhi\n\n1\n00:00:00,000 --> 00:00:01,000\n<b>x</b>\ny')
-  assert.equal(cues[0].caption,'<b>x</b> y')
+  assert.equal(cues[0].caption,'<b>x</b>\ny')
   assert.equal(opening(cues,1000).crossing,0)
 })
 test('malformed timing, empty cues and missing separators are rejected', () => {
@@ -57,5 +57,19 @@ test('both pages advertise the same translations and use the shared checker', ()
     }
     assert.match(html, /type="module" src="(?:\.\.\/)?screen\.js/)
     assert.ok(html.includes('utm_campaign=hook_window_' + (path ? 'zh_tw' : 'browser')))
+  }
+})
+
+test('bilingual pairs remain on separate lines within the same cue', () => {
+  for (const path of ['', 'zh-tw/']) {
+    const html = readFileSync('docs/' + path + 'index.html', 'utf8')
+    const example = html.match(/<template id="two-lines">([\s\S]*?)<\/template>/)[1]
+    const cues = parseSrt(example.replaceAll('\n', '\r\n'))
+    assert.equal(cues.length, 2)
+    assert.deepEqual(cues[0].caption.split('\n'), ['¿Oyes eso?', path ? '聽到了嗎？' : 'Tu entends ça ?'])
+    assert.equal(opening(cues, 3000).crossing, 1)
+    assert.equal(opening(cues, 4200).crossing, 0)
+    assert.ok(html.includes('id="bilingual"'))
+    assert.ok(html.includes('/translate-tiktok?utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_bilingual_' + (path ? 'zh_tw' : 'en')))
   }
 })

@@ -9,8 +9,8 @@
 <link rel="alternate" hreflang="en" href="https://shixinzhang.github.io/tiktok-viral-hooks/">
 <link rel="alternate" hreflang="zh-Hant" href="https://shixinzhang.github.io/tiktok-viral-hooks/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://shixinzhang.github.io/tiktok-viral-hooks/">
-<link rel="stylesheet" href="screen.css?v=2">
-<script type="module" src="screen.js?v=2"></script>
+<link rel="stylesheet" href="screen.css?v=3">
+<script type="module" src="screen.js?v=3"></script>
 </head>
 <body>
 <header><strong><i aria-hidden="true">❚❚</i> TikTok Viral Hooks</strong>
@@ -21,7 +21,16 @@
 <p>Check your opening captions against a cut. Drag the marker to see which lines carry over.</p>
 <section class="deck" aria-label="SRT caption checker">
 <div class="input">
-<div class="line"><label for="srt">SRT subtitles</label><button id="load">Use sample</button></div>
+<div class="line"><label for="srt">SRT subtitles</label><div class="samples"><button id="load">Use sample</button><button id="bilingual">Bilingual sample</button></div></div>
+<template id="two-lines">1
+00:00:00,400 --> 00:00:01,600
+¿Oyes eso?
+Tu entends ça ?
+
+2
+00:00:01,600 --> 00:00:04,200
+Quité el eco con una toalla.
+J’ai supprimé l’écho avec une serviette.</template>
 <textarea id="srt" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Paste your SRT here" aria-describedby="note">1
 00:00:00,400 --> 00:00:01,600
 Hear that?
@@ -50,7 +59,8 @@ Before / after</textarea>
 <div><h2>Read the cut</h2>
 <p>Solid bars show time inside the opening. Stripes show the part after the cut. A line that starts exactly at the cut belongs to the next scene. Caption timing alone cannot tell you when a word was spoken.</p></div>
 <div><h2>Starting with a TikTok link?</h2>
-<p>For a public video you can use, export SRT subtitles from <a href="https://toktranscript.com/?utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_window_browser">TokTranscript</a> and open the file here. Both projects share a maintainer.</p></div>
+<p>For a public video you can use, export SRT subtitles from <a href="https://toktranscript.com/?utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_window_browser">TokTranscript</a> and open the file here. Both projects share a maintainer.</p>
+<p>Try the bilingual sample. Each Spanish line and its French translation share one time range. To check your own video, <a href="https://toktranscript.com/translate-tiktok?utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_bilingual_en">export a bilingual SRT from TokTranscript</a> and see whether the cut leaves time to read both lines.</p></div>
 </section>
 </main>
 </body></html>
