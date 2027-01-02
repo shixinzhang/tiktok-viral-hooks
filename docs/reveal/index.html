@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do your subtitles spoil the reveal? A two-second editing exercise</title>
+<meta name="description" content="Pause two caption edits at the same frame. See when a single line gives away the answer and how a subtitle split changes the timing.">
+<link rel="canonical" href="https://shixinzhang.github.io/tiktok-viral-hooks/reveal/">
+<link rel="stylesheet" href="../screen.css?v=3">
+<style>
+body{max-width:960px;padding-bottom:40px}
+main>p{max-width:72ch}
+.deck{grid-template-columns:1fr 1fr}
+.deck p{font:clamp(24px,3.5vw,38px)/1.18 Georgia,serif;margin:16px 0 0}
+details{border-bottom:1px solid;padding:20px 0}
+summary{cursor:pointer;font-weight:650}
+details p{max-width:70ch;margin-bottom:0}
+@media(max-width:650px){.deck{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><strong><i aria-hidden="true">❚❚</i> TikTok Viral Hooks</strong>
+<nav><a href="../">Open the SRT checker ↗</a></nav></header>
+<main>
+<h1>Did the captions<br>give it away <em>too soon?</em></h1>
+<p>Pause at 2.00 seconds. A cook lifts a lid. The camera stays on her face and you hear “The secret ingredient…” Which caption lets you guess along with her?</p>
+<section class="deck" aria-label="Two caption edits paused at two seconds">
+<div class="input"><h2>Edit A · 0.40–4.00 s</h2>
+<p>The secret ingredient is coffee.</p></div>
+<div class="monitor"><h2>Edit B · 0.40–2.40 s</h2>
+<p>The secret ingredient</p></div>
+</section>
+<details><summary>Show what happens at 2.40 seconds</summary>
+<p>The spoon comes into view as the cook says “is coffee.” Edit B replaces the first cue with those two words until 4.00 seconds. Edit A has shown the answer since 0.40 seconds, a full two seconds before the spoon appears.</p></details>
+<details><summary>Which version should I keep?</summary>
+<p>For a guessing game, try B. For a recipe tip aimed at people skimming on mute, A tells them immediately what the clip offers. In either version, check that viewers can comfortably read each phrase. Keep the words in sync with speech and avoid holding a caption back just for suspense.</p></details>
+<section class="notes">
+<div><h2>Try your own clip</h2>
+<p>Export the captions from your editor or use <a href="https://toktranscript.com/?utm_source=github&amp;utm_medium=breakdown&amp;utm_campaign=hook_reveal&amp;utm_content=en">TokTranscript.com</a> to make an SRT from a video you own. Both projects share a maintainer.</p></div>
+<div><h2>Find the first clue</h2>
+<p>Open the file in the <a href="../">caption checker</a>. Move the cut to the reveal. Note when the answer first appears in text, when you hear it and when you see it in the picture.</p></div>
+</section>
+</main>
+</body>
+</html>

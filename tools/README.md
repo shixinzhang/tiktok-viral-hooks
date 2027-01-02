@@ -31,6 +31,8 @@ To see the difference, change the third cue’s start time from `00:00:03,000` t
 
 ## Compare two edits
 
+If the checker finds no cues, [diagnose the empty opening](./silent-intro.md) before moving any timestamps. For a worked example of a spoiler in the captions, try the [two-second reveal exercise](https://shixinzhang.github.io/tiktok-viral-hooks/reveal/).
+
 1. Watch once muted. Write down what you can see before the cut, including any text embedded in the picture.
 2. Listen once without looking. Write down the last word you actually hear before the cut.
 3. Change one thing. For the towel example, show the towel in frame one or move the spoken reveal earlier. Keep the other version as a control.
